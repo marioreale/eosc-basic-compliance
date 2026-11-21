@@ -2,7 +2,7 @@
   "node_id": "eosc-fi",
   "node_name": "EOSC Finland",
   "requested_url": "https://eosc.fi/",
-  "fetched_at": "2026-11-21T13:22:12+00:00",
+  "fetched_at": "2026-11-21T18:35:45+00:00",
   "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/",
   "http_status": 200,
   "redirect_chain": [
@@ -3491,7 +3491,15 @@
       ],
       "robots_allowed": true,
       "error": "",
-      "frames": []
+      "frames": [
+        {
+          "url": "https://lomakkeet.csc.fi/en/feedback-form.html",
+          "title": "",
+          "chars": 0,
+          "links": 0,
+          "outcome": "not read: another site"
+        }
+      ]
     },
     {
       "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/contact/",

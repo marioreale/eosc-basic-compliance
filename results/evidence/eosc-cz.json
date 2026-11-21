@@ -2,12 +2,12 @@
   "node_id": "eosc-cz",
   "node_name": "EOSC Node Czechia",
   "requested_url": "https://www.eosc.cz/en/about-eosc-cz/eosc-node-czechia",
-  "fetched_at": "2026-11-21T13:20:24+00:00",
+  "fetched_at": "2026-11-21T18:33:54+00:00",
   "final_url": "https://www.eosc.cz/en/about-eosc-cz/eosc-node-czechia",
   "http_status": 200,
   "redirect_chain": [
     "https://c.clarity.ms/c.gif",
-    "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=CFB56024215C4670ACFAAB4CA651448C&RedC=c.clarity.ms&MXFR=1C1983095B8B640208D49B115F8B6A32"
+    "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=E01697A6171A4268877910BB012D8372&RedC=c.clarity.ms&MXFR=09D91F1AD1366A1410C30702D5366401"
   ],
   "robots_allowed": true,
   "robots_note": "robots.txt consulted",

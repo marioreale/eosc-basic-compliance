@@ -364,7 +364,7 @@ does not record (section 3 of [the analysis workflow](ANALYSIS-WORKFLOW.md)), or
 capture date. For the full procedure of each case, with every file and
 command, see the worked examples in section 11. Each command writes to
 `results/`, the published run, by default. Add `--results /tmp/copy` to work on
-a copy first. The published run, `web-45`, covers all eighteen configured nodes, so `assess` on
+a copy first. The published run, `web-47`, covers all eighteen configured nodes, so `assess` on
 `results/` needs no `--skip`. To rebuild a run made with another node list, pass
 the node and name lists it was made with (`--nodes` and `--approved-names`), not
 `--skip`: from commit `77afd2c` for `web-37` and earlier runs with EBRAINS-RI,
@@ -534,12 +534,13 @@ Several limits are module constants rather than command line options: in `fetch.
 
 ## 6. Continuous integration, and running it from the GitHub web interface
 
-There are two workflows, and the distinction between them matters.
+There are three workflows, and the distinction between the first two matters.
 
 | Workflow | Trigger | What it does |
 |---|---|---|
 | `tests.yml` | Every push and pull request, plus manual dispatch | ruff, then pytest, then publishes the JUnit report to GitHub Checks. No browser, no network |
 | `compliance.yml` | Manual dispatch only — deliberately no schedule | Runs the tests, installs Chromium, then checks the real landing pages and publishes a counts summary plus the full reports as an artifact |
+| `pages.yml` | Every push to `main` that changes `results/`, plus manual dispatch (since 21 November 2026) | Copies the committed `results/` folder (without `results/one-off/`) to [GitHub Pages](https://marioreale.github.io/eosc-basic-compliance/). No install, no tests, no network to any node: the site shows exactly the published run |
 
 The test workflow runs four steps: `uv sync --locked`, `ruff check src tests`, `pytest -q --junitxml=results/junit.xml`, then publication of the JUnit XML to GitHub Checks. Chromium is not installed and does not need to be, because no test opens a browser.
 
@@ -811,9 +812,30 @@ The clone above uses HTTPS, so the first `git push` will ask for credentials. Gi
 
 ## 10. The published figures
 
-> **Run `web-45` (21 November 2026) is the published run.** It covers the eighteen nodes configured since 16 November 2026, when EBRAINS-RI was removed from `nodes.yaml`, the shipped default copy and both approved-name lists, and METROFOOD-RI (id `metrofood-ri`, `https://services.metrofood-services.eu/eosc`, approved name "EOSC Node | METROFOOD-RI") was added (commit `403e185`; approved list SHA-256 `6d8c249a…`). Since 11 November 2026 (commit `77afd2c`) a landing page that answers with a Cloudflare challenge is scored `FIREWALL` on all ten points rather than review (section 4 of the [analysis workflow](ANALYSIS-WORKFLOW.md); `tests/test_firewall.py`).
+> **Run `web-47` (21 November 2026) is the published run.** It covers the eighteen nodes configured since 16 November 2026, when EBRAINS-RI was removed from `nodes.yaml`, the shipped default copy and both approved-name lists, and METROFOOD-RI (id `metrofood-ri`, `https://services.metrofood-services.eu/eosc`, approved name "EOSC Node | METROFOOD-RI") was added (commit `403e185`; approved list SHA-256 `6d8c249a…`). Since 11 November 2026 (commit `77afd2c`) a landing page that answers with a Cloudflare challenge is scored `FIREWALL` on all ten points rather than review (section 4 of the [analysis workflow](ANALYSIS-WORKFLOW.md); `tests/test_firewall.py`).
 
-### Current run: web-45 at depth 2, 21 November 2026 (unreviewed)
+### Current run: web-47 at depth 2, 21 November 2026 (unreviewed)
+
+From `results/results.json`, run `web-47`, collected on 21 November 2026 between 18:32 and 18:41 UTC by the GitHub workflow ([run 44935982407](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44935982407), commit `0ed8bff`) at `--depth 2`, under the re-issued checklist v3.2 and the eighteen-name list (SHA-256 `6d8c249a…`): **86 PASS, 4 FAIL, 70 MANUAL_REVIEW, 20 FIREWALL, 0 ERROR** at depth 2 (85 / 4 / 71 / 20 / 0 at depth 1). It made 127 page requests (18 + 72 + 37; budget 37 of 60).
+
+| Verdict | Depth 2 | Depth 1 |
+|---|---|---|
+| 🟢 PASS | 86 | 85 |
+| 🔴 FAIL | 4 | 4 |
+| 🟠 MANUAL_REVIEW | 70 | 71 |
+| 🧱 FIREWALL | 20 | 20 |
+| 🟣 ERROR | 0 | 0 |
+| **Total** | **180** (18 nodes × 10 points) | **180** |
+
+**What changed against `web-45`.** Ten cells, at both depths, all GÉANT's. Its page answered `HTTP 403` with Cloudflare's "Performing security verification" page again (redirect to `?ki-cf-botcl=1`, 2 links, no linked page read), so its 5 PASS and 5 MANUAL_REVIEW of `web-45` are FIREWALL. Every other cell, message and verdict is as in `web-45`. The second hop changed one cell, as in `web-45`: EOSC Node Poland point 6, review at depth 1 and PASS at depth 2. `web-46` ([run 44934649253](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44934649253), same commit, collected half an hour earlier) had exactly the same verdicts and was not published.
+
+The four FAILs are Germany 5b, 5c and 6 and METROFOOD-RI 4. The twenty `FIREWALL` cells are Latvia and GÉANT (HTTP 403, Cloudflare). Offline, `uv run basic-check assess --run web-47` reproduces the run exactly, apart from the generation time (verified 21 November 2026, on the masked evidence).
+
+**Masking.** The names masked in `web-45` were carried over by aligning each placeholder with the new evidence (58 distinct strings, 145 replacements, plus the initials beside METROFOOD-RI's coordinator); GÉANT's names are absent because its page was not served. EOSC Poland's software search page now lists only the nine CESSDA author lists already masked, not the twenty Gdańsk lists or the species description of `web-45`. The new text of every node was then read for names not seen before: one, the author of a news item on EGI's page, masked as `[remove]` (eight characters, to keep the length). CERN's screenshot changed and its masked region was copied from the published copy; the other changed screenshots (Data Terra, Germany, EUDAT, Poland and the Cloudflare pages of Latvia and GÉANT) show no personal name. The masking has not been reviewed by hand.
+
+**Tests pinned to the published run.** `test_names.py::test_the_official_names_match_the_nodes_that_show_them` expects nine matches again (GÉANT not served) and `test_firewall.py::test_the_published_run_has_latvia_and_geant_behind_the_firewall` both Latvia and GÉANT; `test_update_row.py` still expects eighteen nodes. 489 cases (487 run, 2 opt-in) pass on the published evidence.
+
+### Previous run: web-45 at depth 2, 21 November 2026 (unreviewed; in the git history at `0ed8bff`)
 
 From `results/results.json`, run `web-45`, collected on 21 November 2026 between 13:18 and 13:28 UTC by the GitHub workflow ([run 44908150417](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44908150417), commit `d5db2cf`) at `--depth 2`, under the re-issued checklist v3.2 and the eighteen-name list (SHA-256 `6d8c249a…`): **91 PASS, 4 FAIL, 75 MANUAL_REVIEW, 10 FIREWALL, 0 ERROR** at depth 2 (90 / 4 / 76 / 10 / 0 at depth 1). It is the first run that reads same-site embedded frames ("Same-site embedded frames", section 3). It made 143 page requests (18 + 80 + 45; budget 45 of 60).
 
@@ -834,7 +856,7 @@ The four FAILs are Germany 5b, 5c and 6 and METROFOOD-RI 4. The ten `FIREWALL` c
 
 **Tests pinned to the published run.** `test_names.py::test_the_official_names_match_the_nodes_that_show_them` now expects ten matches (GÉANT writes "EOSC Node GÉANT"), `test_firewall.py::test_the_published_run_has_only_latvia_behind_the_firewall` only Latvia, and `test_update_row.py` eighteen nodes. 489 cases (487 run, 2 opt-in) pass on the published evidence.
 
-### Previous run: web-44 at depth 2, 21 November 2026 (unreviewed; in the git history at `d5db2cf`)
+### Earlier run: web-44 at depth 2, 21 November 2026 (unreviewed; in the git history at `d5db2cf`)
 
 From `results/results.json`, run `web-44`, collected on 21 November 2026 between 08:33 and 08:41 UTC by the GitHub workflow ([run 44885336959](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44885336959), commit `65b7c4f`) at `--depth 2`, under the re-issued checklist v3.2 and the eighteen-name list (SHA-256 `6d8c249a…`): **85 PASS, 6 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL, 0 ERROR** at depth 2 (84 / 6 / 70 / 20 / 0 at depth 1). It is the first run with clickable items without a link address and the render wait (section 3). **Five cells changed against `web-43`**, at both depths, all FAIL before: **Life Sciences Connect 5b, 5c and 6 are now PASS** and **METROFOOD-RI 5b is PASS and 5c review**. The Life Sciences Connect cells are the correction of a tool error: its "AUP and UAP" footer item and "Contact Us" menu item have no link address and navigate by script, and since commit `65b7c4f` the tool clicks such items (all four clicks opened a page: `/about`, `/contact-information`, `/catalogue`, `/aup-and-uap`), reads the policy page, and counts the `help@eosc-lifesciences-connect.eu` address on the contact page as a helpdesk. In `web-43` and before these three FAILs were false negatives. METROFOOD-RI's change comes from the new render wait: its service catalogue (`catalogues.staging.metrofood-services.eu`), empty in `web-43`, was now read, and its "Terms of use" page, one hop further, is taken as an Acceptable Use Policy (5b) and, as AUP and UAP may be one document, 5c is review. A reviewer should confirm that a staging catalogue's terms are the node's AUP. EOSC Poland's software search page, also read in full for the first time (8512 characters, 1858 before), changed no verdict. 127 page requests (18 + 72 + 37; budget 37 of 60).
 

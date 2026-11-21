@@ -415,7 +415,8 @@ def test_the_official_names_match_the_nodes_that_show_them(tmp_path):
     Commons' page rendered in full, and the name is then only in its logo
     image ("EOSC Node Scholarly Commons" as alt text), not in the page text:
     nine again. In web-45 (21 November 2026) GÉANT's page was served for the
-    first time since web-34 and matches again ("EOSC Node GÉANT"): ten.
+    first time since web-34 and matches again ("EOSC Node GÉANT"): ten. In
+    web-47 (21 November 2026) GÉANT was behind the challenge again: nine.
     """
     run = _run_assess(tmp_path)
     matched = {
@@ -428,7 +429,7 @@ def test_the_official_names_match_the_nodes_that_show_them(tmp_path):
     }
     assert matched == {
         "bbmri-eric", "eosc-cz", "eudat", "eosc-sk", "eosc-it", "data-terra", "eosc-fi", "eosc-pl",
-        "eosc-de", "geant",
+        "eosc-de",
     }
 
 
