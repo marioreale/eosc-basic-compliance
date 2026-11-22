@@ -287,7 +287,7 @@ of strings), and `reviewer_action`.
 | `FAIL` | Violated, and the tool can show why |
 | `MANUAL_REVIEW` | A human must decide; evidence is attached to make that fast |
 | `ERROR` | The tool could not assess at all (page unreachable, robots disallowed) |
-| `FIREWALL` | The site answered, but with a bot-protection challenge (Cloudflare's "Performing security verification" page) instead of the landing page; nothing can be asserted, so all ten points of that node are `FIREWALL` (since 11 November 2026, commit `77afd2c`) |
+| <img src="../results/firewall-icon.png" alt="" height="16"> `FIREWALL` | The site answered, but with a bot-protection challenge (Cloudflare's "Performing security verification" page) instead of the landing page; nothing can be asserted, so all ten points of that node are `FIREWALL` (since 11 November 2026, commit `77afd2c`) |
 
 `MANUAL_REVIEW` is the load-bearing one. Several checklist points turn on phrases
 like "clearly state", or quantify over "all Node Exchange research resources
