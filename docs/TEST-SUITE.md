@@ -152,7 +152,7 @@ The last column is not decoration. Each point declares its implementing function
 >
 > **Clickable items without a link address.** Since 21 November 2026, at depth 1 and 2, the tool also looks for visible menu, footer and other clickable items that have no `href` (an `<a>` without one, `role=link` or `menuitem`, an `onclick`, or a pointer cursor), waits until the list stops changing, and clicks those whose label matches a checklist purpose (AUP, UAP, contact or helpdesk, about, policies, services), at most six per page; cookie and login buttons never match. The address each click opens is recorded as a link, and every click and its outcome is kept in the evidence under `scripted_links`. It was added because EOSC Life Sciences Connect's "AUP and UAP" and "Contact Us" items navigate by script, and the tool reported its policies and contact route as missing (false FAILs on 5b, 5c and 6 up to `web-43`; PASS in `web-44`). Pages are now also read only once their visible text has stopped changing, within 2% (linked pages at most 6 s, the landing page at most 8 s), since a JavaScript application can return an empty page at first: in trials this made METROFOOD-RI's catalogue page readable (empty in `web-43`); and a `help@` address in a linked page's text now names a helpdesk, as it already did in a `mailto:` link. Scholarly Commons' unreliable 5b, 5c and 6 have a different cause (its content is in a same-site embedded frame), handled by the frame reading above.
 
-> **When the page is a firewall challenge.** Since 11 November 2026 a landing page that answers HTTP 403, 429 or 503 with Cloudflare's challenge is scored `FIREWALL` on all ten points (a solid red 🧱 badge), not review: the server is up, but the tool was shown the challenge, not the node's page, so nothing is asserted either way. Before, point 7 passed on the challenge page's own English. Latvia and GÉANT are in this state in `web-37` to `web-44`.
+> **When the page is a firewall challenge.** Since 11 November 2026 a landing page that answers HTTP 403, 429 or 503 with Cloudflare's challenge is scored `FIREWALL` on all ten points (a solid red <img src="../results/firewall-icon.png" alt="" height="16"> badge), not review: the server is up, but the tool was shown the challenge, not the node's page, so nothing is asserted either way. Before, point 7 passed on the challenge page's own English. Latvia and GÉANT are in this state in `web-37` to `web-44`.
 
 ---
 
@@ -823,7 +823,7 @@ From `results/results.json`, run `web-47`, collected on 21 November 2026 between
 | 🟢 PASS | 86 | 85 |
 | 🔴 FAIL | 4 | 4 |
 | 🟠 MANUAL_REVIEW | 70 | 71 |
-| 🧱 FIREWALL | 20 | 20 |
+| <img src="../results/firewall-icon.png" alt="" height="16"> FIREWALL | 20 | 20 |
 | 🟣 ERROR | 0 | 0 |
 | **Total** | **180** (18 nodes × 10 points) | **180** |
 
@@ -844,7 +844,7 @@ From `results/results.json`, run `web-45`, collected on 21 November 2026 between
 | 🟢 PASS | 91 | 90 |
 | 🔴 FAIL | 4 | 4 |
 | 🟠 MANUAL_REVIEW | 75 | 76 |
-| 🧱 FIREWALL | 10 | 10 |
+| <img src="../results/firewall-icon.png" alt="" height="16"> FIREWALL | 10 | 10 |
 | 🟣 ERROR | 0 | 0 |
 | **Total** | **180** (18 nodes × 10 points) | **180** |
 
@@ -879,7 +879,7 @@ From `results/results.json`, run `web-42`, collected on 20 November 2026 between
 | 🟢 PASS | 81 | 80 |
 | 🔴 FAIL | 11 | 11 |
 | 🟠 MANUAL_REVIEW | 68 | 69 |
-| 🧱 FIREWALL | 20 | 20 |
+| <img src="../results/firewall-icon.png" alt="" height="16"> FIREWALL | 20 | 20 |
 | 🟣 ERROR | 0 | 0 |
 | **Total** | **180** (18 nodes × 10 points) | **180** |
 

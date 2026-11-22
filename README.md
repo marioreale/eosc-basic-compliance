@@ -48,7 +48,7 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 >
 > **Ten cells changed against `web-45`**, at both depths, all GÉANT's: **GÉANT
 > was behind the Cloudflare challenge again** (`HTTP 403`, "Performing security
-> verification"), so its 5 PASS and 5 review of `web-45` are now 🧱 `FIREWALL`.
+> verification"), so its 5 PASS and 5 review of `web-45` are now <img src="results/firewall-icon.png" alt="" height="16"> `FIREWALL`.
 > This is a change in what the site served to the workflow, not in the node's
 > page. Latvia is still `FIREWALL`. Every other cell is as in `web-45`. The
 > four FAILs are still EOSC Node Germany 5b, 5c and 6 (a "Coming soon"
@@ -80,7 +80,7 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 > **`web-45` against `web-44`.** **Twelve cells changed**, at both depths. **Scholarly
 > Commons 5b is now PASS and 5c review** (both FAIL before), the correction of a
 > tool error (below). **GÉANT was served again** (`HTTP 200`, no Cloudflare
-> challenge, for the first time since `web-34`): its ten cells went from 🧱
+> challenge, for the first time since `web-34`): its ten cells went from <img src="results/firewall-icon.png" alt="" height="16">
 > `FIREWALL` to 5 PASS (points 1, 4, 5b, 6 and 7) and 5 review (1R, 2, 3, 5a and
 > 5c). Its address now redirects to `https://geant.org/projects/geant-eosc-node/`;
 > 5b passes on the linked "GÉANT Node Acceptable Use Policy" page, read; 5c is
@@ -292,7 +292,7 @@ The per-node results are **not reproduced here**. The full matrix, with the
 evidence behind every verdict, is in the report linked above:
 **[Latest results](results/results.md)**.
 
-180 cells at depth 2: 🟢 86 PASS · 🔴 4 FAIL · 🟠 70 review · 🧱 20 Firewall · 0 ERROR. Scholarly Commons' former 5b and 5c FAILs were false negatives, corrected in `web-45` (below).
+180 cells at depth 2: 🟢 86 PASS · 🔴 4 FAIL · 🟠 70 review · <img src="results/firewall-icon.png" alt="" height="16"> 20 Firewall · 0 ERROR. Scholarly Commons' former 5b and 5c FAILs were false negatives, corrected in `web-45` (below).
 
 - **EBRAINS-RI** (removed on 16 November 2026; not in `web-38`; this entry is kept as history) completed again in `web-36` and `web-37`, with the same verdicts as in
   `web-34`; in `web-35` it was `ERROR` on all ten points, because its collection
@@ -320,7 +320,7 @@ evidence behind every verdict, is in the report linked above:
 - **EOSC Node Latvia**, first assessed in `web-36`, was not served in `web-36`
   to `web-47`: `https://eosc.lv/en/` answered `HTTP 403` with Cloudflare's
   "Performing security verification" page (2 links, 5 DOM elements, no linked
-  page read), so all ten points are 🧱 `FIREWALL` (since `web-37`). Its eosc.eu entry exists
+  page read), so all ten points are <img src="results/firewall-icon.png" alt="" height="16"> `FIREWALL` (since `web-37`). Its eosc.eu entry exists
   (checked live on 10 November 2026); whether the page links it is unknown.
 - **Scholarly Commons**, first assessed in `web-36`, had 4 PASS, 2 FAIL and 4
   review in `web-37` to `web-40`, 3 PASS, 2 FAIL and 5 review in `web-42` to
@@ -341,7 +341,7 @@ evidence behind every verdict, is in the report linked above:
   5c is review (the UAP is a section of the same page, reached only by in-page
   links). In `web-36` it rendered only a 169-character shell and was review on
   points 1 to 6.
-- **GÉANT** was not served in `web-35` to `web-44`, nor in `web-46` and `web-47` (from `web-37` all ten points were 🧱 `FIREWALL` whenever it was not served): `https://geant.org/geant-eosc-node/`
+- **GÉANT** was not served in `web-35` to `web-44`, nor in `web-46` and `web-47` (from `web-37` all ten points were <img src="results/firewall-icon.png" alt="" height="16"> `FIREWALL` whenever it was not served): `https://geant.org/geant-eosc-node/`
   answered `HTTP 403` and redirected to `?ki-cf-botcl=1`, Cloudflare's "Performing
   security verification" page (2 links, no linked page read). Up to `web-36`, before the
   `FIREWALL` outcome, only point 7 (English) passed and the other nine were
@@ -352,7 +352,7 @@ evidence behind every verdict, is in the report linked above:
   depths. Points 1, 4 (its own `eosc.eu` entry), 5b (the "GÉANT Node Acceptable
   Use Policy" page, read), 6 (its contact page) and 7 pass; 1R, 2, 3, 5a and 5c
   are review. **In `web-46` and `web-47` it was behind the challenge again**
-  (`HTTP 403`, `?ki-cf-botcl=1`), so all ten points are 🧱 `FIREWALL` in the
+  (`HTTP 403`, `?ki-cf-botcl=1`), so all ten points are <img src="results/firewall-icon.png" alt="" height="16"> `FIREWALL` in the
   published run. Whether a later run is served cannot be predicted. Its
   robots.txt answers `HTTP 403`, which the tool reads as nothing disallowed.
 - **Life Sciences Connect** was `ERROR` on all ten points in `web-38` (its landing page timed out) and is back in `web-39` with its `web-37` verdicts, on a new page layout (six links captured). First assessed in `web-28`, it has 6 PASS and
@@ -529,7 +529,7 @@ a genuinely missing link still FAILs — the gate is not a blanket excuse
 | `FAIL` | Violated, and the tool can show why. |
 | `review` | A human must decide. Evidence is attached. |
 | `ERROR` | The page could not be assessed at all. |
-| 🧱 `FIREWALL` | The site answered, but with a bot-protection challenge (Cloudflare's "Performing security verification" page) instead of the landing page. The node's server is up and responding, but nothing can be asserted about any point, so all ten are `FIREWALL`. Drawn as a solid red badge in the HTML report and as 🧱 **Firewall** in Markdown, distinct from `FAIL` and `ERROR`. |
+| <img src="results/firewall-icon.png" alt="" height="16"> `FIREWALL` | The site answered, but with a bot-protection challenge (Cloudflare's "Performing security verification" page) instead of the landing page. The node's server is up and responding, but nothing can be asserted about any point, so all ten are `FIREWALL`. Drawn as a solid red badge in the HTML report and as <img src="results/firewall-icon.png" alt="" height="16"> **Firewall** in Markdown, distinct from `FAIL` and `ERROR`. |
 
 **When a result is `FIREWALL`.** Since 11 November 2026, when the landing page
 answers `HTTP 403`, `429` or `503` with a challenge phrase ("Performing security

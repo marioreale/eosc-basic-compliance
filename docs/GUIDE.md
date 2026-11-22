@@ -228,7 +228,7 @@ that returned PASS/FAIL on every line would look more useful and be worth less.
 
 **A fifth outcome, `FIREWALL`, since 11 November 2026** (commit `77afd2c`): when a
 landing page answers HTTP 403, 429 or 503 with a Cloudflare challenge instead of
-the page, all ten points of that node are `FIREWALL`, drawn as a solid red 🧱
+the page, all ten points of that node are `FIREWALL`, drawn as a solid red <img src="../results/firewall-icon.png" alt="" height="16">
 badge, distinct from `FAIL` and `ERROR`. The server is up, but nothing can be
 asserted about the node. [Analysis workflow](ANALYSIS-WORKFLOW.md), section 4,
 gives the exact signals.
