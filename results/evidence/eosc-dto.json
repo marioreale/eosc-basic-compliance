@@ -2,7 +2,7 @@
   "node_id": "eosc-dto",
   "node_name": "EOSC DTO (D4Science)",
   "requested_url": "https://eosc-dto.d4science.org/",
-  "fetched_at": "2026-11-21T18:34:41+00:00",
+  "fetched_at": "2026-12-03T16:11:12+00:00",
   "final_url": "https://eosc-dto.d4science.org/",
   "http_status": 200,
   "redirect_chain": [],
@@ -10,8 +10,8 @@
   "robots_note": "robots.txt consulted",
   "title": "European-DTO Gateway - Home",
   "lang_attr": "en-US",
-  "main_text": "A thematic node of the European Open Science Cloud EOSC Node | European Digital Twin Ocean Federating marine data, research environments, analytical services and computing resources for collaborative, FAIR and reproducible ocean science. Sign in with EOSC AAI Explore Resource Catalogue Explore Services Explore Research Environments This Node Landing Page is publicly accessible without login. Protected resources display an EOSC-AAI access route and their User Access Policy before users enter. Scope and users Resources Policies Governance Helpdesk EOSC Node in operation View the dedicated Node page on eosc.eu → Acknowledgement The development and operation of the EOSC Node | European Digital Twin Ocean are supported by the EOSC-Marine project : Operationalizing the EOSC Node | European Digital Twin Ocean to Support the EU Mission Ocean & Waters . EOSC-Marine has received funding from the European Union’s Horizon Europe Research and Innovation Actions programme under grant agreement No 101292903, managed by the European Research Executive Agency (REA). Funded by the European Union. Views and opinions expressed are, however, those of the author(s) only and do not necessarily reflect those of the European Union or REA. Neither the European Union nor the granting authority can be held responsible for them. Node scope Marine data and digital environments for the European Digital Twin Ocean The Node connects multidisciplinary marine data with collaborative research environments, cloud computing, storage, analytical methods and FAIR research products. Originating from the Blue-Cloud initiative, it supports the construction, execution and sharing of ocean-science workflows across climate, biodiversity, ecosystem monitoring, coastal dynamics, fisheries, marine restoration, physical and biogeochemical oceanography, and offshore renewable energy. Users can discover datasets and services, work in Virtual Research Environments and Virtual Labs, run notebooks and analytical methods, manage shared files, publish research products and collaborate across organisations. Intended users Marine, climate, biodiversity and environmental researchers Research infrastructures and marine-data providers Ocean-observing and modelling communities Environmental agencies, coastal managers and policy stakeholders Data stewards, research software engineers and service providers Students, educators and Blue Economy innovators Node capabilities From discovery to reproducible analysis 1 Discover Search multidisciplinary data, research products, methods and services through Node catalogues. 2 Collaborate Work in community-oriented VREs with shared workspaces, communication and controlled membership. 3 Compute Use JupyterLab, RStudio, Galaxy and the Collaborative Computing Platform on managed backends. 4 Integrate Combine observations, models and data from European Blue Data Infrastructures. 5 Publish Create documented, citable and reusable data products with provenance and persistent records. 6 Reuse Adapt transparent workflows and services for new scientific questions and Digital Twin Ocean uses. Responsible organisation CNR – Consiglio Nazionale delle Ricerche CNR coordinates the Node and operates its D4Science-based digital infrastructure with European marine-data, research-infrastructure and technology partners. Access principle Public information, federated access Public pages and catalogues are available anonymously. Interactive resources use EOSC-compliant federated authentication; each resource below states whether access is open, moderated or restricted. Research resources Open environments for marine research Every entry provides its purpose and User Access Policy. The D4Science Access and Acceptable Use Policy applies to all D4Science-hosted environments; datasets and software may carry additional conditions shown in their records. Carbon–Plankton Dynamics Open EOSC AAI Model and explore nutrient, plankton, organic-matter and carbon dynamics, supporting investigation of biological carbon sequestration and marine ecosystem responses. UAP: Any EOSC user may authenticate and access the VLab; no consortium invitation is required. AUP: D4Science AUP and resource-specific data/software conditions. Resource information AUP Coastal Currents from Observations Open EOSC AAI Integrate HF-radar, drifter and satellite-altimetry observations to produce improved coastal surface-current maps and support transport or pollution studies. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and attribution requirements of source observations. Resource information AUP EOSC Node EU DTO Lab Open EOSC AAI A general-purpose one-stop shop where researchers can discover and execute Node methods, use shared files, run notebooks or R analyses, and assemble workflows. UAP: Any EOSC user may authenticate and join the open Lab. AUP: D4Science AUP, fair-use quotas and method-specific conditions. Resource information AUP Ecosystem Workbench Open EOSC AAI Harmonise and analyse ecosystem-level Essential Ocean Variables and related observations to build quality-controlled, reusable marine ecosystem products. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions attached to input and generated resources. Resource information AUP Eutrophication Workbench Open EOSC AAI Integrate and qualify chlorophyll, nutrient and oxygen observations for eutrophication assessment, climatologies and environmental indicators. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and provider conditions for data and analytical outputs. Resource information AUP Global Fisheries Atlas Open EOSC AAI Provide harmonised global fisheries and fish-stock knowledge through the Fisheries Atlas, Global Tuna Atlas, GRSF, semantic queries and reproducible R workflows. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and citation requirements of fisheries records and products. Resource information AUP Integration of Coastal Ocean Observations along Europe Open EOSC AAI Combine European coastal observations for studies of transboundary transport and connectivity, extreme events and repeated ocean-glider sections. UAP: Any EOSC user may authenticate and access the ICOOE VLab. AUP: D4Science AUP and resource-specific data licences. Resource information AUP Marine Environmental Indicators Open EOSC AAI Compute and visualise Marine Heatwaves, Ocean Heat Content, TRIX and Storm Severity indicators for environmental assessment and decision support. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP and conditions attached to selected data products and algorithms. Resource information AUP Physics Workbench Open EOSC AAI Integrate, harmonise, quality-control and deduplicate in-situ temperature and salinity data for EOV products, reanalysis and data-driven applications. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions of the contributing Blue Data Infrastructures. Resource information AUP Consortium and synergy environments Specialised collaboration spaces These environments are connected to the Node but may apply project- or community-specific membership rules. Their access model is stated before users follow the access link. AQUARIUS VLab Moderated A collaborative environment for AQUARIUS consortium members to discover and execute methods, share files, run notebooks and R analyses, and assemble workflows. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the AQUARIUS community scope. AUP: D4Science AUP and AQUARIUS project or resource conditions. Resource information Project information AUP EOSC-Marine Project VLab Restricted A collaborative environment for EOSC-Marine consortium members to share project documents and materials, communicate and coordinate project activities. UAP: Access is restricted to authorised EOSC-Marine project members and granted by invitation or manager approval after EOSC-AAI authentication. AUP: D4Science AUP, project confidentiality rules and resource-specific conditions. Resource information AUP Ecological Restoration Lab Open EOSC AAI Support marine-restoration planning, implementation and monitoring with guided protocol tools, spatial prioritisation, image analysis and regional digital-twin demonstrators. UAP: Public information and selected tools are anonymous; the complete environment and protected applications are available to authenticated EOSC users. AUP: D4Science AUP and conditions attached to each dataset, model and application. Resource information AUP MARINERG-i Moderated Support the development of an integrated European research infrastructure for offshore renewable-energy testing, shared knowledge, data-management procedures and community collaboration. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the MARINERG-i community scope. AUP: D4Science AUP and MARINERG-i project or resource conditions. Resource information Project information AUP Access-status legend Public Available anonymously, although contribution functions may require authentication. Open EOSC AAI Any EOSC user may authenticate and join. Moderated An EOSC user submits a request reviewed by a VRE manager. Restricted Access is limited to an identified project or community. Node access and policies Clear conditions before access The public landing page, resource descriptions and catalogues can be consulted without login. Authentication is required only when a user enters a protected environment or invokes a protected service. EOSC AAI access Select Sign in with EOSC AAI , choose the academic or EOSC-compatible identity offered by the D4Science login service, authenticate with the identity provider, and return to the requested Node resource. Open the EOSC-compliant login → Acceptable Use Policy The policy covers authentication, VRE roles, open, moderated and private access models, permitted use, security, quotas, APIs and enforcement across D4Science-hosted Node resources. Read the Access and Acceptable Use Policy → User Access Policy Each resource card above states its access model. Authentication does not override membership rules: moderated access requires approval and restricted environments remain limited to authorised communities. View the live resource index → Resource conditions Source datasets, software and generated products retain their own licences, citation requirements and provider conditions. Users must consult the applicable catalogue record before reuse. Browse resource records → Privacy and data protection D4Science describes how personal data are processed, protected and retained when users access Gateway and VRE services. Read the privacy policy → EOSC Federation context The dedicated eosc.eu entry records the Node’s scope, capabilities, access points, status, coordination and participating organisations. Open the official Node entry → Governance Coordinated by CNR CNR – Consiglio Nazionale delle Ricerche is the coordinating organisation. CNR manages Node coordination, operations, security and infrastructure roles; MARIS provides technical coordination, and Trust-IT Services coordinates stakeholder engagement and dissemination. The Node is undertaken with European ocean and marine-data services, research infrastructures, e-infrastructures and scientific organisations: CNR MARIS Trust-IT IFREMER SSBE Mercator Ocean International VLIZ CMCC EMBL CINECA GRNET NUBISWARE FORTH IRD OGS HCMR EMSO-ERIC ETT University of Liège EGI INGV SOCIB EuroGOOS SMHI EMBRC-ERIC SIOS IEEE OceanScope PokaPok Node helpdesk How can we help? Contact the helpdesk for EOSC-AAI sign-in problems, resource-access requests, service incidents or questions about using Node environments. Include the resource name, page address, time of the issue and any error message. Open a Node helpdesk request For scientific or data-policy questions, use the contact information provided by the relevant resource or catalogue record. EOSC Node | European Digital Twin Ocean is coordinated by CNR and operated with European marine-data, research-infrastructure, e-infrastructure and scientific partners. Supported by the EU-funded EOSC-Marine project , grant agreement No 101292903. The digital environments are powered by D4Science . EOSC AAI sign-in Node website Node page in EOSC Federation AUP Privacy Helpdesk",
-  "full_text": "European-DTO Gateway - Home We value your privacy This website uses cookies that help the website to function and also to track how you interact with our website. But for us to provide the best user experience, enable the specific cookies from Settings, and click on Accept. Read More Customise Reject All Accept All Powered by Customise Consent Preferences We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below. The cookies that are categorised as \"Necessary\" are stored on your browser as they are essential for enabling the basic functionalities of the site. ... Show more Necessary Always Active Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data. Cookie JSESSIONID Duration session Description New Relic uses this cookie to store a session identifier so that New Relic can monitor session counts for an application. Cookie COOKIE_SUPPORT Duration 1 year 1 month 4 days Description This cookie is set by the Liferay. This cookie is used for verifying whether the visitor browser support cookies. Cookie __cf_bm Duration 1 hour Description This cookie, set by Cloudflare, is used to support Cloudflare Bot Management. Functional Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features. No cookies to display. Analytics Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc. Cookie _ga_* Duration 1 year 1 month 4 days Description Google Analytics sets this cookie to store and count page views. Cookie _ga Duration 1 year 1 month 4 days Description Google Analytics sets this cookie to calculate visitor, session and campaign data and track site usage for the site's analytics report. The cookie stores information anonymously and assigns a randomly generated number to recognise unique visitors. Performance Performance cookies are used to understand and analyse the key performance indexes of the website which helps in delivering a better user experience for the visitors. Cookie GUEST_LANGUAGE_ID Duration 1 year 1 month 4 days Description This cookie is used to store the visitors prefered language ID. Advertisement Advertisement cookies are used to provide visitors with customised advertisements based on the pages you visited previously and to analyse the effectiveness of the ad campaigns. No cookies to display. Uncategorised Other uncategorised cookies are those that are being analysed and have not been classified into a category as yet. Cookie LFR_SESSION_STATE_20158 Duration session Description No description available. Cookie ckan_hide_header Duration session Description Description is currently not available. Cookie SERVER_VALIDATED Duration 1 day Description Description is currently not available. Cookie ckan Duration 1 year 1 month 4 days Description Description is currently not available. Reject All Save My Preferences Accept All Powered by Your session expired! Please try reload this page or logout Skip to Content Sign In Home Home Virtual Labs Catalogue Service Catalogue Home new A thematic node of the European Open Science Cloud EOSC Node | European Digital Twin Ocean Federating marine data, research environments, analytical services and computing resources for collaborative, FAIR and reproducible ocean science. Sign in with EOSC AAI Explore Resource Catalogue Explore Services Explore Research Environments This Node Landing Page is publicly accessible without login. Protected resources display an EOSC-AAI access route and their User Access Policy before users enter. Scope and users Resources Policies Governance Helpdesk EOSC Node in operation View the dedicated Node page on eosc.eu → Acknowledgement The development and operation of the EOSC Node | European Digital Twin Ocean are supported by the EOSC-Marine project : Operationalizing the EOSC Node | European Digital Twin Ocean to Support the EU Mission Ocean & Waters . EOSC-Marine has received funding from the European Union’s Horizon Europe Research and Innovation Actions programme under grant agreement No 101292903, managed by the European Research Executive Agency (REA). Funded by the European Union. Views and opinions expressed are, however, those of the author(s) only and do not necessarily reflect those of the European Union or REA. Neither the European Union nor the granting authority can be held responsible for them. Node scope Marine data and digital environments for the European Digital Twin Ocean The Node connects multidisciplinary marine data with collaborative research environments, cloud computing, storage, analytical methods and FAIR research products. Originating from the Blue-Cloud initiative, it supports the construction, execution and sharing of ocean-science workflows across climate, biodiversity, ecosystem monitoring, coastal dynamics, fisheries, marine restoration, physical and biogeochemical oceanography, and offshore renewable energy. Users can discover datasets and services, work in Virtual Research Environments and Virtual Labs, run notebooks and analytical methods, manage shared files, publish research products and collaborate across organisations. Intended users Marine, climate, biodiversity and environmental researchers Research infrastructures and marine-data providers Ocean-observing and modelling communities Environmental agencies, coastal managers and policy stakeholders Data stewards, research software engineers and service providers Students, educators and Blue Economy innovators Node capabilities From discovery to reproducible analysis 1 Discover Search multidisciplinary data, research products, methods and services through Node catalogues. 2 Collaborate Work in community-oriented VREs with shared workspaces, communication and controlled membership. 3 Compute Use JupyterLab, RStudio, Galaxy and the Collaborative Computing Platform on managed backends. 4 Integrate Combine observations, models and data from European Blue Data Infrastructures. 5 Publish Create documented, citable and reusable data products with provenance and persistent records. 6 Reuse Adapt transparent workflows and services for new scientific questions and Digital Twin Ocean uses. Responsible organisation CNR – Consiglio Nazionale delle Ricerche CNR coordinates the Node and operates its D4Science-based digital infrastructure with European marine-data, research-infrastructure and technology partners. Access principle Public information, federated access Public pages and catalogues are available anonymously. Interactive resources use EOSC-compliant federated authentication; each resource below states whether access is open, moderated or restricted. Research resources Open environments for marine research Every entry provides its purpose and User Access Policy. The D4Science Access and Acceptable Use Policy applies to all D4Science-hosted environments; datasets and software may carry additional conditions shown in their records. Carbon–Plankton Dynamics Open EOSC AAI Model and explore nutrient, plankton, organic-matter and carbon dynamics, supporting investigation of biological carbon sequestration and marine ecosystem responses. UAP: Any EOSC user may authenticate and access the VLab; no consortium invitation is required. AUP: D4Science AUP and resource-specific data/software conditions. Resource information AUP Coastal Currents from Observations Open EOSC AAI Integrate HF-radar, drifter and satellite-altimetry observations to produce improved coastal surface-current maps and support transport or pollution studies. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and attribution requirements of source observations. Resource information AUP EOSC Node EU DTO Lab Open EOSC AAI A general-purpose one-stop shop where researchers can discover and execute Node methods, use shared files, run notebooks or R analyses, and assemble workflows. UAP: Any EOSC user may authenticate and join the open Lab. AUP: D4Science AUP, fair-use quotas and method-specific conditions. Resource information AUP Ecosystem Workbench Open EOSC AAI Harmonise and analyse ecosystem-level Essential Ocean Variables and related observations to build quality-controlled, reusable marine ecosystem products. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions attached to input and generated resources. Resource information AUP Eutrophication Workbench Open EOSC AAI Integrate and qualify chlorophyll, nutrient and oxygen observations for eutrophication assessment, climatologies and environmental indicators. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and provider conditions for data and analytical outputs. Resource information AUP Global Fisheries Atlas Open EOSC AAI Provide harmonised global fisheries and fish-stock knowledge through the Fisheries Atlas, Global Tuna Atlas, GRSF, semantic queries and reproducible R workflows. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and citation requirements of fisheries records and products. Resource information AUP Integration of Coastal Ocean Observations along Europe Open EOSC AAI Combine European coastal observations for studies of transboundary transport and connectivity, extreme events and repeated ocean-glider sections. UAP: Any EOSC user may authenticate and access the ICOOE VLab. AUP: D4Science AUP and resource-specific data licences. Resource information AUP Marine Environmental Indicators Open EOSC AAI Compute and visualise Marine Heatwaves, Ocean Heat Content, TRIX and Storm Severity indicators for environmental assessment and decision support. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP and conditions attached to selected data products and algorithms. Resource information AUP Physics Workbench Open EOSC AAI Integrate, harmonise, quality-control and deduplicate in-situ temperature and salinity data for EOV products, reanalysis and data-driven applications. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions of the contributing Blue Data Infrastructures. Resource information AUP Consortium and synergy environments Specialised collaboration spaces These environments are connected to the Node but may apply project- or community-specific membership rules. Their access model is stated before users follow the access link. AQUARIUS VLab Moderated A collaborative environment for AQUARIUS consortium members to discover and execute methods, share files, run notebooks and R analyses, and assemble workflows. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the AQUARIUS community scope. AUP: D4Science AUP and AQUARIUS project or resource conditions. Resource information Project information AUP EOSC-Marine Project VLab Restricted A collaborative environment for EOSC-Marine consortium members to share project documents and materials, communicate and coordinate project activities. UAP: Access is restricted to authorised EOSC-Marine project members and granted by invitation or manager approval after EOSC-AAI authentication. AUP: D4Science AUP, project confidentiality rules and resource-specific conditions. Resource information AUP Ecological Restoration Lab Open EOSC AAI Support marine-restoration planning, implementation and monitoring with guided protocol tools, spatial prioritisation, image analysis and regional digital-twin demonstrators. UAP: Public information and selected tools are anonymous; the complete environment and protected applications are available to authenticated EOSC users. AUP: D4Science AUP and conditions attached to each dataset, model and application. Resource information AUP MARINERG-i Moderated Support the development of an integrated European research infrastructure for offshore renewable-energy testing, shared knowledge, data-management procedures and community collaboration. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the MARINERG-i community scope. AUP: D4Science AUP and MARINERG-i project or resource conditions. Resource information Project information AUP Access-status legend Public Available anonymously, although contribution functions may require authentication. Open EOSC AAI Any EOSC user may authenticate and join. Moderated An EOSC user submits a request reviewed by a VRE manager. Restricted Access is limited to an identified project or community. Node access and policies Clear conditions before access The public landing page, resource descriptions and catalogues can be consulted without login. Authentication is required only when a user enters a protected environment or invokes a protected service. EOSC AAI access Select Sign in with EOSC AAI , choose the academic or EOSC-compatible identity offered by the D4Science login service, authenticate with the identity provider, and return to the requested Node resource. Open the EOSC-compliant login → Acceptable Use Policy The policy covers authentication, VRE roles, open, moderated and private access models, permitted use, security, quotas, APIs and enforcement across D4Science-hosted Node resources. Read the Access and Acceptable Use Policy → User Access Policy Each resource card above states its access model. Authentication does not override membership rules: moderated access requires approval and restricted environments remain limited to authorised communities. View the live resource index → Resource conditions Source datasets, software and generated products retain their own licences, citation requirements and provider conditions. Users must consult the applicable catalogue record before reuse. Browse resource records → Privacy and data protection D4Science describes how personal data are processed, protected and retained when users access Gateway and VRE services. Read the privacy policy → EOSC Federation context The dedicated eosc.eu entry records the Node’s scope, capabilities, access points, status, coordination and participating organisations. Open the official Node entry → Governance Coordinated by CNR CNR – Consiglio Nazionale delle Ricerche is the coordinating organisation. CNR manages Node coordination, operations, security and infrastructure roles; MARIS provides technical coordination, and Trust-IT Services coordinates stakeholder engagement and dissemination. The Node is undertaken with European ocean and marine-data services, research infrastructures, e-infrastructures and scientific organisations: CNR MARIS Trust-IT IFREMER SSBE Mercator Ocean International VLIZ CMCC EMBL CINECA GRNET NUBISWARE FORTH IRD OGS HCMR EMSO-ERIC ETT University of Liège EGI INGV SOCIB EuroGOOS SMHI EMBRC-ERIC SIOS IEEE OceanScope PokaPok Node helpdesk How can we help? Contact the helpdesk for EOSC-AAI sign-in problems, resource-access requests, service incidents or questions about using Node environments. Include the resource name, page address, time of the issue and any error message. Open a Node helpdesk request For scientific or data-policy questions, use the contact information provided by the relevant resource or catalogue record. EOSC Node | European Digital Twin Ocean is coordinated by CNR and operated with European marine-data, research-infrastructure, e-infrastructure and scientific partners. Supported by the EU-funded EOSC-Marine project , grant agreement No 101292903. The digital environments are powered by D4Science . EOSC AAI sign-in Node website Node page in EOSC Federation AUP Privacy Helpdesk Terms of Use | Cookies Policy | Privacy Policy |",
+  "main_text": "A thematic node of the European Open Science Cloud EOSC Node | European Digital Twin Ocean Federating marine data, research environments, analytical services and computing resources for collaborative, FAIR and reproducible ocean science. Sign in with EOSC AAI Explore Resource Catalogue Explore Services Explore Research Environments This Node Landing Page is publicly accessible without login. Protected resources display an EOSC-AAI access route and their User Access Policy before users enter. Scope and users Resources Policies Governance Helpdesk EOSC Node in operation View the dedicated Node page on eosc.eu → Acknowledgement The development and operation of the EOSC Node | European Digital Twin Ocean are supported by the EOSC-Marine project : Operationalizing the EOSC Node | European Digital Twin Ocean to Support the EU Mission Ocean & Waters . EOSC-Marine has received funding from the European Union’s Horizon Europe Research and Innovation Actions programme under grant agreement No 101292903, managed by the European Research Executive Agency (REA). Funded by the European Union. Views and opinions expressed are, however, those of the author(s) only and do not necessarily reflect those of the European Union or REA. Neither the European Union nor the granting authority can be held responsible for them. Node scope Marine data and digital environments for the European Digital Twin Ocean The Node connects multidisciplinary marine data with collaborative research environments, cloud computing, storage, analytical methods and FAIR research products. Originating from the Blue-Cloud initiative, it supports the construction, execution and sharing of ocean-science workflows across climate, biodiversity, ecosystem monitoring, coastal dynamics, fisheries, marine restoration, physical and biogeochemical oceanography, and offshore renewable energy. Users can discover datasets and services, work in Virtual Research Environments and Virtual Labs, run notebooks and analytical methods, manage shared files, publish research products and collaborate across organisations. Intended users Marine, climate, biodiversity and environmental researchers Research infrastructures and marine-data providers Ocean-observing and modelling communities Environmental agencies, coastal managers and policy stakeholders Data stewards, research software engineers and service providers Students, educators and Blue Economy innovators Node capabilities From discovery to reproducible analysis 1 Discover Search multidisciplinary data, research products, methods and services through Node catalogues. 2 Collaborate Work in community-oriented VREs with shared workspaces, communication and controlled membership. 3 Compute Use JupyterLab, RStudio, Galaxy and the Collaborative Computing Platform on managed backends. 4 Integrate Combine observations, models and data from European Blue Data Infrastructures. 5 Publish Create documented, citable and reusable data products with provenance and persistent records. 6 Reuse Adapt transparent workflows and services for new scientific questions and Digital Twin Ocean uses. Responsible organisation CNR – Consiglio Nazionale delle Ricerche CNR coordinates the Node and operates its D4Science-based digital infrastructure with European marine-data, research-infrastructure and technology partners. Access principle Public information, federated access Public pages and catalogues are available anonymously. Interactive resources use EOSC-compliant federated authentication; each resource below states whether access is open, moderated or restricted. Research resources Open environments for marine research Every entry provides its purpose and User Access Policy. The D4Science Access and Acceptable Use Policy applies to all D4Science-hosted environments; datasets and software may carry additional conditions shown in their records. Carbon–Plankton Dynamics Open EOSC AAI Model and explore nutrient, plankton, organic-matter and carbon dynamics, supporting investigation of biological carbon sequestration and marine ecosystem responses. UAP: Any EOSC user may authenticate and access the VLab; no consortium invitation is required. AUP: D4Science AUP and resource-specific data/software conditions. Resource information AUP Coastal Currents from Observations Open EOSC AAI Integrate HF-radar, drifter and satellite-altimetry observations to produce improved coastal surface-current maps and support transport or pollution studies. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and attribution requirements of source observations. Resource information AUP EOSC Node EU DTO Lab Open EOSC AAI A general-purpose one-stop shop where researchers can discover and execute Node methods, use shared files, run notebooks or R analyses, and assemble workflows. UAP: Any EOSC user may authenticate and join the open Lab. AUP: D4Science AUP, fair-use quotas and method-specific conditions. Resource information AUP Ecosystem Workbench Open EOSC AAI Harmonise and analyse ecosystem-level Essential Ocean Variables and related observations to build quality-controlled, reusable marine ecosystem products. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions attached to input and generated resources. Resource information AUP Eutrophication Workbench Open EOSC AAI Integrate and qualify chlorophyll, nutrient and oxygen observations for eutrophication assessment, climatologies and environmental indicators. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and provider conditions for data and analytical outputs. Resource information AUP Global Fisheries Atlas Open EOSC AAI Provide harmonised global fisheries and fish-stock knowledge through the Fisheries Atlas, Global Tuna Atlas, GRSF, semantic queries and reproducible R workflows. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and citation requirements of fisheries records and products. Resource information AUP Integration of Coastal Ocean Observations along Europe Open EOSC AAI Combine European coastal observations for studies of transboundary transport and connectivity, extreme events and repeated ocean-glider sections. UAP: Any EOSC user may authenticate and access the ICOOE VLab. AUP: D4Science AUP and resource-specific data licences. Resource information AUP Marine Environmental Indicators Open EOSC AAI Compute and visualise Marine Heatwaves, Ocean Heat Content, TRIX and Storm Severity indicators for environmental assessment and decision support. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP and conditions attached to selected data products and algorithms. Resource information AUP Physics Workbench Open EOSC AAI Integrate, harmonise, quality-control and deduplicate in-situ temperature and salinity data for EOV products, reanalysis and data-driven applications. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions of the contributing Blue Data Infrastructures. Resource information AUP Consortium and synergy environments Specialised collaboration spaces These environments are connected to the Node but may apply project- or community-specific membership rules. Their access model is stated before users follow the access link. AQUARIUS VLab Moderated A collaborative environment for AQUARIUS consortium members to discover and execute methods, share files, run notebooks and R analyses, and assemble workflows. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the AQUARIUS community scope. AUP: D4Science AUP and AQUARIUS project or resource conditions. Resource information Project information AUP EOSC-Marine Project VLab Restricted A collaborative environment for EOSC-Marine consortium members to share project documents and materials, communicate and coordinate project activities. UAP: Access is restricted to authorised EOSC-Marine project members and granted by invitation or manager approval after EOSC-AAI authentication. AUP: D4Science AUP, project confidentiality rules and resource-specific conditions. Resource information AUP Ecological Restoration Lab Open EOSC AAI Support marine-restoration planning, implementation and monitoring with guided protocol tools, spatial prioritisation, image analysis and regional digital-twin demonstrators. UAP: Public information and selected tools are anonymous; the complete environment and protected applications are available to authenticated EOSC users. AUP: D4Science AUP and conditions attached to each dataset, model and application. Resource information AUP MARINERG-i Moderated Support the development of an integrated European research infrastructure for offshore renewable-energy testing, shared knowledge, data-management procedures and community collaboration. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the MARINERG-i community scope. AUP: D4Science AUP and MARINERG-i project or resource conditions. Resource information Project information AUP Access-status legend Public Available anonymously, although contribution functions may require authentication. Open EOSC AAI Any EOSC user may authenticate and join. Moderated An EOSC user submits a request reviewed by a VRE manager. Restricted Access is limited to an identified project or community. Node access and policies Clear conditions before access The public landing page, resource descriptions and catalogues can be consulted without login. Authentication is required only when a user enters a protected environment or invokes a protected service. EOSC AAI access Select Sign in with EOSC AAI , choose the academic or EOSC-compatible identity offered by the D4Science login service, authenticate with the identity provider, and return to the requested Node resource. Open the EOSC-compliant login → Acceptable Use Policy The policy covers authentication, VRE roles, open, moderated and private access models, permitted use, security, quotas, APIs and enforcement across D4Science-hosted Node resources. Read the Access and Acceptable Use Policy → User Access Policy Each resource card above states its access model. Authentication does not override membership rules: moderated access requires approval and restricted environments remain limited to authorised communities. View the live resource index → Resource conditions Source datasets, software and generated products retain their own licences, citation requirements and provider conditions. Users must consult the applicable catalogue record before reuse. Browse resource records → Privacy and data protection D4Science describes how personal data are processed, protected and retained when users access Gateway and VRE services. Read the privacy policy → EOSC Federation context The dedicated eosc.eu entry records the Node’s scope, capabilities, access points, status, coordination and participating organisations. Open the official Node entry → Governance Coordinated by CNR The EOSC Node European DTO is coordinated by CNR , Italy. CNR manages Node coordination, operations, security and infrastructure roles; and Trust-IT Services coordinates stakeholder engagement and dissemination. The Node is undertaken with European ocean and marine-data services, research infrastructures, e-infrastructures and scientific organisations that under the framework of the EOSC-Marine Horizon Europe project (2026-2029) , contribute effort to specific tasks: AWI CINECA CMCC EGI Foundation EMBL-EBI EMBRC-ERIC ETHZ FORTH HCMR IEEE IFREMER INGV IRD MARIS MERCATOR OCEAN NETFARM NOC NUBISWARE OCEANSCOPE OGS POKAPOK Seascape Belgium ULIEGE VLIZ Node helpdesk How can we help? Contact the helpdesk for EOSC-AAI sign-in problems, resource-access requests, service incidents or questions about using Node environments. Include the resource name, page address, time of the issue and any error message. Open a Node helpdesk request For scientific or data-policy questions, use the contact information provided by the relevant resource or catalogue record. EOSC Node | European Digital Twin Ocean is coordinated by CNR and operated with European marine-data, research-infrastructure, e-infrastructure and scientific partners. Supported by the EU-funded EOSC-Marine project , grant agreement No 101292903. The digital environments are powered by D4Science . EOSC AAI sign-in Node website Node page in EOSC Federation AUP Privacy Helpdesk",
+  "full_text": "European-DTO Gateway - Home We value your privacy This website uses cookies that help the website to function and also to track how you interact with our website. But for us to provide the best user experience, enable the specific cookies from Settings, and click on Accept. Read More Customise Reject All Accept All Powered by Customise Consent Preferences We use cookies to help you navigate efficiently and perform certain functions. You will find detailed information about all cookies under each consent category below. The cookies that are categorised as \"Necessary\" are stored on your browser as they are essential for enabling the basic functionalities of the site. ... Show more Necessary Always Active Necessary cookies are required to enable the basic features of this site, such as providing secure log-in or adjusting your consent preferences. These cookies do not store any personally identifiable data. Cookie JSESSIONID Duration session Description New Relic uses this cookie to store a session identifier so that New Relic can monitor session counts for an application. Cookie COOKIE_SUPPORT Duration 1 year 1 month 4 days Description This cookie is set by the Liferay. This cookie is used for verifying whether the visitor browser support cookies. Cookie __cf_bm Duration 1 hour Description This cookie, set by Cloudflare, is used to support Cloudflare Bot Management. Functional Functional cookies help perform certain functionalities like sharing the content of the website on social media platforms, collecting feedback, and other third-party features. No cookies to display. Analytics Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics such as the number of visitors, bounce rate, traffic source, etc. Cookie _ga_* Duration 1 year 1 month 4 days Description Google Analytics sets this cookie to store and count page views. Cookie _ga Duration 1 year 1 month 4 days Description Google Analytics sets this cookie to calculate visitor, session and campaign data and track site usage for the site's analytics report. The cookie stores information anonymously and assigns a randomly generated number to recognise unique visitors. Performance Performance cookies are used to understand and analyse the key performance indexes of the website which helps in delivering a better user experience for the visitors. Cookie GUEST_LANGUAGE_ID Duration 1 year 1 month 4 days Description This cookie is used to store the visitors prefered language ID. Advertisement Advertisement cookies are used to provide visitors with customised advertisements based on the pages you visited previously and to analyse the effectiveness of the ad campaigns. No cookies to display. Uncategorised Other uncategorised cookies are those that are being analysed and have not been classified into a category as yet. Cookie LFR_SESSION_STATE_20158 Duration session Description No description available. Cookie ckan_hide_header Duration session Description Description is currently not available. Cookie SERVER_VALIDATED Duration 1 day Description Description is currently not available. Cookie ckan Duration 1 year 1 month 4 days Description Description is currently not available. Reject All Save My Preferences Accept All Powered by Your session expired! Please try reload this page or logout Skip to Content Sign In Home Home Virtual Labs Catalogue Service Catalogue Home new A thematic node of the European Open Science Cloud EOSC Node | European Digital Twin Ocean Federating marine data, research environments, analytical services and computing resources for collaborative, FAIR and reproducible ocean science. Sign in with EOSC AAI Explore Resource Catalogue Explore Services Explore Research Environments This Node Landing Page is publicly accessible without login. Protected resources display an EOSC-AAI access route and their User Access Policy before users enter. Scope and users Resources Policies Governance Helpdesk EOSC Node in operation View the dedicated Node page on eosc.eu → Acknowledgement The development and operation of the EOSC Node | European Digital Twin Ocean are supported by the EOSC-Marine project : Operationalizing the EOSC Node | European Digital Twin Ocean to Support the EU Mission Ocean & Waters . EOSC-Marine has received funding from the European Union’s Horizon Europe Research and Innovation Actions programme under grant agreement No 101292903, managed by the European Research Executive Agency (REA). Funded by the European Union. Views and opinions expressed are, however, those of the author(s) only and do not necessarily reflect those of the European Union or REA. Neither the European Union nor the granting authority can be held responsible for them. Node scope Marine data and digital environments for the European Digital Twin Ocean The Node connects multidisciplinary marine data with collaborative research environments, cloud computing, storage, analytical methods and FAIR research products. Originating from the Blue-Cloud initiative, it supports the construction, execution and sharing of ocean-science workflows across climate, biodiversity, ecosystem monitoring, coastal dynamics, fisheries, marine restoration, physical and biogeochemical oceanography, and offshore renewable energy. Users can discover datasets and services, work in Virtual Research Environments and Virtual Labs, run notebooks and analytical methods, manage shared files, publish research products and collaborate across organisations. Intended users Marine, climate, biodiversity and environmental researchers Research infrastructures and marine-data providers Ocean-observing and modelling communities Environmental agencies, coastal managers and policy stakeholders Data stewards, research software engineers and service providers Students, educators and Blue Economy innovators Node capabilities From discovery to reproducible analysis 1 Discover Search multidisciplinary data, research products, methods and services through Node catalogues. 2 Collaborate Work in community-oriented VREs with shared workspaces, communication and controlled membership. 3 Compute Use JupyterLab, RStudio, Galaxy and the Collaborative Computing Platform on managed backends. 4 Integrate Combine observations, models and data from European Blue Data Infrastructures. 5 Publish Create documented, citable and reusable data products with provenance and persistent records. 6 Reuse Adapt transparent workflows and services for new scientific questions and Digital Twin Ocean uses. Responsible organisation CNR – Consiglio Nazionale delle Ricerche CNR coordinates the Node and operates its D4Science-based digital infrastructure with European marine-data, research-infrastructure and technology partners. Access principle Public information, federated access Public pages and catalogues are available anonymously. Interactive resources use EOSC-compliant federated authentication; each resource below states whether access is open, moderated or restricted. Research resources Open environments for marine research Every entry provides its purpose and User Access Policy. The D4Science Access and Acceptable Use Policy applies to all D4Science-hosted environments; datasets and software may carry additional conditions shown in their records. Carbon–Plankton Dynamics Open EOSC AAI Model and explore nutrient, plankton, organic-matter and carbon dynamics, supporting investigation of biological carbon sequestration and marine ecosystem responses. UAP: Any EOSC user may authenticate and access the VLab; no consortium invitation is required. AUP: D4Science AUP and resource-specific data/software conditions. Resource information AUP Coastal Currents from Observations Open EOSC AAI Integrate HF-radar, drifter and satellite-altimetry observations to produce improved coastal surface-current maps and support transport or pollution studies. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and attribution requirements of source observations. Resource information AUP EOSC Node EU DTO Lab Open EOSC AAI A general-purpose one-stop shop where researchers can discover and execute Node methods, use shared files, run notebooks or R analyses, and assemble workflows. UAP: Any EOSC user may authenticate and join the open Lab. AUP: D4Science AUP, fair-use quotas and method-specific conditions. Resource information AUP Ecosystem Workbench Open EOSC AAI Harmonise and analyse ecosystem-level Essential Ocean Variables and related observations to build quality-controlled, reusable marine ecosystem products. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions attached to input and generated resources. Resource information AUP Eutrophication Workbench Open EOSC AAI Integrate and qualify chlorophyll, nutrient and oxygen observations for eutrophication assessment, climatologies and environmental indicators. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and provider conditions for data and analytical outputs. Resource information AUP Global Fisheries Atlas Open EOSC AAI Provide harmonised global fisheries and fish-stock knowledge through the Fisheries Atlas, Global Tuna Atlas, GRSF, semantic queries and reproducible R workflows. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP plus licences and citation requirements of fisheries records and products. Resource information AUP Integration of Coastal Ocean Observations along Europe Open EOSC AAI Combine European coastal observations for studies of transboundary transport and connectivity, extreme events and repeated ocean-glider sections. UAP: Any EOSC user may authenticate and access the ICOOE VLab. AUP: D4Science AUP and resource-specific data licences. Resource information AUP Marine Environmental Indicators Open EOSC AAI Compute and visualise Marine Heatwaves, Ocean Heat Content, TRIX and Storm Severity indicators for environmental assessment and decision support. UAP: Any EOSC user may authenticate and access the VLab. AUP: D4Science AUP and conditions attached to selected data products and algorithms. Resource information AUP Physics Workbench Open EOSC AAI Integrate, harmonise, quality-control and deduplicate in-situ temperature and salinity data for EOV products, reanalysis and data-driven applications. UAP: Any EOSC user may authenticate and access the Workbench. AUP: D4Science AUP and conditions of the contributing Blue Data Infrastructures. Resource information AUP Consortium and synergy environments Specialised collaboration spaces These environments are connected to the Node but may apply project- or community-specific membership rules. Their access model is stated before users follow the access link. AQUARIUS VLab Moderated A collaborative environment for AQUARIUS consortium members to discover and execute methods, share files, run notebooks and R analyses, and assemble workflows. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the AQUARIUS community scope. AUP: D4Science AUP and AQUARIUS project or resource conditions. Resource information Project information AUP EOSC-Marine Project VLab Restricted A collaborative environment for EOSC-Marine consortium members to share project documents and materials, communicate and coordinate project activities. UAP: Access is restricted to authorised EOSC-Marine project members and granted by invitation or manager approval after EOSC-AAI authentication. AUP: D4Science AUP, project confidentiality rules and resource-specific conditions. Resource information AUP Ecological Restoration Lab Open EOSC AAI Support marine-restoration planning, implementation and monitoring with guided protocol tools, spatial prioritisation, image analysis and regional digital-twin demonstrators. UAP: Public information and selected tools are anonymous; the complete environment and protected applications are available to authenticated EOSC users. AUP: D4Science AUP and conditions attached to each dataset, model and application. Resource information AUP MARINERG-i Moderated Support the development of an integrated European research infrastructure for offshore renewable-energy testing, shared knowledge, data-management procedures and community collaboration. UAP: EOSC users may request access; membership is reviewed by the VRE managers against the MARINERG-i community scope. AUP: D4Science AUP and MARINERG-i project or resource conditions. Resource information Project information AUP Access-status legend Public Available anonymously, although contribution functions may require authentication. Open EOSC AAI Any EOSC user may authenticate and join. Moderated An EOSC user submits a request reviewed by a VRE manager. Restricted Access is limited to an identified project or community. Node access and policies Clear conditions before access The public landing page, resource descriptions and catalogues can be consulted without login. Authentication is required only when a user enters a protected environment or invokes a protected service. EOSC AAI access Select Sign in with EOSC AAI , choose the academic or EOSC-compatible identity offered by the D4Science login service, authenticate with the identity provider, and return to the requested Node resource. Open the EOSC-compliant login → Acceptable Use Policy The policy covers authentication, VRE roles, open, moderated and private access models, permitted use, security, quotas, APIs and enforcement across D4Science-hosted Node resources. Read the Access and Acceptable Use Policy → User Access Policy Each resource card above states its access model. Authentication does not override membership rules: moderated access requires approval and restricted environments remain limited to authorised communities. View the live resource index → Resource conditions Source datasets, software and generated products retain their own licences, citation requirements and provider conditions. Users must consult the applicable catalogue record before reuse. Browse resource records → Privacy and data protection D4Science describes how personal data are processed, protected and retained when users access Gateway and VRE services. Read the privacy policy → EOSC Federation context The dedicated eosc.eu entry records the Node’s scope, capabilities, access points, status, coordination and participating organisations. Open the official Node entry → Governance Coordinated by CNR The EOSC Node European DTO is coordinated by CNR , Italy. CNR manages Node coordination, operations, security and infrastructure roles; and Trust-IT Services coordinates stakeholder engagement and dissemination. The Node is undertaken with European ocean and marine-data services, research infrastructures, e-infrastructures and scientific organisations that under the framework of the EOSC-Marine Horizon Europe project (2026-2029) , contribute effort to specific tasks: AWI CINECA CMCC EGI Foundation EMBL-EBI EMBRC-ERIC ETHZ FORTH HCMR IEEE IFREMER INGV IRD MARIS MERCATOR OCEAN NETFARM NOC NUBISWARE OCEANSCOPE OGS POKAPOK Seascape Belgium ULIEGE VLIZ Node helpdesk How can we help? Contact the helpdesk for EOSC-AAI sign-in problems, resource-access requests, service incidents or questions about using Node environments. Include the resource name, page address, time of the issue and any error message. Open a Node helpdesk request For scientific or data-policy questions, use the contact information provided by the relevant resource or catalogue record. EOSC Node | European Digital Twin Ocean is coordinated by CNR and operated with European marine-data, research-infrastructure, e-infrastructure and scientific partners. Supported by the EU-funded EOSC-Marine project , grant agreement No 101292903. The digital environments are powered by D4Science . EOSC AAI sign-in Node website Node page in EOSC Federation AUP Privacy Helpdesk Terms of Use | Cookies Policy | Privacy Policy |",
   "links": [
     {
       "href": "https://eosc-dto.d4science.org/cookie-policy",
@@ -274,6 +274,141 @@
       "visible": true
     },
     {
+      "href": "http://www.cnr.it/",
+      "text": "CNR",
+      "visible": true
+    },
+    {
+      "href": "https://trust-itservices.com/",
+      "text": "Trust-IT Services",
+      "visible": true
+    },
+    {
+      "href": "https://doi.org/10.3030/101292903",
+      "text": "EOSC-Marine Horizon Europe project (2026-2029)",
+      "visible": true
+    },
+    {
+      "href": "http://www.awi.de/",
+      "text": "AWI",
+      "visible": true
+    },
+    {
+      "href": "http://www.cineca.it/",
+      "text": "CINECA",
+      "visible": true
+    },
+    {
+      "href": "http://www.cmcc.it/",
+      "text": "CMCC",
+      "visible": true
+    },
+    {
+      "href": "http://www.egi.eu/",
+      "text": "EGI Foundation",
+      "visible": true
+    },
+    {
+      "href": "https://www.ebi.ac.uk/",
+      "text": "EMBL-EBI",
+      "visible": true
+    },
+    {
+      "href": "https://www.embrc.eu/",
+      "text": "EMBRC-ERIC",
+      "visible": true
+    },
+    {
+      "href": "https://www.ethz.ch/",
+      "text": "ETHZ",
+      "visible": true
+    },
+    {
+      "href": "http://www.forth.gr/",
+      "text": "FORTH",
+      "visible": true
+    },
+    {
+      "href": "http://www.hcmr.gr/",
+      "text": "HCMR",
+      "visible": true
+    },
+    {
+      "href": "http://www.ieee.org/",
+      "text": "IEEE",
+      "visible": true
+    },
+    {
+      "href": "http://www.ifremer.fr/",
+      "text": "IFREMER",
+      "visible": true
+    },
+    {
+      "href": "http://www.ingv.it/",
+      "text": "INGV",
+      "visible": true
+    },
+    {
+      "href": "http://www.ird.fr/",
+      "text": "IRD",
+      "visible": true
+    },
+    {
+      "href": "http://www.maris.nl/",
+      "text": "MARIS",
+      "visible": true
+    },
+    {
+      "href": "http://www.mercator-ocean.fr/",
+      "text": "MERCATOR OCEAN",
+      "visible": true
+    },
+    {
+      "href": "https://www.netfarm.it/",
+      "text": "NETFARM",
+      "visible": true
+    },
+    {
+      "href": "https://www.noc.ac.uk/",
+      "text": "NOC",
+      "visible": true
+    },
+    {
+      "href": "https://www.nubisware.com/",
+      "text": "NUBISWARE",
+      "visible": true
+    },
+    {
+      "href": "https://www.ocean-scope.com/",
+      "text": "OCEANSCOPE",
+      "visible": true
+    },
+    {
+      "href": "http://www.ogs.trieste.it/",
+      "text": "OGS",
+      "visible": true
+    },
+    {
+      "href": "https://www.pokapok.org/",
+      "text": "POKAPOK",
+      "visible": true
+    },
+    {
+      "href": "https://www.seascapebelgium.be/",
+      "text": "Seascape Belgium",
+      "visible": true
+    },
+    {
+      "href": "http://www.ulg.ac.be/",
+      "text": "ULIEGE",
+      "visible": true
+    },
+    {
+      "href": "https://www.vliz.be/",
+      "text": "VLIZ",
+      "visible": true
+    },
+    {
       "href": "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new?issue%5Bassigned_to_id%5D=24684",
       "text": "Open a Node helpdesk request",
       "visible": true
@@ -360,7 +495,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc-dto.d4science.org/image/layout_set_logo?img_id=566574442&t=1793868212031",
+      "src": "https://eosc-dto.d4science.org/image/layout_set_logo?img_id=566574442&t=1796140464731",
       "alt": "European-DTO Gateway",
       "aria_label": "",
       "title": "",
@@ -368,7 +503,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567593&t=1794881733447",
+      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567593&t=1796158879165",
       "alt": "Page Icon",
       "aria_label": "",
       "title": "",
@@ -376,7 +511,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567706&t=1794881733448",
+      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567706&t=1796158879167",
       "alt": "Page Icon",
       "aria_label": "",
       "title": "",
@@ -876,6 +1011,168 @@
       "visible": true
     },
     {
+      "text": "CNR",
+      "href": "http://www.cnr.it/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Trust-IT Services",
+      "href": "https://trust-itservices.com/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EOSC-Marine Horizon Europe project (2026-2029)",
+      "href": "https://doi.org/10.3030/101292903",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "AWI",
+      "href": "http://www.awi.de/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "CINECA",
+      "href": "http://www.cineca.it/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "CMCC",
+      "href": "http://www.cmcc.it/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EGI Foundation",
+      "href": "http://www.egi.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EMBL-EBI",
+      "href": "https://www.ebi.ac.uk/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EMBRC-ERIC",
+      "href": "https://www.embrc.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "ETHZ",
+      "href": "https://www.ethz.ch/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "FORTH",
+      "href": "http://www.forth.gr/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "HCMR",
+      "href": "http://www.hcmr.gr/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "IEEE",
+      "href": "http://www.ieee.org/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "IFREMER",
+      "href": "http://www.ifremer.fr/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "INGV",
+      "href": "http://www.ingv.it/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "IRD",
+      "href": "http://www.ird.fr/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "MARIS",
+      "href": "http://www.maris.nl/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "MERCATOR OCEAN",
+      "href": "http://www.mercator-ocean.fr/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "NETFARM",
+      "href": "https://www.netfarm.it/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "NOC",
+      "href": "https://www.noc.ac.uk/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "NUBISWARE",
+      "href": "https://www.nubisware.com/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "OCEANSCOPE",
+      "href": "https://www.ocean-scope.com/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "OGS",
+      "href": "http://www.ogs.trieste.it/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "POKAPOK",
+      "href": "https://www.pokapok.org/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Seascape Belgium",
+      "href": "https://www.seascapebelgium.be/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "ULIEGE",
+      "href": "http://www.ulg.ac.be/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "VLIZ",
+      "href": "https://www.vliz.be/",
+      "tag": "a",
+      "visible": true
+    },
+    {
       "text": "Open a Node helpdesk request",
       "href": "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new?issue%5Bassigned_to_id%5D=24684",
       "tag": "a",
@@ -1322,7 +1619,7 @@
       "depth": 1,
       "parent_url": "",
       "http_status": 200,
-      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUschaYvVVIpaIVUqCJXHgk3lOhNq4djBY%2FP4e5JULUUCNl547j1zZ%2BwZika3vAx%2BbzbwGgB9VCKC88qahTUYGnB34N6UhIfNuiB771vklGJoW%2Bv8qMpQKjASRtY9U9FxaI%2BkUmi9E%2FKFRMuOqYzogd92IaUNxuNvfgdCN0hPFdo66620eiCTaLUsyHY8SevdeJfHmUxYnLEqj0UiuiOtc1lPWQps0kkRA6wMemF8QdIkHceMxSm7Z1N%2BkfH88olEj%2BBwyJaOEhJ9NNog7xsVJDjDrUCF3IgGkHvJ78rrNe%2BEXByXdG5p%2F%2Fcc5yDzWa%2FmQzo3d1A1ysC2K1dB9sztafYZPVfODq9105FXy1urlfyMSq3t%2B6LbmYeCeBeARFfWNcL%2FnYWN2HCjqrgepBwaoXRZVQ4QCZ0fuv78FvMv",
+      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
       "title": "Sign in to D4Science Accounts prod",
       "lang_attr": "en",
       "main_text": "D4science Support English Catalan (Català) Chinese (Simplified) (中文 (简体)) Dutch (Nederlands) English French (Français) German (Deutsch) Italian (Italiano) Japanese (日本語) Lithuanian (Lietuvių) Norwegian (Norsk) Polish (Polski) Portuguese (Brazil) (Português (Brasil)) Russian (русский) Slovak (Slovenčina) Spanish (Español) Swedish (Svenska) Turkish (Türkçe) Sign in to your account Username or email Password Remember me Forgot Password? Or sign in with Academic / other Google LinkedIn Twitter GitHub CNR-ISTI ORCID New user? Register Terms of Use | Cookies Policy | Privacy Policy",
@@ -1339,132 +1636,132 @@
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
           "text": "Catalan (Català)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
           "text": "Chinese (Simplified) (中文 (简体))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
           "text": "Dutch (Nederlands)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
           "text": "English",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
           "text": "French (Français)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
           "text": "German (Deutsch)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
           "text": "Italian (Italiano)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
           "text": "Japanese (日本語)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
           "text": "Lithuanian (Lietuvių)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
           "text": "Norwegian (Norsk)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
           "text": "Polish (Polski)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
           "text": "Portuguese (Brazil) (Português (Brasil))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
           "text": "Russian (русский)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
           "text": "Slovak (Slovenčina)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
           "text": "Spanish (Español)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
           "text": "Swedish (Svenska)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
           "text": "Turkish (Türkçe)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9",
           "text": "Forgot Password?",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "Academic / other",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "Google",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "LinkedIn",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "Twitter",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "GitHub",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "CNR-ISTI",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9&session_code=hZw_oKYU86E5QjGg4MWLIO0PxVPvE3iWPzJipfT2IJs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
           "text": "ORCID",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=XhrUA1nCxrk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzY3MmZiNmI1LTRjMDEtNDFkNS1hMGE1LWEyZjVjZjgxMmUxNyIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9",
           "text": "Register",
           "visible": true
         },
@@ -2405,7 +2702,7 @@
       ],
       "link_text": "Terms of Use",
       "depth": 2,
-      "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUschaYvVVIpaIVUqCJXHgk3lOhNq4djBY%2FP4e5JULUUCNl547j1zZ%2BwZika3vAx%2BbzbwGgB9VCKC88qahTUYGnB34N6UhIfNuiB771vklGJoW%2Bv8qMpQKjASRtY9U9FxaI%2BkUmi9E%2FKFRMuOqYzogd92IaUNxuNvfgdCN0hPFdo66620eiCTaLUsyHY8SevdeJfHmUxYnLEqj0UiuiOtc1lPWQps0kkRA6wMemF8QdIkHceMxSm7Z1N%2BkfH88olEj%2BBwyJaOEhJ9NNog7xsVJDjDrUCF3IgGkHvJ78rrNe%2BEXByXdG5p%2F%2Fcc5yDzWa%2FmQzo3d1A1ysC2K1dB9sztafYZPVfODq9105FXy1urlfyMSq3t%2B6LbmYeCeBeARFfWNcL%2FnYWN2HCjqrgepBwaoXRZVQ4QCZ0fuv78FvMv",
+      "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
       "http_status": 404,
       "final_url": "https://www.d4science.org/terms-of-use",
       "title": "Page not found | D4Science",
@@ -2637,7 +2934,7 @@
       "depth": 2,
       "parent_url": "https://eosc-dto.d4science.org/catalogue",
       "http_status": 200,
-      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvEichfVlNpagVUqWCUAss2FSuPaUWjh08No%2B%2FJ0nVUiRg67n3zJ0ZT5HXumFV8AezhtcA6KMKEZxX1sytwVCD24B7UwIe1quSHLxvkFGKoWms84ksUCgwAhLrnilvObRDUsG13nHxQqJFy1SGd8BvOxfCBuPxN78Drmuk5wptnPVWWN2TSbRclGSbjtM036U8lnI%2FiouCF%2FF4MCxiXqS7yWQ0kKmctFLEAEuDnhtfkjzNh3GWxXl2n43Z1YBlwycSPYLDPluepCT6qLVB1jUqSXCGWY4KmeE1IPOCbaqbFWuFjJ%2BWdGlp%2Fvec5iCzaadmfTo3cyBrZWDblmUQHXN7nn1KL5XT47VuW%2FJycWe1Ep9RpbV9n7c781AS7wKQ6Nq6mvu%2Fs2RJ1r8oGe97KYOaK11J6QCR0Nmx689vMfsC",
+      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZJPT8MwDMW%2FSm85dWm7raBonVRtQpo0ENqAA5fJTQ2LSJMSJ%2Fz59rSdNoYEXOP3fn62MyNodCvK4Pdmg68ByUclETqvrFlYQ6FBt0X3piTeb9YF23vfkuCcQtta50f1hKRCI3Fk3TOHjsN7JJegdQXyhUXLjqkM9MBvO0hpg%2FH0m98h6Ib4qcJbZ72VVg9kFq2WBdtlCUJ2Oa7iHCbjeFJPkxjyaRVn%2BTS5qGEiqyrtpEQBV4Y8GF%2BwLMnyOM3iZHyX5iJNxTR5ZNEDOhqyZaOERR%2BNNiT6RgULzggLpEgYaJCEl2JbXq9FJxRwXNK5pf3fc5yDzWe9Wgzp3Nxh3SiDu65cB9kzd6fZZ%2FxcOTtc66Yjr5a3Viv5GZVa2%2FdFtzOPBfMuIIuurGvA%2F50lHaXDi6rjp0EqsAGly7p2SMT4%2FND157eYfwE%3D",
       "title": "Sign in to D4Science Accounts prod",
       "lang_attr": "en",
       "main_text": "D4science Support English Catalan (Català) Chinese (Simplified) (中文 (简体)) Dutch (Nederlands) English French (Français) German (Deutsch) Italian (Italiano) Japanese (日本語) Lithuanian (Lietuvių) Norwegian (Norsk) Polish (Polski) Portuguese (Brazil) (Português (Brasil)) Russian (русский) Slovak (Slovenčina) Spanish (Español) Swedish (Svenska) Turkish (Türkçe) Sign in to your account Username or email Password Remember me Forgot Password? Or sign in with Academic / other Google LinkedIn Twitter GitHub CNR-ISTI ORCID New user? Register Terms of Use | Cookies Policy | Privacy Policy",
@@ -2654,132 +2951,132 @@
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
           "text": "Catalan (Català)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
           "text": "Chinese (Simplified) (中文 (简体))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
           "text": "Dutch (Nederlands)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
           "text": "English",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
           "text": "French (Français)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
           "text": "German (Deutsch)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
           "text": "Italian (Italiano)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
           "text": "Japanese (日本語)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
           "text": "Lithuanian (Lietuvių)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
           "text": "Norwegian (Norsk)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
           "text": "Polish (Polski)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
           "text": "Portuguese (Brazil) (Português (Brasil))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
           "text": "Russian (русский)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
           "text": "Slovak (Slovenčina)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
           "text": "Spanish (Español)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
           "text": "Swedish (Svenska)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
           "text": "Turkish (Türkçe)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9",
           "text": "Forgot Password?",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "Academic / other",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "Google",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "LinkedIn",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "Twitter",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "GitHub",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "CNR-ISTI",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9&session_code=G7W8mgKYchs4H1qUw9IIVkGz7w8u-pGdLlVlmpOBBCs",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
           "text": "ORCID",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=o44ApkPTIaM&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzA4MDAyYjBhLWRkZjctNDRhNC04NTY0LWE0MGI5OTc1ZDBkOSIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9",
           "text": "Register",
           "visible": true
         },
@@ -2837,7 +3134,7 @@
     "https://www.d4science.org/policies/access-and-acceptable-use (already fetched at depth 1)",
     "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new (already fetched at depth 1)"
   ],
-  "crawl_note": "depth 2: 64 link(s) on the landing page, 5 followed because they matched a checklist point, 15 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 4 page(s); fetch budget: 16 of 60 used",
+  "crawl_note": "depth 2: 91 link(s) on the landing page, 5 followed because they matched a checklist point, 15 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 4 page(s); fetch budget: 16 of 60 used",
   "scripted_links": [],
   "frames": []
 }

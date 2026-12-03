@@ -109,7 +109,7 @@ def test_the_published_run_has_latvia_and_geant_behind_the_firewall():
     """Pinned to the committed evidence: the two nodes whose screenshots show the challenge.
 
     GÉANT was behind the challenge in web-35 to web-44, was served in web-45 and
-    was behind it again in web-46 and web-47.
+    was behind it again in web-46 to web-48.
     """
     run = json.loads((ROOT / "results" / "results.json").read_text(encoding="utf-8"))
     behind = {n["id"] for n in run["nodes"] if all(r["verdict"] == "FIREWALL" for r in n["results"])}

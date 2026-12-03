@@ -1,6 +1,6 @@
 {
-  "run_id": "web-47",
-  "generated_at": "2026-11-21T18:41:20+00:00",
+  "run_id": "web-48",
+  "generated_at": "2026-12-03T16:20:45+00:00",
   "checklist": {
     "checklist_version": "3.2",
     "checklist_date": "2026-09-28",
@@ -112,7 +112,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://dev3.bbmri-eric.eu/eosc-node-bbmri-eric/",
-        "fetched_at": "2026-11-21T18:32:21+00:00",
+        "fetched_at": "2026-12-03T16:08:22+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "bbmri-eric.png",
@@ -572,7 +572,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.cern/",
-        "fetched_at": "2026-11-21T18:33:21+00:00",
+        "fetched_at": "2026-12-03T16:09:28+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 404); nothing disallowed",
         "screenshot": "cern.png",
@@ -744,7 +744,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 5875 characters of text rendered"
+            "HTTP 200 anonymously, 5868 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -870,7 +870,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 5875 characters of text rendered"
+            "HTTP 200 anonymously, 5868 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -996,7 +996,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.eosc.cz/en/about-eosc-cz/eosc-node-czechia",
-        "fetched_at": "2026-11-21T18:33:54+00:00",
+        "fetched_at": "2026-12-03T16:10:24+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-cz.png",
@@ -1099,7 +1099,7 @@
             "link_text": "EOSC CZ in data",
             "http_status": 200,
             "title": "EOSC CZ in data | EOSC - European Open Science Cloud",
-            "chars": 1833,
+            "chars": 1830,
             "error": ""
           },
           {
@@ -1505,12 +1505,12 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc-dto.d4science.org/",
-        "fetched_at": "2026-11-21T18:34:41+00:00",
+        "fetched_at": "2026-12-03T16:11:12+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-dto.png",
         "crawl_depth": 2,
-        "crawl_note": "depth 2: 64 link(s) on the landing page, 5 followed because they matched a checklist point, 15 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 4 page(s); fetch budget: 16 of 60 used",
+        "crawl_note": "depth 2: 91 link(s) on the landing page, 5 followed because they matched a checklist point, 15 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 4 page(s); fetch budget: 16 of 60 used",
         "children": [
           {
             "url": "https://www.d4science.org/policies/access-and-acceptable-use",
@@ -1542,7 +1542,7 @@
           },
           {
             "url": "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new?issue%5Bassigned_to_id%5D=24684",
-            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUschaYvVVIpaIVUqCJXHgk3lOhNq4djBY%2FP4e5JULUUCNl547j1zZ%2BwZika3vAx%2BbzbwGgB9VCKC88qahTUYGnB34N6UhIfNuiB771vklGJoW%2Bv8qMpQKjASRtY9U9FxaI%2BkUmi9E%2FKFRMuOqYzogd92IaUNxuNvfgdCN0hPFdo66620eiCTaLUsyHY8SevdeJfHmUxYnLEqj0UiuiOtc1lPWQps0kkRA6wMemF8QdIkHceMxSm7Z1N%2BkfH88olEj%2BBwyJaOEhJ9NNog7xsVJDjDrUCF3IgGkHvJ78rrNe%2BEXByXdG5p%2F%2Fcc5yDzWa%2FmQzo3d1A1ysC2K1dB9sztafYZPVfODq9105FXy1urlfyMSq3t%2B6LbmYeCeBeARFfWNcL%2FnYWN2HCjqrgepBwaoXRZVQ4QCZ0fuv78FvMv",
+            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
             "depth": 1,
             "parent_url": "",
             "selected_for": [
@@ -1614,7 +1614,7 @@
             "url": "https://www.d4science.org/terms-of-use",
             "final_url": "https://www.d4science.org/terms-of-use",
             "depth": 2,
-            "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUschaYvVVIpaIVUqCJXHgk3lOhNq4djBY%2FP4e5JULUUCNl547j1zZ%2BwZika3vAx%2BbzbwGgB9VCKC88qahTUYGnB34N6UhIfNuiB771vklGJoW%2Bv8qMpQKjASRtY9U9FxaI%2BkUmi9E%2FKFRMuOqYzogd92IaUNxuNvfgdCN0hPFdo66620eiCTaLUsyHY8SevdeJfHmUxYnLEqj0UiuiOtc1lPWQps0kkRA6wMemF8QdIkHceMxSm7Z1N%2BkfH88olEj%2BBwyJaOEhJ9NNog7xsVJDjDrUCF3IgGkHvJ78rrNe%2BEXByXdG5p%2F%2Fcc5yDzWa%2FmQzo3d1A1ysC2K1dB9sztafYZPVfODq9105FXy1urlfyMSq3t%2B6LbmYeCeBeARFfWNcL%2FnYWN2HCjqrgepBwaoXRZVQ4QCZ0fuv78FvMv",
+            "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
             "selected_for": [
               "5b"
             ],
@@ -1626,7 +1626,7 @@
           },
           {
             "url": "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new",
-            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvEichfVlNpagVUqWCUAss2FSuPaUWjh08No%2B%2FJ0nVUiRg67n3zJ0ZT5HXumFV8AezhtcA6KMKEZxX1sytwVCD24B7UwIe1quSHLxvkFGKoWms84ksUCgwAhLrnilvObRDUsG13nHxQqJFy1SGd8BvOxfCBuPxN78Drmuk5wptnPVWWN2TSbRclGSbjtM036U8lnI%2FiouCF%2FF4MCxiXqS7yWQ0kKmctFLEAEuDnhtfkjzNh3GWxXl2n43Z1YBlwycSPYLDPluepCT6qLVB1jUqSXCGWY4KmeE1IPOCbaqbFWuFjJ%2BWdGlp%2Fvec5iCzaadmfTo3cyBrZWDblmUQHXN7nn1KL5XT47VuW%2FJycWe1Ep9RpbV9n7c781AS7wKQ6Nq6mvu%2Fs2RJ1r8oGe97KYOaK11J6QCR0Nmx689vMfsC",
+            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZJPT8MwDMW%2FSm85dWm7raBonVRtQpo0ENqAA5fJTQ2LSJMSJ%2Fz59rSdNoYEXOP3fn62MyNodCvK4Pdmg68ByUclETqvrFlYQ6FBt0X3piTeb9YF23vfkuCcQtta50f1hKRCI3Fk3TOHjsN7JJegdQXyhUXLjqkM9MBvO0hpg%2FH0m98h6Ib4qcJbZ72VVg9kFq2WBdtlCUJ2Oa7iHCbjeFJPkxjyaRVn%2BTS5qGEiqyrtpEQBV4Y8GF%2BwLMnyOM3iZHyX5iJNxTR5ZNEDOhqyZaOERR%2BNNiT6RgULzggLpEgYaJCEl2JbXq9FJxRwXNK5pf3fc5yDzWe9Wgzp3Nxh3SiDu65cB9kzd6fZZ%2FxcOTtc66Yjr5a3Viv5GZVa2%2FdFtzOPBfMuIIuurGvA%2F50lHaXDi6rjp0EqsAGly7p2SMT4%2FND157eYfwE%3D",
             "depth": 2,
             "parent_url": "https://eosc-dto.d4science.org/catalogue",
             "selected_for": [
@@ -1680,7 +1680,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 15995 characters of text rendered"
+            "HTTP 200 anonymously, 16019 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -1690,14 +1690,19 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.",
           "evidence": [
-            "7 distinct external host(s) linked from the landing page",
+            "33 distinct external host(s) linked from the landing page",
             "aquarius-ri.eu (Project information)",
-            "doi.org (EOSC-Marine project)",
+            "doi.org (EOSC-Marine Horizon Europe project (2026-2029), EOSC-Marine project)",
             "eosc-dto.eu (Node website)",
             "support.d4science.org (Helpdesk, Open a Node helpdesk request)",
+            "trust-itservices.com (Trust-IT Services)",
+            "www.awi.de (AWI)",
+            "www.cineca.it (CINECA)",
+            "www.cmcc.it (CMCC)",
+            "www.cnr.it (CNR)",
             "www.cookieyes.com",
             "www.d4science.org (AUP, D4Science, D4Science Access and Acceptable Use Policy)",
-            "www.marinerg-i.eu (Project information)",
+            "www.ebi.ac.uk (EMBL-EBI)",
             "EOSC AAI indicators seen: EOSC AAI",
             "depth 1: 8 of 9 followed page(s) were served anonymously, so those are publicly accessible",
             "not served anonymously: https://www.d4science.org/terms-of-use -> HTTP 404"
@@ -1711,7 +1716,7 @@
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
             "opening main text: \"A thematic node of the European Open Science Cloud EOSC Node | European Digital Twin Ocean Federating marine data, research environments, analytical services and computing resources for collaborative, FAIR and reproducible ocean science. Sign in with EOSC AAI Explore Resource Catalogue Explore Services Explore Research Environments This Node Landing Page is publicly accessible without login. Prote...\"",
-            "organisation-like names found: AUP Consortium; CNR; CNR CNR; ERIC; European Research Executive Agency; OGS HCMR EMSO-ERIC ETT University"
+            "organisation-like names found: AUP Consortium; AWI CINECA CMCC EGI Foundation; CNR; ERIC; European Research Executive Agency; Italy. CNR"
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -1719,14 +1724,14 @@
           "point_id": "3",
           "title": "EOSC logo and official node name visible",
           "verdict": "MANUAL_REVIEW",
-          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the node name on the page is the official Tripartite-approved one — it was looked for and not found in the page body, which is not proof of absence, since the <title> is not searched.",
+          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the name found is this node's own — an approved name was found in the page body, but the list supplied is unscoped, so it does not say which node the name belongs to.",
           "evidence": [
             "EOSC-referencing image asset(s): 2",
             "img: EOSC Federation",
             "img: Official logo of EOSC Node European Digital Twin Ocean",
-            "NONE of the 18 approved name(s) for this node appear in the page body — the phrase \"EOSC Node\" does occur 6 times, but never followed by an approved name — note the <title> is not searched"
+            "approved name matched from the unscoped list: \"EOSC Node | European DTO\" (the page writes it \"EOSC Node European DTO\") — the list does not say which name belongs to which node, so this does not establish it is this node's own name"
           ],
-          "reviewer_action": "Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list."
+          "reviewer_action": "Confirm the EOSC logo is visible without scrolling. Confirm the matched name is this node's own; the list supplied does not say."
         },
         {
           "point_id": "4",
@@ -1746,8 +1751,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "64 outbound link(s) on the landing page",
-            "main text length: 12501 characters"
+            "91 outbound link(s) on the landing page",
+            "main text length: 12525 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -1806,7 +1811,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 15995 characters of text rendered"
+            "HTTP 200 anonymously, 16019 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -1816,14 +1821,19 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.",
           "evidence": [
-            "7 distinct external host(s) linked from the landing page",
+            "33 distinct external host(s) linked from the landing page",
             "aquarius-ri.eu (Project information)",
-            "doi.org (EOSC-Marine project)",
+            "doi.org (EOSC-Marine Horizon Europe project (2026-2029), EOSC-Marine project)",
             "eosc-dto.eu (Node website)",
             "support.d4science.org (Helpdesk, Open a Node helpdesk request)",
+            "trust-itservices.com (Trust-IT Services)",
+            "www.awi.de (AWI)",
+            "www.cineca.it (CINECA)",
+            "www.cmcc.it (CMCC)",
+            "www.cnr.it (CNR)",
             "www.cookieyes.com",
             "www.d4science.org (AUP, D4Science, D4Science Access and Acceptable Use Policy)",
-            "www.marinerg-i.eu (Project information)",
+            "www.ebi.ac.uk (EMBL-EBI)",
             "EOSC AAI indicators seen: EOSC AAI",
             "depth 1: 5 of 5 followed page(s) were served anonymously, so those are publicly accessible"
           ],
@@ -1836,7 +1846,7 @@
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
             "opening main text: \"A thematic node of the European Open Science Cloud EOSC Node | European Digital Twin Ocean Federating marine data, research environments, analytical services and computing resources for collaborative, FAIR and reproducible ocean science. Sign in with EOSC AAI Explore Resource Catalogue Explore Services Explore Research Environments This Node Landing Page is publicly accessible without login. Prote...\"",
-            "organisation-like names found: AUP Consortium; CNR; CNR CNR; ERIC; European Research Executive Agency; OGS HCMR EMSO-ERIC ETT University"
+            "organisation-like names found: AUP Consortium; AWI CINECA CMCC EGI Foundation; CNR; ERIC; European Research Executive Agency; Italy. CNR"
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -1844,14 +1854,14 @@
           "point_id": "3",
           "title": "EOSC logo and official node name visible",
           "verdict": "MANUAL_REVIEW",
-          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the node name on the page is the official Tripartite-approved one — it was looked for and not found in the page body, which is not proof of absence, since the <title> is not searched.",
+          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the name found is this node's own — an approved name was found in the page body, but the list supplied is unscoped, so it does not say which node the name belongs to.",
           "evidence": [
             "EOSC-referencing image asset(s): 2",
             "img: EOSC Federation",
             "img: Official logo of EOSC Node European Digital Twin Ocean",
-            "NONE of the 18 approved name(s) for this node appear in the page body — the phrase \"EOSC Node\" does occur 6 times, but never followed by an approved name — note the <title> is not searched"
+            "approved name matched from the unscoped list: \"EOSC Node | European DTO\" (the page writes it \"EOSC Node European DTO\") — the list does not say which name belongs to which node, so this does not establish it is this node's own name"
           ],
-          "reviewer_action": "Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list."
+          "reviewer_action": "Confirm the EOSC logo is visible without scrolling. Confirm the matched name is this node's own; the list supplied does not say."
         },
         {
           "point_id": "4",
@@ -1871,8 +1881,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "64 outbound link(s) on the landing page",
-            "main text length: 12501 characters"
+            "91 outbound link(s) on the landing page",
+            "main text length: 12525 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -1933,7 +1943,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.earth-data.eu/",
-        "fetched_at": "2026-11-21T18:35:21+00:00",
+        "fetched_at": "2026-12-03T16:11:55+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "data-terra.png",
@@ -1951,7 +1961,7 @@
             "link_text": "About",
             "http_status": 200,
             "title": "About – Data Terra EOSC Node",
-            "chars": 9291,
+            "chars": 9255,
             "error": ""
           },
           {
@@ -2020,7 +2030,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 4260 characters of text rendered"
+            "HTTP 200 anonymously, 4166 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -2045,7 +2055,7 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
-            "opening main text: \"Welcome to EOSC thematic node for Earth system, biodiversity and environmental sciences A digital gateway to FAIR-ready, multi-source data and cross-domain services supported by high-performance computing facilities Explore Our Resources Learn more Powered by Search for resources through EOSC Node Data Terra catalogues Search a dataset, a service… Search Browse by resource categories Research Prod...\"",
+            "opening main text: \"Welcome to EOSC thematic node for Earth system, biodiversity and environmental sciences A digital gateway to FAIR-ready, multi-source data and cross-domain services supported by high-performance computing facilities Explore Our Resources Learn more Powered by Search for EOSC Node Data Terra resources Search a dataset, a service… Search Browse by resource categories Research Products Discover and a...\"",
             "organisation-like names found: EOSC Federation EOSC Association",
             "about page one level down: https://www.earth-data.eu/about/ (HTTP 200) opening text: \"A thematic node within the European Open Science Cloud dedicated to Earth system, biodiversity, and environmental sciences About EOSC Node Data Terra Partnership landscape Node Coordination Governance and EOSC alignment Scope and users Architecture overview Ab...\""
           ],
@@ -2081,7 +2091,7 @@
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
             "55 outbound link(s) on the landing page",
-            "main text length: 3806 characters"
+            "main text length: 3712 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -2135,7 +2145,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 4260 characters of text rendered"
+            "HTTP 200 anonymously, 4166 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -2160,7 +2170,7 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
-            "opening main text: \"Welcome to EOSC thematic node for Earth system, biodiversity and environmental sciences A digital gateway to FAIR-ready, multi-source data and cross-domain services supported by high-performance computing facilities Explore Our Resources Learn more Powered by Search for resources through EOSC Node Data Terra catalogues Search a dataset, a service… Search Browse by resource categories Research Prod...\"",
+            "opening main text: \"Welcome to EOSC thematic node for Earth system, biodiversity and environmental sciences A digital gateway to FAIR-ready, multi-source data and cross-domain services supported by high-performance computing facilities Explore Our Resources Learn more Powered by Search for EOSC Node Data Terra resources Search a dataset, a service… Search Browse by resource categories Research Products Discover and a...\"",
             "organisation-like names found: EOSC Federation EOSC Association",
             "about page one level down: https://www.earth-data.eu/about/ (HTTP 200) opening text: \"A thematic node within the European Open Science Cloud dedicated to Earth system, biodiversity, and environmental sciences About EOSC Node Data Terra Partnership landscape Node Coordination Governance and EOSC alignment Scope and users Architecture overview Ab...\""
           ],
@@ -2196,7 +2206,7 @@
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
             "55 outbound link(s) on the landing page",
-            "main text length: 3806 characters"
+            "main text length: 3712 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -2252,12 +2262,12 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/",
-        "fetched_at": "2026-11-21T18:35:45+00:00",
+        "fetched_at": "2026-12-03T16:12:20+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-fi.png",
         "crawl_depth": 2,
-        "crawl_note": "depth 2: 103 link(s) on the landing page, 8 followed because they matched a checklist point, 37 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 6 page(s); fetch budget: 23 of 60 used",
+        "crawl_note": "depth 2: 104 link(s) on the landing page, 8 followed because they matched a checklist point, 38 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 6 page(s); fetch budget: 23 of 60 used",
         "children": [
           {
             "url": "https://research.csc.fi/terms-of-use/",
@@ -2299,7 +2309,7 @@
             "link_text": "User Access Policy and the Acceptable Use Policy",
             "http_status": 200,
             "title": "Node Policies - Services for Research",
-            "chars": 2599,
+            "chars": 2629,
             "error": ""
           },
           {
@@ -2327,7 +2337,7 @@
             "link_text": "Contact",
             "http_status": 200,
             "title": "Contact - Services for Research",
-            "chars": 467,
+            "chars": 497,
             "error": ""
           },
           {
@@ -2341,7 +2351,7 @@
             "link_text": "About",
             "http_status": 200,
             "title": "About - Services for Research",
-            "chars": 1149,
+            "chars": 1179,
             "error": ""
           },
           {
@@ -2355,7 +2365,7 @@
             "link_text": "EOSC Node Finland",
             "http_status": 200,
             "title": "EOSC Node Finland - Services for Research",
-            "chars": 1681,
+            "chars": 1711,
             "error": ""
           },
           {
@@ -2387,17 +2397,17 @@
             "error": ""
           },
           {
-            "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/",
-            "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/",
+            "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/eosc-aai-technical-guidelines/",
+            "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/eosc-aai-technical-guidelines/",
             "depth": 2,
             "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/",
             "selected_for": [
               "2"
             ],
-            "link_text": "Node Privacy Notice",
+            "link_text": "EOSC AAI Technical Guidelines",
             "http_status": 200,
-            "title": "Node Privacy Notice - Services for Research",
-            "chars": 9868,
+            "title": "EOSC AAI Technical Guidelines - Services for Research",
+            "chars": 2805,
             "error": ""
           },
           {
@@ -2415,45 +2425,45 @@
             "error": ""
           },
           {
+            "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/",
+            "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/",
+            "depth": 2,
+            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/contact/",
+            "selected_for": [
+              "2"
+            ],
+            "link_text": "Node Privacy Notice",
+            "http_status": 200,
+            "title": "Node Privacy Notice - Services for Research",
+            "chars": 9898,
+            "error": ""
+          },
+          {
             "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-organisations/",
             "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-organisations/",
             "depth": 2,
-            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/contact/",
+            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/",
             "selected_for": [
               "2"
             ],
             "link_text": "For organisations",
             "http_status": 200,
             "title": "For organisations - Services for Research",
-            "chars": 1037,
+            "chars": 1067,
             "error": ""
           },
           {
             "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-researchers/",
             "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-researchers/",
             "depth": 2,
-            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/",
+            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/",
             "selected_for": [
               "2"
             ],
             "link_text": "For researchers",
             "http_status": 200,
             "title": "For researchers - Services for Research",
-            "chars": 1286,
-            "error": ""
-          },
-          {
-            "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/the-eosc-federation/",
-            "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/the-eosc-federation/",
-            "depth": 2,
-            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/",
-            "selected_for": [
-              "2"
-            ],
-            "link_text": "The EOSC Federation",
-            "http_status": 200,
-            "title": "The EOSC Federation - Services for Research",
-            "chars": 1376,
+            "chars": 1316,
             "error": ""
           }
         ],
@@ -2461,6 +2471,7 @@
           "https://research.csc.fi/terms-of-use/data-processing-agreement/ (cap for point 5b)",
           "https://research.csc.fi/terms-of-use/export-restrictions-and-sanctions/ (cap for point 5b)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (cap for point 5b)",
+          "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/eosc-aai-technical-guidelines/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-organisations/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-researchers/ (cap for point 2)",
@@ -2516,8 +2527,7 @@
           "https://research.csc.fi/terms-of-use/export-restrictions-and-sanctions/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/ (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/data-processing-agreement/ (already fetched at depth 1)"
+          "https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/ (already fetched at depth 1)"
         ]
       },
       "results": [
@@ -2527,7 +2537,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 4059 characters of text rendered",
+            "HTTP 200 anonymously, 4089 characters of text rendered",
             "redirects followed: 1"
           ],
           "reviewer_action": ""
@@ -2547,7 +2557,7 @@
             "www.instagram.com (Instagram (External link))",
             "www.linkedin.com (LinkedIn (External link))",
             "www.youtube.com (YouTube (External link))",
-            "EOSC AAI indicators seen: EOSC AAI",
+            "EOSC AAI indicators seen: EOSC AAI, eosc-aai",
             "depth 1: 14 of 14 followed page(s) were served anonymously, so those are publicly accessible"
           ],
           "reviewer_action": "Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI."
@@ -2558,9 +2568,9 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
-            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland Pilot Node EOSC Node Finland is your gateway to Fi...\"",
+            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland Pilot Node EOSC Node...\"",
             "organisation-like names found: CSC; Copyright CSC; Docs CSC; IT Center; Policies CSC; Purchasing CSC",
-            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Com...\""
+            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open ...\""
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -2593,8 +2603,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "103 outbound link(s) on the landing page",
-            "main text length: 1499 characters"
+            "104 outbound link(s) on the landing page",
+            "main text length: 1529 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -2618,7 +2628,7 @@
           "message": "The landing page links to a User Access Policy, and the target was fetched and reads like a policy document.",
           "evidence": [
             "\"User Access Policy and the Acceptable Use Policy\" -> https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/",
-            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2599 chars, title: Node Policies - Services for Research",
+            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2629 chars, title: Node Policies - Services for Research",
             "policy wording found: Policy, terms"
           ],
           "reviewer_action": "Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
@@ -2653,7 +2663,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 4059 characters of text rendered",
+            "HTTP 200 anonymously, 4089 characters of text rendered",
             "redirects followed: 1"
           ],
           "reviewer_action": ""
@@ -2673,7 +2683,7 @@
             "www.instagram.com (Instagram (External link))",
             "www.linkedin.com (LinkedIn (External link))",
             "www.youtube.com (YouTube (External link))",
-            "EOSC AAI indicators seen: EOSC AAI",
+            "EOSC AAI indicators seen: EOSC AAI, eosc-aai",
             "depth 1: 8 of 8 followed page(s) were served anonymously, so those are publicly accessible"
           ],
           "reviewer_action": "Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI."
@@ -2684,9 +2694,9 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
-            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland Pilot Node EOSC Node Finland is your gateway to Fi...\"",
+            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland Pilot Node EOSC Node...\"",
             "organisation-like names found: CSC; Copyright CSC; Docs CSC; IT Center; Policies CSC; Purchasing CSC",
-            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Com...\""
+            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open ...\""
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -2719,8 +2729,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "103 outbound link(s) on the landing page",
-            "main text length: 1499 characters"
+            "104 outbound link(s) on the landing page",
+            "main text length: 1529 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -2744,7 +2754,7 @@
           "message": "The landing page links to a User Access Policy, and the target was fetched and reads like a policy document.",
           "evidence": [
             "\"User Access Policy and the Acceptable Use Policy\" -> https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/",
-            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2599 chars, title: Node Policies - Services for Research",
+            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2629 chars, title: Node Policies - Services for Research",
             "policy wording found: Policy, terms"
           ],
           "reviewer_action": "Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
@@ -2781,7 +2791,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.panosc.eu/panosc-eosc-node/",
-        "fetched_at": "2026-11-21T18:36:32+00:00",
+        "fetched_at": "2026-12-03T16:13:12+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "panosc.png",
@@ -2883,7 +2893,7 @@
             "link_text": "Training",
             "http_status": 200,
             "title": "Training Catalogue - Panosc",
-            "chars": 3406,
+            "chars": 3059,
             "error": ""
           },
           {
@@ -3245,7 +3255,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://portal.eudat.eu/welcome",
-        "fetched_at": "2026-11-21T18:37:07+00:00",
+        "fetched_at": "2026-12-03T16:13:46+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eudat.png",
@@ -3737,12 +3747,12 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.egi.eu/egi-node",
-        "fetched_at": "2026-11-21T18:37:55+00:00",
+        "fetched_at": "2026-12-03T16:14:35+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "egi.png",
         "crawl_depth": 2,
-        "crawl_note": "depth 2: 189 link(s) on the landing page, 5 followed because they matched a checklist point, 31 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 1 page(s); fetch budget: 34 of 60 used",
+        "crawl_note": "depth 2: 192 link(s) on the landing page, 5 followed because they matched a checklist point, 31 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 1 page(s); fetch budget: 34 of 60 used",
         "children": [
           {
             "url": "https://www.egi.eu/terms-of-use",
@@ -3899,7 +3909,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 7735 characters of text rendered"
+            "HTTP 200 anonymously, 7766 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -3961,7 +3971,7 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "189 outbound link(s) on the landing page",
+            "192 outbound link(s) on the landing page",
             "main text length: 5530 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
@@ -4019,7 +4029,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 7735 characters of text rendered"
+            "HTTP 200 anonymously, 7766 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -4081,7 +4091,7 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "189 outbound link(s) on the landing page",
+            "192 outbound link(s) on the landing page",
             "main text length: 5530 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
@@ -4141,7 +4151,7 @@
       "fetch": {
         "http_status": 403,
         "final_url": "https://geant.org/geant-eosc-node/?ki-cf-botcl=1",
-        "fetched_at": "2026-11-21T18:38:21+00:00",
+        "fetched_at": "2026-12-03T16:15:01+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 403); nothing disallowed",
         "screenshot": "geant.png",
@@ -4443,7 +4453,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.pl/",
-        "fetched_at": "2026-11-21T18:38:30+00:00",
+        "fetched_at": "2026-12-03T16:15:11+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-pl.png",
@@ -4805,7 +4815,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.it/",
-        "fetched_at": "2026-11-21T18:39:00+00:00",
+        "fetched_at": "2026-12-03T16:15:42+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-it.png",
@@ -5131,7 +5141,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.sk/",
-        "fetched_at": "2026-11-21T18:39:19+00:00",
+        "fetched_at": "2026-12-03T16:16:02+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-sk.png",
@@ -5163,7 +5173,7 @@
             "link_text": "Service Catalogue EOSC Node Slovakia service catalogue listing the production services of the node. It offers a public API, catalogue exchange and demonstrates harvesting of service catalogues from other EOSC nodes.",
             "http_status": 200,
             "title": "Service Catalogue",
-            "chars": 12749,
+            "chars": 12882,
             "error": ""
           },
           {
@@ -5177,7 +5187,7 @@
             "link_text": "Genome of Slovakia by Science Park, Comenius University in Bratislava, Slovakia open access TRL 8 production Genomic variant browser of Slovak population View in the catalogue",
             "http_status": 200,
             "title": "Service Catalogue",
-            "chars": 12749,
+            "chars": 12882,
             "error": ""
           }
         ],
@@ -5451,7 +5461,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc-lifesciences-connect.eu/home",
-        "fetched_at": "2026-11-21T18:39:38+00:00",
+        "fetched_at": "2026-12-03T16:16:22+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "life-sciences-connect.png",
@@ -5512,7 +5522,7 @@
             "link_text": "service catalogue",
             "http_status": 200,
             "title": "Home Page",
-            "chars": 670,
+            "chars": 70,
             "error": ""
           }
         ],
@@ -5560,7 +5570,7 @@
           "verdict": "MANUAL_REVIEW",
           "message": "No EOSC-referencing image asset was found in the markup. This is NOT proof of absence: a logo shown as a CSS background image, an SVG sprite reference, or a file named without \"eosc\" would all be missed by this check.",
           "evidence": [
-            "5 image/SVG element(s) examined, none referencing EOSC",
+            "6 image/SVG element(s) examined, none referencing EOSC",
             "mentions of EOSC in page text: 8",
             "NONE of the 18 approved name(s) for this node appear in the page body — note the <title> is not searched"
           ],
@@ -5677,7 +5687,7 @@
           "verdict": "MANUAL_REVIEW",
           "message": "No EOSC-referencing image asset was found in the markup. This is NOT proof of absence: a logo shown as a CSS background image, an SVG sprite reference, or a file named without \"eosc\" would all be missed by this check.",
           "evidence": [
-            "5 image/SVG element(s) examined, none referencing EOSC",
+            "6 image/SVG element(s) examined, none referencing EOSC",
             "mentions of EOSC in page text: 8",
             "NONE of the 18 approved name(s) for this node appear in the page body — note the <title> is not searched"
           ],
@@ -5761,7 +5771,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc-node.de/",
-        "fetched_at": "2026-11-21T18:40:10+00:00",
+        "fetched_at": "2026-12-03T16:16:56+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 404); nothing disallowed",
         "screenshot": "eosc-de.png",
@@ -6005,7 +6015,7 @@
       "fetch": {
         "http_status": 403,
         "final_url": "https://eosc.lv/en/",
-        "fetched_at": "2026-11-21T18:40:19+00:00",
+        "fetched_at": "2026-12-03T16:17:04+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 403); nothing disallowed",
         "screenshot": "eosc-lv.png",
@@ -6307,7 +6317,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.scholarlycommons.eu/home",
-        "fetched_at": "2026-11-21T18:40:29+00:00",
+        "fetched_at": "2026-12-03T16:17:14+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "scholarly-commons.png",
@@ -6367,7 +6377,7 @@
             "link_text": "Services",
             "http_status": 200,
             "title": "Discover services | EOSC Scholarly Commons Node",
-            "chars": 4252,
+            "chars": 5011,
             "error": ""
           }
         ],
@@ -6651,12 +6661,12 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://services.metrofood-services.eu/eosc",
-        "fetched_at": "2026-11-21T18:40:49+00:00",
+        "fetched_at": "2026-12-03T16:17:35+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "metrofood-ri.png",
         "crawl_depth": 2,
-        "crawl_note": "depth 2: 26 link(s) on the landing page, 2 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; 4 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 2 page(s); fetch budget: 37 of 60 used",
+        "crawl_note": "depth 2: 34 link(s) on the landing page, 1 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; 4 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 0 page(s); fetch budget: 35 of 60 used",
         "children": [
           {
             "url": "https://services.metrofood-services.eu/#contact",
@@ -6670,48 +6680,6 @@
             "http_status": 200,
             "title": "METROFOOD-RI · Digital Services",
             "chars": 1976,
-            "error": ""
-          },
-          {
-            "url": "https://catalogues.staging.metrofood-services.eu/",
-            "final_url": "https://catalogues.staging.metrofood-services.eu/",
-            "depth": 1,
-            "parent_url": "",
-            "selected_for": [
-              "5s"
-            ],
-            "link_text": "METROFOOD-RI EOSC Catalogue",
-            "http_status": 200,
-            "title": "Metrofood Catalogues",
-            "chars": 1975,
-            "error": ""
-          },
-          {
-            "url": "https://catalogues.staging.metrofood-services.eu/tos",
-            "final_url": "https://catalogues.staging.metrofood-services.eu/tos",
-            "depth": 2,
-            "parent_url": "https://catalogues.staging.metrofood-services.eu/",
-            "selected_for": [
-              "5b"
-            ],
-            "link_text": "Terms of use",
-            "http_status": 200,
-            "title": "Metrofood Catalogues",
-            "chars": 2307,
-            "error": ""
-          },
-          {
-            "url": "https://catalogues.staging.metrofood-services.eu/about",
-            "final_url": "https://catalogues.staging.metrofood-services.eu/about",
-            "depth": 2,
-            "parent_url": "https://catalogues.staging.metrofood-services.eu/",
-            "selected_for": [
-              "2"
-            ],
-            "link_text": "About",
-            "http_status": 200,
-            "title": "Metrofood Catalogues",
-            "chars": 1850,
             "error": ""
           }
         ],
@@ -6727,7 +6695,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 6183 characters of text rendered",
+            "HTTP 200 anonymously, 6207 characters of text rendered",
             "redirects followed: 3"
           ],
           "reviewer_action": ""
@@ -6738,16 +6706,15 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.",
           "evidence": [
-            "7 distinct external host(s) linked from the landing page",
+            "6 distinct external host(s) linked from the landing page",
             "catalogues.eosc.metrofood-services.eu (Visit EOSC Catalogues)",
             "catalogues.it.metrofood-services.eu (Visit METROFOOD-IT Catalogues)",
-            "catalogues.staging.metrofood-services.eu (METROFOOD-RI EOSC Catalogue)",
             "rm.metrofood-services.eu (Visit RM-App)",
             "www.enea.it (ENEA — Italian National Agency for New Technologies, Energy and Sustainable Economic Development)",
             "www.eosc-beyond.eu (METROFOOD-RI on EOSC Beyond ↗, Visit CESSDA, Visit Instruct-ERIC)",
             "www.metrofood.eu (METROFOOD-RI official website, METROFOOD-RI partner institutions, Privacy policy)",
             "EOSC AAI indicators seen: EOSC AAI",
-            "depth 1: 4 of 4 followed page(s) were served anonymously, so those are publicly accessible"
+            "depth 1: 1 of 1 followed page(s) were served anonymously, so those are publicly accessible"
           ],
           "reviewer_action": "Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI."
         },
@@ -6758,9 +6725,8 @@
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
             "meta description: \"Digital services hub of METROFOOD-RI — the European Research Infrastructure for metrology in food and nutrition. Access reference-material databases, service catalogues and node resources.\"",
-            "opening main text: \"Skip to main content METROFOOD-RI Digital Services Hub Services Contact metrofood.eu ↗ ☰ METROFOOD-RI Pilot Node Metrology-driven data for safe and sustainable food. Explore our offer METROFOOD-RI EOSC Catalogue Our digital ecosystem RM-App Search available reference materials in the agrifood area. Filter by parameter or matrix, or cross-search by matrix–analyte combination. Acceptable Use Policy ...\"",
-            "organisation-like names found: Casaccia Research Centre; ERIC; Italian National Agency; LifeWatch ERIC; Visit CESSDA LifeWatch ERIC; Visit LifeWatch ERIC",
-            "about page one level down: https://catalogues.staging.metrofood-services.eu/about (HTTP 200) opening text: \"Return to Metrofood page Who we are Etiam at pretium turpis. Sed tristique sed ante sit amet volutpat. Curabitur ex sapien, dictum eu magna feugiat, molestie scelerisque odio. Sed lorem turpis, fringilla at maximus quis, venenatis vitae sapien. Morbi vel leo a...\""
+            "opening main text: \"Skip to main content METROFOOD-RI Digital Services Hub Services Contact metrofood.eu ↗ ☰ EOSC Node | METROFOOD-RI Metrology-driven data for safe and sustainable food. Explore our offer View the dedicated Node Page on eosc.eu Our digital ecosystem RM-App Search available reference materials in the agrifood area. Filter by parameter or matrix, or cross-search by matrix–analyte combination. Acceptabl...\"",
+            "organisation-like names found: Casaccia Research Centre; ERIC; Italian National Agency; LifeWatch ERIC; Visit CESSDA LifeWatch ERIC; Visit LifeWatch ERIC"
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -6768,24 +6734,24 @@
           "point_id": "3",
           "title": "EOSC logo and official node name visible",
           "verdict": "MANUAL_REVIEW",
-          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the node name on the page is the official Tripartite-approved one — it was looked for and not found in the page body, which is not proof of absence, since the <title> is not searched.",
+          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the name found is this node's own — an approved name was found in the page body, but the list supplied is unscoped, so it does not say which node the name belongs to.",
           "evidence": [
             "EOSC-referencing image asset(s): 3",
             "img: EOSC logo",
             "img: EOSC Catalogues logo",
             "img: EOSC Beyond logo",
-            "NONE of the 18 approved name(s) for this node appear in the page body — note the <title> is not searched"
+            "approved name matched from the unscoped list: \"EOSC Node | METROFOOD-RI\" — the list does not say which name belongs to which node, so this does not establish it is this node's own name"
           ],
-          "reviewer_action": "Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list."
+          "reviewer_action": "Confirm the EOSC logo is visible without scrolling. Confirm the matched name is this node's own; the list supplied does not say."
         },
         {
           "point_id": "4",
           "title": "Link to the node's page on eosc.eu",
-          "verdict": "FAIL",
-          "message": "No link to eosc.eu was found on the landing page.",
+          "verdict": "PASS",
+          "message": "Links to a specific node entry under eosc.eu/building-the-eosc-federation.",
           "evidence": [
-            "26 link(s) examined, none pointing to eosc.eu",
-            "the node's dedicated page exists at https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri/ but is not linked from here"
+            "\"View the dedicated Node Page on eosc.eu\" -> https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri",
+            "\"EOSC Node METROFOOD-RI page on eosc.eu\" -> https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri"
           ],
           "reviewer_action": ""
         },
@@ -6795,8 +6761,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "26 outbound link(s) on the landing page",
-            "main text length: 6183 characters"
+            "34 outbound link(s) on the landing page",
+            "main text length: 6207 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -6804,28 +6770,27 @@
           "point_id": "5b",
           "title": "Acceptable Use Policy (AUP) accessible",
           "verdict": "PASS",
-          "message": "The landing page does not link to an Acceptable Use Policy itself, but a page it links to does. Checklist v3.2 accepts the policy on the NLP or on intermediate pages linked by the NLP. The policy page was fetched too.",
+          "message": "The landing page links to what appears to be an Acceptable Use Policy. The link target was not fetched (it is a DOCX document, which the tool does not download or read), so this is a pointer, not a verified document.",
           "evidence": [
-            "landing page -> https://catalogues.staging.metrofood-services.eu/ (\"METROFOOD-RI EOSC Catalogue\")",
-            "via https://catalogues.staging.metrofood-services.eu/: \"Terms of use\" -> https://catalogues.staging.metrofood-services.eu/tos",
-            "via https://catalogues.staging.metrofood-services.eu/tos: \"Metrofood Catalogues\" -> https://catalogues.staging.metrofood-services.eu/tos",
-            "via https://catalogues.staging.metrofood-services.eu/about: \"Terms of use\" -> https://catalogues.staging.metrofood-services.eu/tos"
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx",
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx",
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx",
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx"
           ],
-          "reviewer_action": "Confirm the policy covers every Node Exchange resource the landing page presents, and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
+          "reviewer_action": "Open the DOCX and confirm it is an Acceptable Use Policy, in English. No --depth setting will fetch it. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
         },
         {
           "point_id": "5c",
           "title": "User Access Policy (UAP) accessible",
-          "verdict": "MANUAL_REVIEW",
-          "message": "No pointer to a User Access Policy was found on the NLP, but it links to an Acceptable Use Policy. Checklist v3.2 allows the AUP and the UAP to be provided through the same, single document, so this may satisfy the point.",
+          "verdict": "PASS",
+          "message": "The landing page links to what appears to be a User Access Policy. The link target was not fetched (it is a DOCX document, which the tool does not download or read), so this is a pointer, not a verified document.",
           "evidence": [
-            "26 link(s) on the landing page examined, none matching a User Access Policy",
-            "4 linked page(s) read, none linking to a User Access Policy: https://services.metrofood-services.eu/#contact, https://catalogues.staging.metrofood-services.eu/, https://catalogues.staging.metrofood-services.eu/tos, https://catalogues.staging.metrofood-services.eu/about",
-            "named in the text without a link: Access Polic, User Access Polic",
-            "an Acceptable Use Policy via https://catalogues.staging.metrofood-services.eu/: \"Terms of use\" -> https://catalogues.staging.metrofood-services.eu/tos",
-            "an Acceptable Use Policy via https://catalogues.staging.metrofood-services.eu/tos: \"Metrofood Catalogues\" -> https://catalogues.staging.metrofood-services.eu/tos"
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx",
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx",
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx",
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx"
           ],
-          "reviewer_action": "Open the linked an Acceptable Use Policy and confirm it also serves as a User Access Policy for every Node Exchange resource the page presents. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
+          "reviewer_action": "Open the DOCX and confirm it is a User Access Policy, in English. No --depth setting will fetch it. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
         },
         {
           "point_id": "6",
@@ -6859,7 +6824,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 6183 characters of text rendered",
+            "HTTP 200 anonymously, 6207 characters of text rendered",
             "redirects followed: 3"
           ],
           "reviewer_action": ""
@@ -6870,16 +6835,15 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.",
           "evidence": [
-            "7 distinct external host(s) linked from the landing page",
+            "6 distinct external host(s) linked from the landing page",
             "catalogues.eosc.metrofood-services.eu (Visit EOSC Catalogues)",
             "catalogues.it.metrofood-services.eu (Visit METROFOOD-IT Catalogues)",
-            "catalogues.staging.metrofood-services.eu (METROFOOD-RI EOSC Catalogue)",
             "rm.metrofood-services.eu (Visit RM-App)",
             "www.enea.it (ENEA — Italian National Agency for New Technologies, Energy and Sustainable Economic Development)",
             "www.eosc-beyond.eu (METROFOOD-RI on EOSC Beyond ↗, Visit CESSDA, Visit Instruct-ERIC)",
             "www.metrofood.eu (METROFOOD-RI official website, METROFOOD-RI partner institutions, Privacy policy)",
             "EOSC AAI indicators seen: EOSC AAI",
-            "depth 1: 2 of 2 followed page(s) were served anonymously, so those are publicly accessible"
+            "depth 1: 1 of 1 followed page(s) were served anonymously, so those are publicly accessible"
           ],
           "reviewer_action": "Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI."
         },
@@ -6890,7 +6854,7 @@
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
             "meta description: \"Digital services hub of METROFOOD-RI — the European Research Infrastructure for metrology in food and nutrition. Access reference-material databases, service catalogues and node resources.\"",
-            "opening main text: \"Skip to main content METROFOOD-RI Digital Services Hub Services Contact metrofood.eu ↗ ☰ METROFOOD-RI Pilot Node Metrology-driven data for safe and sustainable food. Explore our offer METROFOOD-RI EOSC Catalogue Our digital ecosystem RM-App Search available reference materials in the agrifood area. Filter by parameter or matrix, or cross-search by matrix–analyte combination. Acceptable Use Policy ...\"",
+            "opening main text: \"Skip to main content METROFOOD-RI Digital Services Hub Services Contact metrofood.eu ↗ ☰ EOSC Node | METROFOOD-RI Metrology-driven data for safe and sustainable food. Explore our offer View the dedicated Node Page on eosc.eu Our digital ecosystem RM-App Search available reference materials in the agrifood area. Filter by parameter or matrix, or cross-search by matrix–analyte combination. Acceptabl...\"",
             "organisation-like names found: Casaccia Research Centre; ERIC; Italian National Agency; LifeWatch ERIC; Visit CESSDA LifeWatch ERIC; Visit LifeWatch ERIC"
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
@@ -6899,24 +6863,24 @@
           "point_id": "3",
           "title": "EOSC logo and official node name visible",
           "verdict": "MANUAL_REVIEW",
-          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the node name on the page is the official Tripartite-approved one — it was looked for and not found in the page body, which is not proof of absence, since the <title> is not searched.",
+          "message": "An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is \"clearly and visibly\" shown, and whether the name found is this node's own — an approved name was found in the page body, but the list supplied is unscoped, so it does not say which node the name belongs to.",
           "evidence": [
             "EOSC-referencing image asset(s): 3",
             "img: EOSC logo",
             "img: EOSC Catalogues logo",
             "img: EOSC Beyond logo",
-            "NONE of the 18 approved name(s) for this node appear in the page body — note the <title> is not searched"
+            "approved name matched from the unscoped list: \"EOSC Node | METROFOOD-RI\" — the list does not say which name belongs to which node, so this does not establish it is this node's own name"
           ],
-          "reviewer_action": "Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list."
+          "reviewer_action": "Confirm the EOSC logo is visible without scrolling. Confirm the matched name is this node's own; the list supplied does not say."
         },
         {
           "point_id": "4",
           "title": "Link to the node's page on eosc.eu",
-          "verdict": "FAIL",
-          "message": "No link to eosc.eu was found on the landing page.",
+          "verdict": "PASS",
+          "message": "Links to a specific node entry under eosc.eu/building-the-eosc-federation.",
           "evidence": [
-            "26 link(s) examined, none pointing to eosc.eu",
-            "the node's dedicated page exists at https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri/ but is not linked from here"
+            "\"View the dedicated Node Page on eosc.eu\" -> https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri",
+            "\"EOSC Node METROFOOD-RI page on eosc.eu\" -> https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri"
           ],
           "reviewer_action": ""
         },
@@ -6926,8 +6890,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "26 outbound link(s) on the landing page",
-            "main text length: 6183 characters"
+            "34 outbound link(s) on the landing page",
+            "main text length: 6207 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -6935,25 +6899,27 @@
           "point_id": "5b",
           "title": "Acceptable Use Policy (AUP) accessible",
           "verdict": "PASS",
-          "message": "The landing page does not link to an Acceptable Use Policy itself, but a page it links to does. Checklist v3.2 accepts the policy on the NLP or on intermediate pages linked by the NLP. The policy page itself was not fetched, so this is a pointer, not a verified document.",
+          "message": "The landing page links to what appears to be an Acceptable Use Policy. The link target was not fetched (it is a DOCX document, which the tool does not download or read), so this is a pointer, not a verified document.",
           "evidence": [
-            "landing page -> https://catalogues.staging.metrofood-services.eu/ (\"METROFOOD-RI EOSC Catalogue\")",
-            "via https://catalogues.staging.metrofood-services.eu/: \"Terms of use\" -> https://catalogues.staging.metrofood-services.eu/tos"
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx",
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx",
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx",
+            "\"Acceptable Use Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_AUP_DraftB.docx"
           ],
-          "reviewer_action": "Confirm the policy covers every Node Exchange resource the landing page presents, and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
+          "reviewer_action": "Open the DOCX and confirm it is an Acceptable Use Policy, in English. No --depth setting will fetch it. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
         },
         {
           "point_id": "5c",
           "title": "User Access Policy (UAP) accessible",
-          "verdict": "MANUAL_REVIEW",
-          "message": "No pointer to a User Access Policy was found on the NLP, but it links to an Acceptable Use Policy. Checklist v3.2 allows the AUP and the UAP to be provided through the same, single document, so this may satisfy the point.",
+          "verdict": "PASS",
+          "message": "The landing page links to what appears to be a User Access Policy. The link target was not fetched (it is a DOCX document, which the tool does not download or read), so this is a pointer, not a verified document.",
           "evidence": [
-            "26 link(s) on the landing page examined, none matching a User Access Policy",
-            "2 linked page(s) read, none linking to a User Access Policy: https://services.metrofood-services.eu/#contact, https://catalogues.staging.metrofood-services.eu/",
-            "named in the text without a link: Access Polic, User Access Polic",
-            "an Acceptable Use Policy via https://catalogues.staging.metrofood-services.eu/: \"Terms of use\" -> https://catalogues.staging.metrofood-services.eu/tos"
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx",
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx",
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx",
+            "\"User Access Policy\" -> https://services.metrofood-services.eu/METROFOOD-RI_EOSC_Node_UAP_DraftA.docx"
           ],
-          "reviewer_action": "Open the linked an Acceptable Use Policy and confirm it also serves as a User Access Policy for every Node Exchange resource the page presents. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
+          "reviewer_action": "Open the DOCX and confirm it is a User Access Policy, in English. No --depth setting will fetch it. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
         },
         {
           "point_id": "6",

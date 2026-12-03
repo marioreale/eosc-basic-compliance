@@ -2,7 +2,7 @@
   "node_id": "eosc-it",
   "node_name": "EOSC Node Italy",
   "requested_url": "https://eosc.it/",
-  "fetched_at": "2026-11-21T18:39:00+00:00",
+  "fetched_at": "2026-12-03T16:15:42+00:00",
   "final_url": "https://eosc.it/",
   "http_status": 200,
   "redirect_chain": [],
@@ -321,7 +321,7 @@
   ],
   "images": [
     {
-      "src": "https://eosc.it/image/layout_set_logo?img_id=498203629&t=1794571063466",
+      "src": "https://eosc.it/image/layout_set_logo?img_id=498203629&t=1796140845846",
       "alt": "EOSC Node | Italy",
       "aria_label": "",
       "title": "",
@@ -329,7 +329,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc.it/image/layout_icon?img_id=559203608&t=1795188599212",
+      "src": "https://eosc.it/image/layout_icon?img_id=559203608&t=1796275355833",
       "alt": "Page Icon",
       "aria_label": "",
       "title": "",
@@ -337,7 +337,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc.it/image/layout_icon?img_id=559202587&t=1795188599214",
+      "src": "https://eosc.it/image/layout_icon?img_id=559202587&t=1796275355834",
       "alt": "Page Icon",
       "aria_label": "",
       "title": "",
