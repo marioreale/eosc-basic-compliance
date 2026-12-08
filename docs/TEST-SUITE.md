@@ -364,7 +364,7 @@ does not record (section 3 of [the analysis workflow](ANALYSIS-WORKFLOW.md)), or
 capture date. For the full procedure of each case, with every file and
 command, see the worked examples in section 11. Each command writes to
 `results/`, the published run, by default. Add `--results /tmp/copy` to work on
-a copy first. The published run, `web-48`, covers all eighteen configured nodes, so `assess` on
+a copy first. The published run, `web-49`, covers all eighteen configured nodes, so `assess` on
 `results/` needs no `--skip`. To rebuild a run made with another node list, pass
 the node and name lists it was made with (`--nodes` and `--approved-names`), not
 `--skip`: from commit `77afd2c` for `web-37` and earlier runs with EBRAINS-RI,
@@ -812,9 +812,17 @@ The clone above uses HTTPS, so the first `git push` will ask for credentials. Gi
 
 ## 10. The published figures
 
-> **Run `web-48` (3 December 2026) is the published run.** It covers the eighteen nodes configured since 16 November 2026, when EBRAINS-RI was removed from `nodes.yaml`, the shipped default copy and both approved-name lists, and METROFOOD-RI (id `metrofood-ri`, `https://services.metrofood-services.eu/eosc`, approved name "EOSC Node | METROFOOD-RI") was added (commit `403e185`; approved list SHA-256 `6d8c249a…`). Since 11 November 2026 (commit `77afd2c`) a landing page that answers with a Cloudflare challenge is scored `FIREWALL` on all ten points rather than review (section 4 of the [analysis workflow](ANALYSIS-WORKFLOW.md); `tests/test_firewall.py`).
+> **Run `web-49` (8 December 2026) is the published run.** It covers the eighteen nodes configured since 16 November 2026, when EBRAINS-RI was removed from `nodes.yaml`, the shipped default copy and both approved-name lists, and METROFOOD-RI (id `metrofood-ri`, `https://services.metrofood-services.eu/eosc`, approved name "EOSC Node | METROFOOD-RI") was added (commit `403e185`; approved list SHA-256 `6d8c249a…`). Since 11 November 2026 (commit `77afd2c`) a landing page that answers with a Cloudflare challenge is scored `FIREWALL` on all ten points rather than review (section 4 of the [analysis workflow](ANALYSIS-WORKFLOW.md); `tests/test_firewall.py`).
 
-### Current run: web-48 at depth 2, 3 December 2026 (unreviewed)
+### Current run: web-49 at depth 2, 8 December 2026 (unreviewed)
+
+From `results/results.json`, run `web-49`, collected on 8 December 2026 between 06:44 and 06:54 UTC by the GitHub workflow ([run 48004641644](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48004641644), commit `d6cce27`) at `--depth 2`, under the re-issued checklist v3.2 and the eighteen-name list (SHA-256 `6d8c249a…`): **88 PASS, 3 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL, 0 ERROR** at depth 2 (87 / 3 / 70 / 20 / 0 at depth 1). It made 124 page requests (18 + 71 + 35; budget 35 of 60).
+
+**What changed against `web-48`.** Nothing: every verdict and every message is the same at both depths. The three FAILs are Germany 5b, 5c and 6; the twenty `FIREWALL` cells are Latvia and GÉANT. Offline, `uv run basic-check assess --run web-49` reproduces the run exactly, apart from the generation time (verified 8 December 2026, on the masked evidence).
+
+**Masking.** The placeholders of `web-48` were carried over (143 replacements, the same counts in every file); no new name was found. CERN's attribution strip was copied from the published copy again; the other changed screenshots show no personal name. The masking has not been reviewed by hand. The tests pinned to the published run expect the same figures as for `web-48` (eleven name matches).
+
+### Previous run: web-48 at depth 2, 3 December 2026 (unreviewed)
 
 From `results/results.json`, run `web-48`, collected on 3 December 2026 between 16:08 and 16:18 UTC by the GitHub workflow ([run 47146611315](https://github.com/marioreale/eosc-basic-compliance/actions/runs/47146611315), commit `f85555a`) at `--depth 2`, under the re-issued checklist v3.2 and the eighteen-name list (SHA-256 `6d8c249a…`): **88 PASS, 3 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL, 0 ERROR** at depth 2 (87 / 3 / 70 / 20 / 0 at depth 1). It made 124 page requests (18 + 71 + 35; budget 35 of 60).
 
@@ -829,7 +837,7 @@ From `results/results.json`, run `web-48`, collected on 3 December 2026 between 
 
 **What changed against `web-47`.** Two cells, at both depths, both METROFOOD-RI's, because its landing page changed. It now links "View the dedicated Node Page on eosc.eu" (`https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri`), so point 4 is PASS (was FAIL). It links an "Acceptable Use Policy" (`METROFOOD-RI_EOSC_Node_AUP_DraftB.docx`) and a "User Access Policy" (`METROFOOD-RI_EOSC_Node_UAP_DraftA.docx`), which the tool does not download, so 5c is PASS (was review) on a pointer only, and 5b stays PASS, now on the landing page's own link instead of the staging catalogue's "Terms of use". Two point 3 messages changed with no verdict change: METROFOOD-RI's and European DTO's page bodies now carry an approved name. Every other cell and message is as in `web-47`. The second hop changed one cell, as before: EOSC Node Poland point 6, review at depth 1 and PASS at depth 2.
 
-The three FAILs are Germany 5b, 5c and 6. The twenty `FIREWALL` cells are Latvia and GÉANT (HTTP 403, Cloudflare). Offline, `uv run basic-check assess --run web-48` reproduces the run exactly, apart from the generation time (verified 3 December 2026, on the masked evidence).
+The three FAILs are Germany 5b, 5c and 6. The twenty `FIREWALL` cells are Latvia and GÉANT (HTTP 403, Cloudflare). Offline, `uv run basic-check assess --run web-48` reproduced the run exactly, apart from the generation time (verified 3 December 2026, on the masked evidence).
 
 **Masking.** The placeholders of `web-47` were carried over by aligning each with the new evidence (143 replacements in twelve files); METROFOOD-RI has two fewer, because the pages naming its coordinator were not reached. The new text of every node was read for names not seen before, and none was found. CERN's screenshot changed and its masked attribution strip was copied from the published copy; the other changed screenshots show no personal name. The masking has not been reviewed by hand.
 

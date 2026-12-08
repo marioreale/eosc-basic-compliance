@@ -2,7 +2,7 @@
   "node_id": "eosc-dto",
   "node_name": "EOSC DTO (D4Science)",
   "requested_url": "https://eosc-dto.d4science.org/",
-  "fetched_at": "2026-12-03T16:11:12+00:00",
+  "fetched_at": "2026-12-08T06:47:29+00:00",
   "final_url": "https://eosc-dto.d4science.org/",
   "http_status": 200,
   "redirect_chain": [],
@@ -495,7 +495,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc-dto.d4science.org/image/layout_set_logo?img_id=566574442&t=1796140464731",
+      "src": "https://eosc-dto.d4science.org/image/layout_set_logo?img_id=566574442&t=1796501982650",
       "alt": "European-DTO Gateway",
       "aria_label": "",
       "title": "",
@@ -503,7 +503,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567593&t=1796158879165",
+      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567593&t=1796580306033",
       "alt": "Page Icon",
       "aria_label": "",
       "title": "",
@@ -511,7 +511,7 @@
       "inline_svg": false
     },
     {
-      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567706&t=1796158879167",
+      "src": "https://eosc-dto.d4science.org/image/layout_icon?img_id=566567706&t=1796580306035",
       "alt": "Page Icon",
       "aria_label": "",
       "title": "",
@@ -1619,7 +1619,7 @@
       "depth": 1,
       "parent_url": "",
       "http_status": 200,
-      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
+      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLNTsMwEIRfJTefEichDY3VRIpaIVUqCLXAgUvlOgu1cOzgtfl5e5JULUUCrt6Zb2d3PUPeqo7V3u31Gl49oAtqRLBOGj03Gn0LdgP2TQq4X69KsneuQ0Yp%2Bq4z1kVNhkKCFhAZ%2B0x5z6EDkgqu1I6LFxIseqbUfAB%2B27kQxmuHv%2FktcNUiPVVoZ40zwqiRTILloiTbpJmILC%2BKcJI1EGbTiyLcxSILeZ4nAqZxEmdpL0X0sNTouHYlSeM0D5M0jKd3cc6yS5YVjyR4AItjtjSKSfDRKo1saFQSbzUzHCUyzVtA5gTb1Ncr1gsZPy7p3NL97znOQarZoGZjOltZaFqpYduXGy8G5vY0%2B4yeK2eHa9305OXi1igpPoNaKfM%2B73fmoCTOeiDBlbEtd39nSaJkfJFN%2BDRKGbRcqrppLCASWh26%2FvwW1Rc%3D",
       "title": "Sign in to D4Science Accounts prod",
       "lang_attr": "en",
       "main_text": "D4science Support English Catalan (Català) Chinese (Simplified) (中文 (简体)) Dutch (Nederlands) English French (Français) German (Deutsch) Italian (Italiano) Japanese (日本語) Lithuanian (Lietuvių) Norwegian (Norsk) Polish (Polski) Portuguese (Brazil) (Português (Brasil)) Russian (русский) Slovak (Slovenčina) Spanish (Español) Swedish (Svenska) Turkish (Türkçe) Sign in to your account Username or email Password Remember me Forgot Password? Or sign in with Academic / other Google LinkedIn Twitter GitHub CNR-ISTI ORCID New user? Register Terms of Use | Cookies Policy | Privacy Policy",
@@ -1636,132 +1636,132 @@
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
           "text": "Catalan (Català)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
           "text": "Chinese (Simplified) (中文 (简体))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
           "text": "Dutch (Nederlands)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
           "text": "English",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
           "text": "French (Français)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
           "text": "German (Deutsch)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
           "text": "Italian (Italiano)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
           "text": "Japanese (日本語)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
           "text": "Lithuanian (Lietuvių)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
           "text": "Norwegian (Norsk)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
           "text": "Polish (Polski)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
           "text": "Portuguese (Brazil) (Português (Brasil))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
           "text": "Russian (русский)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
           "text": "Slovak (Slovenčina)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
           "text": "Spanish (Español)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
           "text": "Swedish (Svenska)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
           "text": "Turkish (Türkçe)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9",
           "text": "Forgot Password?",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "Academic / other",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "Google",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "LinkedIn",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "Twitter",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "GitHub",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "CNR-ISTI",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9&session_code=BPwGw0Uzh0L0d-eJdWPKKKFMbsRDm2ogqQzSmO14sGw",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9&session_code=d26g5fPAlI1WFWKgeJJXJvDH1GJPLyRCBgHoHeDziJo",
           "text": "ORCID",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=vvCjQhij-yk&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzE1MWI4NzQwLWY5NTMtNDJjNy1iYmEwLTVkMDY3ZWQyZGM0ZSIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=bCvm3tuuuN8&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzFkNWM0Njk5LTU0ZGUtNDgzOS1iMGM0LWE2NjFjZTgwMTA0MiIsInJtIjoicG9zdCJ9",
           "text": "Register",
           "visible": true
         },
@@ -2702,7 +2702,7 @@
       ],
       "link_text": "Terms of Use",
       "depth": 2,
-      "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
+      "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLNTsMwEIRfJTefEichDY3VRIpaIVUqCLXAgUvlOgu1cOzgtfl5e5JULUUCrt6Zb2d3PUPeqo7V3u31Gl49oAtqRLBOGj03Gn0LdgP2TQq4X69KsneuQ0Yp%2Bq4z1kVNhkKCFhAZ%2B0x5z6EDkgqu1I6LFxIseqbUfAB%2B27kQxmuHv%2FktcNUiPVVoZ40zwqiRTILloiTbpJmILC%2BKcJI1EGbTiyLcxSILeZ4nAqZxEmdpL0X0sNTouHYlSeM0D5M0jKd3cc6yS5YVjyR4AItjtjSKSfDRKo1saFQSbzUzHCUyzVtA5gTb1Ncr1gsZPy7p3NL97znOQarZoGZjOltZaFqpYduXGy8G5vY0%2B4yeK2eHa9305OXi1igpPoNaKfM%2B73fmoCTOeiDBlbEtd39nSaJkfJFN%2BDRKGbRcqrppLCASWh26%2FvwW1Rc%3D",
       "http_status": 404,
       "final_url": "https://www.d4science.org/terms-of-use",
       "title": "Page not found | D4Science",
@@ -2934,7 +2934,7 @@
       "depth": 2,
       "parent_url": "https://eosc-dto.d4science.org/catalogue",
       "http_status": 200,
-      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZJPT8MwDMW%2FSm85dWm7raBonVRtQpo0ENqAA5fJTQ2LSJMSJ%2Fz59rSdNoYEXOP3fn62MyNodCvK4Pdmg68ByUclETqvrFlYQ6FBt0X3piTeb9YF23vfkuCcQtta50f1hKRCI3Fk3TOHjsN7JJegdQXyhUXLjqkM9MBvO0hpg%2FH0m98h6Ib4qcJbZ72VVg9kFq2WBdtlCUJ2Oa7iHCbjeFJPkxjyaRVn%2BTS5qGEiqyrtpEQBV4Y8GF%2BwLMnyOM3iZHyX5iJNxTR5ZNEDOhqyZaOERR%2BNNiT6RgULzggLpEgYaJCEl2JbXq9FJxRwXNK5pf3fc5yDzWe9Wgzp3Nxh3SiDu65cB9kzd6fZZ%2FxcOTtc66Yjr5a3Viv5GZVa2%2FdFtzOPBfMuIIuurGvA%2F50lHaXDi6rjp0EqsAGly7p2SMT4%2FND157eYfwE%3D",
+      "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZJPT8MwDMW%2FSm85dem6rtuidVK1CWnSQIgBBy6TST0WkSYlTvjz7Wk7bYAEXOP3fn62MyeodSPK4A%2FmBl8Cko9KInReWbO0hkKNbovuVUm8u9kU7OB9Q4JzCk1jnR9UGUmFRuLAuicOLYd3SC5B60eQzyxatUxloAN%2B2UFKG4yn3%2FwOQdfEzxXeOOuttLons2i9Kthumo1ymWcQjwCyOBtXEM%2BgGsfZdD%2BCGebpZJS1UqKAa0MejC9YmqR5PEzjZHqb5CKbimTywKJ7dNRnSwcJi95rbUh0jQoWnBEWSJEwUCMJL8W2vNyIVijgtKTvluZ%2Fz2kOtph3atGncwuHVa0M7tpyFWTH3J1nn%2FPvyvnxWlcteb26tlrJj6jU2r4t2515LJh3AVl0YV0N%2Fu8sw8Gwf1FVvO%2BlAmtQuqwqh0SML45df36LxSc%3D",
       "title": "Sign in to D4Science Accounts prod",
       "lang_attr": "en",
       "main_text": "D4science Support English Catalan (Català) Chinese (Simplified) (中文 (简体)) Dutch (Nederlands) English French (Français) German (Deutsch) Italian (Italiano) Japanese (日本語) Lithuanian (Lietuvių) Norwegian (Norsk) Polish (Polski) Portuguese (Brazil) (Português (Brasil)) Russian (русский) Slovak (Slovenčina) Spanish (Español) Swedish (Svenska) Turkish (Türkçe) Sign in to your account Username or email Password Remember me Forgot Password? Or sign in with Academic / other Google LinkedIn Twitter GitHub CNR-ISTI ORCID New user? Register Terms of Use | Cookies Policy | Privacy Policy",
@@ -2951,132 +2951,132 @@
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ca",
           "text": "Catalan (Català)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=zh-CN",
           "text": "Chinese (Simplified) (中文 (简体))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=nl",
           "text": "Dutch (Nederlands)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=en",
           "text": "English",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=fr",
           "text": "French (Français)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=de",
           "text": "German (Deutsch)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=it",
           "text": "Italian (Italiano)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ja",
           "text": "Japanese (日本語)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=lt",
           "text": "Lithuanian (Lietuvių)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=no",
           "text": "Norwegian (Norsk)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pl",
           "text": "Polish (Polski)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=pt-BR",
           "text": "Portuguese (Brazil) (Português (Brasil))",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=ru",
           "text": "Russian (русский)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sk",
           "text": "Slovak (Slovenčina)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=es",
           "text": "Spanish (Español)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=sv",
           "text": "Swedish (Svenska)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/authenticate?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&execution=3da996bc-34a1-413e-8639-a98f61fef6dc&kc_locale=tr",
           "text": "Turkish (Türkçe)",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/reset-credentials?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9",
           "text": "Forgot Password?",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/eosc-oidc/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "Academic / other",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/google/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "Google",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/linkedin-openid-connect/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "LinkedIn",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/twitter/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "Twitter",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/github/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "GitHub",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/isti-keycloak-oidc/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "CNR-ISTI",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9&session_code=XPnYcFHw5poqcsNJitUfRxBs9aAHRilSf8UJTwqNYHU",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/broker/orcid/login?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9&session_code=4uRHQdM7cRgZwa7PcR1S8R_RFsU5BXGbtJt3y9WkfDw",
           "text": "ORCID",
           "visible": true
         },
         {
-          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=xVUm0nA19oU&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzIwZWEyODNiLTZhNDMtNGQ1MC1hNjViLTI2NTA3ZGE0Y2JiMSIsInJtIjoicG9zdCJ9",
+          "href": "https://accounts.d4science.org/auth/realms/d4science/login-actions/registration?client_id=redmine_production_d4science&tab_id=x2Pjrg8Fyoo&client_data=eyJydSI6Imh0dHBzOi8vc3VwcG9ydC5kNHNjaWVuY2Uub3JnL2F1dGgvc2FtbC9jYWxsYmFjayIsInJ0IjoiXzg0MzZjNjRhLTNhYTQtNDVkYS05YWQ1LTQ4ZjNhOWU2MjczNCIsInJtIjoicG9zdCJ9",
           "text": "Register",
           "visible": true
         },

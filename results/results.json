@@ -1,6 +1,6 @@
 {
-  "run_id": "web-48",
-  "generated_at": "2026-12-03T16:20:45+00:00",
+  "run_id": "web-49",
+  "generated_at": "2026-12-08T06:55:12+00:00",
   "checklist": {
     "checklist_version": "3.2",
     "checklist_date": "2026-09-28",
@@ -112,7 +112,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://dev3.bbmri-eric.eu/eosc-node-bbmri-eric/",
-        "fetched_at": "2026-12-03T16:08:22+00:00",
+        "fetched_at": "2026-12-08T06:44:59+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "bbmri-eric.png",
@@ -572,7 +572,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.cern/",
-        "fetched_at": "2026-12-03T16:09:28+00:00",
+        "fetched_at": "2026-12-08T06:46:05+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 404); nothing disallowed",
         "screenshot": "cern.png",
@@ -744,7 +744,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 5868 characters of text rendered"
+            "HTTP 200 anonymously, 5875 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -870,7 +870,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 5868 characters of text rendered"
+            "HTTP 200 anonymously, 5875 characters of text rendered"
           ],
           "reviewer_action": ""
         },
@@ -996,7 +996,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.eosc.cz/en/about-eosc-cz/eosc-node-czechia",
-        "fetched_at": "2026-12-03T16:10:24+00:00",
+        "fetched_at": "2026-12-08T06:46:38+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-cz.png",
@@ -1505,7 +1505,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc-dto.d4science.org/",
-        "fetched_at": "2026-12-03T16:11:12+00:00",
+        "fetched_at": "2026-12-08T06:47:29+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-dto.png",
@@ -1542,7 +1542,7 @@
           },
           {
             "url": "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new?issue%5Bassigned_to_id%5D=24684",
-            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
+            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLNTsMwEIRfJTefEichDY3VRIpaIVUqCLXAgUvlOgu1cOzgtfl5e5JULUUCrt6Zb2d3PUPeqo7V3u31Gl49oAtqRLBOGj03Gn0LdgP2TQq4X69KsneuQ0Yp%2Bq4z1kVNhkKCFhAZ%2B0x5z6EDkgqu1I6LFxIseqbUfAB%2B27kQxmuHv%2FktcNUiPVVoZ40zwqiRTILloiTbpJmILC%2BKcJI1EGbTiyLcxSILeZ4nAqZxEmdpL0X0sNTouHYlSeM0D5M0jKd3cc6yS5YVjyR4AItjtjSKSfDRKo1saFQSbzUzHCUyzVtA5gTb1Ncr1gsZPy7p3NL97znOQarZoGZjOltZaFqpYduXGy8G5vY0%2B4yeK2eHa9305OXi1igpPoNaKfM%2B73fmoCTOeiDBlbEtd39nSaJkfJFN%2BDRKGbRcqrppLCASWh26%2FvwW1Rc%3D",
             "depth": 1,
             "parent_url": "",
             "selected_for": [
@@ -1614,7 +1614,7 @@
             "url": "https://www.d4science.org/terms-of-use",
             "final_url": "https://www.d4science.org/terms-of-use",
             "depth": 2,
-            "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLLTsMwEEV%2FJTuvUsfpC6ymUtQKqVJBqDwWbCrHnlILxw4em8ffk6RqKRKw9dx7Zu6MZyhq0%2FAyhr3dwGsEDEmJCD5oZxfOYqzB34F%2F0xIeNuuC7ENokFOKsWmcDwM1QqnBShg4%2F0xFy6EdkkphTCXkC0mWLVNb0QG%2F7UJKF23A3%2FwehKmRniq08S446UxPJslqWZAtG7PqYjrK0t3leJiOcjlNq0pk6VhlkymoXMkRtFLECCuLQdhQkDzLJynL02x4zyacMT5kTyR5BI%2F9bPkgI8lHbSzyrlFBorfcCdTIragBeZD8rrxe81bIxXFJ55bmf88xB5nPOjXvp%2FNzD6rWFrZtWUXZMben7DN6rpwdrnXTklfLW2e0%2FExKY9z7ot1ZgIIEH9vUV87XIvw9Cxuw%2FkWrdNdLOdRCm1IpD4iEzg9df36L%2BRc%3D",
+            "parent_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZLNTsMwEIRfJTefEichDY3VRIpaIVUqCLXAgUvlOgu1cOzgtfl5e5JULUUCrt6Zb2d3PUPeqo7V3u31Gl49oAtqRLBOGj03Gn0LdgP2TQq4X69KsneuQ0Yp%2Bq4z1kVNhkKCFhAZ%2B0x5z6EDkgqu1I6LFxIseqbUfAB%2B27kQxmuHv%2FktcNUiPVVoZ40zwqiRTILloiTbpJmILC%2BKcJI1EGbTiyLcxSILeZ4nAqZxEmdpL0X0sNTouHYlSeM0D5M0jKd3cc6yS5YVjyR4AItjtjSKSfDRKo1saFQSbzUzHCUyzVtA5gTb1Ncr1gsZPy7p3NL97znOQarZoGZjOltZaFqpYduXGy8G5vY0%2B4yeK2eHa9305OXi1igpPoNaKfM%2B73fmoCTOeiDBlbEtd39nSaJkfJFN%2BDRKGbRcqrppLCASWh26%2FvwW1Rc%3D",
             "selected_for": [
               "5b"
             ],
@@ -1626,7 +1626,7 @@
           },
           {
             "url": "https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new",
-            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZJPT8MwDMW%2FSm85dWm7raBonVRtQpo0ENqAA5fJTQ2LSJMSJ%2Fz59rSdNoYEXOP3fn62MyNodCvK4Pdmg68ByUclETqvrFlYQ6FBt0X3piTeb9YF23vfkuCcQtta50f1hKRCI3Fk3TOHjsN7JJegdQXyhUXLjqkM9MBvO0hpg%2FH0m98h6Ib4qcJbZ72VVg9kFq2WBdtlCUJ2Oa7iHCbjeFJPkxjyaRVn%2BTS5qGEiqyrtpEQBV4Y8GF%2BwLMnyOM3iZHyX5iJNxTR5ZNEDOhqyZaOERR%2BNNiT6RgULzggLpEgYaJCEl2JbXq9FJxRwXNK5pf3fc5yDzWe9Wgzp3Nxh3SiDu65cB9kzd6fZZ%2FxcOTtc66Yjr5a3Viv5GZVa2%2FdFtzOPBfMuIIuurGvA%2F50lHaXDi6rjp0EqsAGly7p2SMT4%2FND157eYfwE%3D",
+            "final_url": "https://accounts.d4science.org/auth/realms/d4science/protocol/saml?SAMLRequest=fZJPT8MwDMW%2FSm85dem6rtuidVK1CWnSQIgBBy6TST0WkSYlTvjz7Wk7bYAEXOP3fn62MyeodSPK4A%2FmBl8Cko9KInReWbO0hkKNbovuVUm8u9kU7OB9Q4JzCk1jnR9UGUmFRuLAuicOLYd3SC5B60eQzyxatUxloAN%2B2UFKG4yn3%2FwOQdfEzxXeOOuttLons2i9Kthumo1ymWcQjwCyOBtXEM%2BgGsfZdD%2BCGebpZJS1UqKAa0MejC9YmqR5PEzjZHqb5CKbimTywKJ7dNRnSwcJi95rbUh0jQoWnBEWSJEwUCMJL8W2vNyIVijgtKTvluZ%2Fz2kOtph3atGncwuHVa0M7tpyFWTH3J1nn%2FPvyvnxWlcteb26tlrJj6jU2r4t2515LJh3AVl0YV0N%2Fu8sw8Gwf1FVvO%2BlAmtQuqwqh0SML45df36LxSc%3D",
             "depth": 2,
             "parent_url": "https://eosc-dto.d4science.org/catalogue",
             "selected_for": [
@@ -1943,7 +1943,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.earth-data.eu/",
-        "fetched_at": "2026-12-03T16:11:55+00:00",
+        "fetched_at": "2026-12-08T06:48:12+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "data-terra.png",
@@ -2262,12 +2262,12 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/",
-        "fetched_at": "2026-12-03T16:12:20+00:00",
+        "fetched_at": "2026-12-08T06:48:37+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-fi.png",
         "crawl_depth": 2,
-        "crawl_note": "depth 2: 104 link(s) on the landing page, 8 followed because they matched a checklist point, 38 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 6 page(s); fetch budget: 23 of 60 used",
+        "crawl_note": "depth 2: 105 link(s) on the landing page, 8 followed because they matched a checklist point, 40 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 6 page(s); fetch budget: 23 of 60 used",
         "children": [
           {
             "url": "https://research.csc.fi/terms-of-use/",
@@ -2280,7 +2280,7 @@
             "link_text": "Terms of use",
             "http_status": 200,
             "title": "Terms of use - Services for Research",
-            "chars": 16556,
+            "chars": 19493,
             "error": ""
           },
           {
@@ -2309,7 +2309,7 @@
             "link_text": "User Access Policy and the Acceptable Use Policy",
             "http_status": 200,
             "title": "Node Policies - Services for Research",
-            "chars": 2629,
+            "chars": 2649,
             "error": ""
           },
           {
@@ -2337,7 +2337,7 @@
             "link_text": "Contact",
             "http_status": 200,
             "title": "Contact - Services for Research",
-            "chars": 497,
+            "chars": 517,
             "error": ""
           },
           {
@@ -2351,7 +2351,7 @@
             "link_text": "About",
             "http_status": 200,
             "title": "About - Services for Research",
-            "chars": 1179,
+            "chars": 1199,
             "error": ""
           },
           {
@@ -2365,7 +2365,7 @@
             "link_text": "EOSC Node Finland",
             "http_status": 200,
             "title": "EOSC Node Finland - Services for Research",
-            "chars": 1711,
+            "chars": 1731,
             "error": ""
           },
           {
@@ -2407,7 +2407,7 @@
             "link_text": "EOSC AAI Technical Guidelines",
             "http_status": 200,
             "title": "EOSC AAI Technical Guidelines - Services for Research",
-            "chars": 2805,
+            "chars": 2825,
             "error": ""
           },
           {
@@ -2435,35 +2435,35 @@
             "link_text": "Node Privacy Notice",
             "http_status": 200,
             "title": "Node Privacy Notice - Services for Research",
-            "chars": 9898,
+            "chars": 9918,
+            "error": ""
+          },
+          {
+            "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/service-description/",
+            "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/service-description/",
+            "depth": 2,
+            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/",
+            "selected_for": [
+              "2"
+            ],
+            "link_text": "Service description",
+            "http_status": 200,
+            "title": "Service description - Services for Research",
+            "chars": 4653,
             "error": ""
           },
           {
             "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-organisations/",
             "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-organisations/",
             "depth": 2,
-            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/",
+            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/",
             "selected_for": [
               "2"
             ],
             "link_text": "For organisations",
             "http_status": 200,
             "title": "For organisations - Services for Research",
-            "chars": 1067,
-            "error": ""
-          },
-          {
-            "url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-researchers/",
-            "final_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-researchers/",
-            "depth": 2,
-            "parent_url": "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/",
-            "selected_for": [
-              "2"
-            ],
-            "link_text": "For researchers",
-            "http_status": 200,
-            "title": "For researchers - Services for Research",
-            "chars": 1316,
+            "chars": 1087,
             "error": ""
           }
         ],
@@ -2473,6 +2473,7 @@
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (cap for point 5b)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/eosc-aai-technical-guidelines/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/ (cap for point 2)",
+          "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/service-description/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-organisations/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/for-researchers/ (cap for point 2)",
           "https://research.csc.fi/eosc-the-finnish-candidate-node/about/the-eosc-federation/ (cap for point 2)",
@@ -2503,6 +2504,7 @@
           "https://research.csc.fi/commercial-use/pricing/ (per-node cap of 8)",
           "https://research.csc.fi/security/privacy-notice-for-remote-identification-service/ (per-node cap of 8)",
           "https://research.csc.fi/eosc-services/ (per-node cap of 8)",
+          "https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/service-description/ (per-node cap of 8)",
           "https://research.csc.fi/eosc-services/ (per-node cap of 8)",
           "https://research.csc.fi/eosc-services/ (per-node cap of 8)",
           "https://research.csc.fi/service-break (per-node cap of 8)",
@@ -2512,10 +2514,10 @@
           "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/data-processing-agreement/ (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/#1 (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/#2 (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/#3 (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/#31 (already fetched at depth 1)",
+          "https://research.csc.fi/terms-of-use/data-processing-agreement/ (already fetched at depth 1)",
+          "https://research.csc.fi/terms-of-use/data-processing-agreement/ (already fetched at depth 1)",
+          "https://research.csc.fi/support (already fetched at depth 1)",
+          "https://research.csc.fi/support (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/data-processing-agreement/ (already fetched at depth 1)",
@@ -2525,9 +2527,7 @@
           "https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/data-processing-agreement/ (already fetched at depth 1)",
           "https://research.csc.fi/terms-of-use/export-restrictions-and-sanctions/ (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)",
-          "https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/ (already fetched at depth 1)"
+          "https://research.csc.fi/terms-of-use/ (already fetched at depth 1)"
         ]
       },
       "results": [
@@ -2537,7 +2537,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 4089 characters of text rendered",
+            "HTTP 200 anonymously, 4031 characters of text rendered",
             "redirects followed: 1"
           ],
           "reviewer_action": ""
@@ -2568,9 +2568,9 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
-            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland Pilot Node EOSC Node...\"",
+            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland ...\"",
             "organisation-like names found: CSC; Copyright CSC; Docs CSC; IT Center; Policies CSC; Purchasing CSC",
-            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open ...\""
+            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC...\""
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -2603,8 +2603,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "104 outbound link(s) on the landing page",
-            "main text length: 1529 characters"
+            "105 outbound link(s) on the landing page",
+            "main text length: 1549 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -2616,7 +2616,7 @@
           "evidence": [
             "\"Terms of use\" -> https://research.csc.fi/terms-of-use/",
             "\"Prerequisites and responsibilities for a CSC project manager\" -> https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/",
-            "followed: https://research.csc.fi/terms-of-use/ -> HTTP 200, 16556 chars, title: Terms of use - Services for Research",
+            "followed: https://research.csc.fi/terms-of-use/ -> HTTP 200, 19493 chars, title: Terms of use - Services for Research",
             "policy wording found: Terms, comply, conditions, permitted"
           ],
           "reviewer_action": "Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
@@ -2628,7 +2628,7 @@
           "message": "The landing page links to a User Access Policy, and the target was fetched and reads like a policy document.",
           "evidence": [
             "\"User Access Policy and the Acceptable Use Policy\" -> https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/",
-            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2629 chars, title: Node Policies - Services for Research",
+            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2649 chars, title: Node Policies - Services for Research",
             "policy wording found: Policy, terms"
           ],
           "reviewer_action": "Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
@@ -2663,7 +2663,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 4089 characters of text rendered",
+            "HTTP 200 anonymously, 4031 characters of text rendered",
             "redirects followed: 1"
           ],
           "reviewer_action": ""
@@ -2694,9 +2694,9 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Requires reading the page: \"clearly state\" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.",
           "evidence": [
-            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland Pilot Node EOSC Node...\"",
+            "opening main text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland ...\"",
             "organisation-like names found: CSC; Copyright CSC; Docs CSC; IT Center; Policies CSC; Purchasing CSC",
-            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open ...\""
+            "about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: \"Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC...\""
           ],
           "reviewer_action": "Read the extracted text and confirm all three elements are present and clear."
         },
@@ -2729,8 +2729,8 @@
           "verdict": "MANUAL_REVIEW",
           "message": "Quantifies over \"all Node Exchange research resources offered by the Node\", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.",
           "evidence": [
-            "104 outbound link(s) on the landing page",
-            "main text length: 1529 characters"
+            "105 outbound link(s) on the landing page",
+            "main text length: 1549 characters"
           ],
           "reviewer_action": "List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata."
         },
@@ -2742,7 +2742,7 @@
           "evidence": [
             "\"Terms of use\" -> https://research.csc.fi/terms-of-use/",
             "\"Prerequisites and responsibilities for a CSC project manager\" -> https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/",
-            "followed: https://research.csc.fi/terms-of-use/ -> HTTP 200, 16556 chars, title: Terms of use - Services for Research",
+            "followed: https://research.csc.fi/terms-of-use/ -> HTTP 200, 19493 chars, title: Terms of use - Services for Research",
             "policy wording found: Terms, comply, conditions, permitted"
           ],
           "reviewer_action": "Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
@@ -2754,7 +2754,7 @@
           "message": "The landing page links to a User Access Policy, and the target was fetched and reads like a policy document.",
           "evidence": [
             "\"User Access Policy and the Acceptable Use Policy\" -> https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/",
-            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2629 chars, title: Node Policies - Services for Research",
+            "followed: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ -> HTTP 200, 2649 chars, title: Node Policies - Services for Research",
             "policy wording found: Policy, terms"
           ],
           "reviewer_action": "Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read."
@@ -2791,7 +2791,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.panosc.eu/panosc-eosc-node/",
-        "fetched_at": "2026-12-03T16:13:12+00:00",
+        "fetched_at": "2026-12-08T06:49:30+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "panosc.png",
@@ -2823,7 +2823,7 @@
             "link_text": "Contact",
             "http_status": 200,
             "title": "Contact us - Panosc",
-            "chars": 2445,
+            "chars": 1984,
             "error": ""
           },
           {
@@ -2893,7 +2893,7 @@
             "link_text": "Training",
             "http_status": 200,
             "title": "Training Catalogue - Panosc",
-            "chars": 3059,
+            "chars": 3406,
             "error": ""
           },
           {
@@ -3255,7 +3255,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://portal.eudat.eu/welcome",
-        "fetched_at": "2026-12-03T16:13:46+00:00",
+        "fetched_at": "2026-12-08T06:50:13+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eudat.png",
@@ -3747,7 +3747,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://www.egi.eu/egi-node",
-        "fetched_at": "2026-12-03T16:14:35+00:00",
+        "fetched_at": "2026-12-08T06:51:02+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "egi.png",
@@ -3821,7 +3821,7 @@
             "link_text": "Services for Research",
             "http_status": 200,
             "title": "EGI Federation - Services for Research",
-            "chars": 6212,
+            "chars": 6236,
             "error": ""
           },
           {
@@ -4151,7 +4151,7 @@
       "fetch": {
         "http_status": 403,
         "final_url": "https://geant.org/geant-eosc-node/?ki-cf-botcl=1",
-        "fetched_at": "2026-12-03T16:15:01+00:00",
+        "fetched_at": "2026-12-08T06:51:27+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 403); nothing disallowed",
         "screenshot": "geant.png",
@@ -4453,7 +4453,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.pl/",
-        "fetched_at": "2026-12-03T16:15:11+00:00",
+        "fetched_at": "2026-12-08T06:51:36+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-pl.png",
@@ -4815,7 +4815,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.it/",
-        "fetched_at": "2026-12-03T16:15:42+00:00",
+        "fetched_at": "2026-12-08T06:52:08+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-it.png",
@@ -5141,7 +5141,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.sk/",
-        "fetched_at": "2026-12-03T16:16:02+00:00",
+        "fetched_at": "2026-12-08T06:52:28+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "eosc-sk.png",
@@ -5173,7 +5173,7 @@
             "link_text": "Service Catalogue EOSC Node Slovakia service catalogue listing the production services of the node. It offers a public API, catalogue exchange and demonstrates harvesting of service catalogues from other EOSC nodes.",
             "http_status": 200,
             "title": "Service Catalogue",
-            "chars": 12882,
+            "chars": 9473,
             "error": ""
           },
           {
@@ -5187,7 +5187,7 @@
             "link_text": "Genome of Slovakia by Science Park, Comenius University in Bratislava, Slovakia open access TRL 8 production Genomic variant browser of Slovak population View in the catalogue",
             "http_status": 200,
             "title": "Service Catalogue",
-            "chars": 12882,
+            "chars": 9473,
             "error": ""
           }
         ],
@@ -5461,7 +5461,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc-lifesciences-connect.eu/home",
-        "fetched_at": "2026-12-03T16:16:22+00:00",
+        "fetched_at": "2026-12-08T06:52:49+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "life-sciences-connect.png",
@@ -5522,7 +5522,7 @@
             "link_text": "service catalogue",
             "http_status": 200,
             "title": "Home Page",
-            "chars": 70,
+            "chars": 6,
             "error": ""
           }
         ],
@@ -5535,7 +5535,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 1673 characters of text rendered",
+            "HTTP 200 anonymously, 1693 characters of text rendered",
             "redirects followed: 3"
           ],
           "reviewer_action": ""
@@ -5652,7 +5652,7 @@
           "verdict": "PASS",
           "message": "Served content to an anonymous request, satisfying branch (a).",
           "evidence": [
-            "HTTP 200 anonymously, 1673 characters of text rendered",
+            "HTTP 200 anonymously, 1693 characters of text rendered",
             "redirects followed: 3"
           ],
           "reviewer_action": ""
@@ -5771,7 +5771,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc-node.de/",
-        "fetched_at": "2026-12-03T16:16:56+00:00",
+        "fetched_at": "2026-12-08T06:53:22+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 404); nothing disallowed",
         "screenshot": "eosc-de.png",
@@ -6015,7 +6015,7 @@
       "fetch": {
         "http_status": 403,
         "final_url": "https://eosc.lv/en/",
-        "fetched_at": "2026-12-03T16:17:04+00:00",
+        "fetched_at": "2026-12-08T06:53:31+00:00",
         "error": "",
         "robots_note": "no robots.txt (HTTP 403); nothing disallowed",
         "screenshot": "eosc-lv.png",
@@ -6317,7 +6317,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://eosc.scholarlycommons.eu/home",
-        "fetched_at": "2026-12-03T16:17:14+00:00",
+        "fetched_at": "2026-12-08T06:53:41+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "scholarly-commons.png",
@@ -6661,7 +6661,7 @@
       "fetch": {
         "http_status": 200,
         "final_url": "https://services.metrofood-services.eu/eosc",
-        "fetched_at": "2026-12-03T16:17:35+00:00",
+        "fetched_at": "2026-12-08T06:54:02+00:00",
         "error": "",
         "robots_note": "robots.txt consulted",
         "screenshot": "metrofood-ri.png",

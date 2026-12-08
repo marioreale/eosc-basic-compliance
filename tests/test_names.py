@@ -419,7 +419,7 @@ def test_the_official_names_match_the_nodes_that_show_them(tmp_path):
     web-47 (21 November 2026) GÉANT was behind the challenge again: nine. In
     web-48 (3 December 2026) METROFOOD-RI's page writes "EOSC Node |
     METROFOOD-RI" in its body and European DTO's writes "EOSC Node European
-    DTO": eleven.
+    DTO": eleven. web-49 (8 December 2026) is the same: eleven.
     """
     run = _run_assess(tmp_path)
     matched = {
