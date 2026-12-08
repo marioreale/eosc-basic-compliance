@@ -18,6 +18,10 @@ follow one further hop under a fixed budget.
 you want to install and run it yourself.
 ([Word](docs/eosc-basic-compliance-guide.docx) · [PDF](docs/eosc-basic-compliance-guide.pdf))
 
+👉 **[`new-installer-runner.sh`](new-installer-runner.sh)** — one script that
+clones the repository, verifies the installation, installs Chromium and runs the
+checker (see [Usage](#usage)).
+
 👉 **[Test suite and configuration overview](docs/TEST-SUITE.md)** — what the 489
 tests cover, every configuration option, the defects that earned a regression
 test, and what the published figures do and do not say.
@@ -567,6 +571,21 @@ depth 1), the same cells as before for the other sixteen nodes. Earlier runs in
 the git history in which GÉANT was behind the challenge rescore the same way.
 
 ## Usage
+
+To install and run everything in one go, download
+[`new-installer-runner.sh`](new-installer-runner.sh) from the top level of the
+repository and run it from the folder that should contain the new clone (it
+needs only `git` and `uv`):
+
+```bash
+curl -LsSfO https://raw.githubusercontent.com/marioreale/eosc-basic-compliance/main/new-installer-runner.sh
+bash new-installer-runner.sh
+```
+
+It clones the repository into `./eosc-basic-compliance`, runs `uv sync --locked`,
+the tests, `ruff` and `basic-check points`, installs Chromium, then runs
+`basic-check run` against every node in `nodes.yaml`. It stops at the first step
+that fails. Step by step, the same is:
 
 ```bash
 uv sync

@@ -311,6 +311,35 @@ This downloads roughly 660 MB (see the note in section 1). On Linux,
 only want to re-render reports from evidence already in the repository, skip
 this step.
 
+### All in one step: `new-installer-runner.sh`
+
+The repository's top level holds
+[`new-installer-runner.sh`](../new-installer-runner.sh), which runs this
+section's steps, the checks in "Verifying the installation" below, and a full
+run, in order:
+
+1. `git clone` of this repository into `./eosc-basic-compliance`;
+2. `uv sync --locked`;
+3. `uv run pytest -q`, `uv run ruff check src tests` and `uv run basic-check points`;
+4. `uv run playwright install chromium` (without `--with-deps`, so it asks for no
+   `sudo`; on a Linux machine missing the system libraries, run the
+   `--with-deps` command above first);
+5. `uv run basic-check run`, which fetches every node in `nodes.yaml` and writes
+   `results/`.
+
+The script clones the repository itself, so run it from the folder that should
+contain the clone, not from inside an existing checkout:
+
+```bash
+curl -LsSfO https://raw.githubusercontent.com/marioreale/eosc-basic-compliance/main/new-installer-runner.sh
+bash new-installer-runner.sh
+```
+
+It stops at the first command that fails (`set -euo pipefail`), so a failing
+test never leads to requests to the nodes' websites. The last step contacts
+every configured node. To install and verify without fetching any page, follow
+the commands above instead.
+
 ### What needs a browser, and what does not
 
 This distinction saves a large download in CI and on review machines:

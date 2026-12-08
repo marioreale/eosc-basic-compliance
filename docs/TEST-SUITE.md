@@ -748,6 +748,8 @@ Only two things need to be installed on the Mac: `git` and `uv`. Everything else
 
 ### The exact command sequence
 
+Once `git` and `uv` are installed (steps 1 and 2 below), steps 3, 5, 6, 7 and 9 can also be run in one go with [`new-installer-runner.sh`](../new-installer-runner.sh), at the top level of the repository. It clones into `./eosc-basic-compliance`, so run it from the folder that should contain the clone (for example `~/Documents`). It runs the tests, `ruff`, `basic-check points`, installs Chromium and runs the full federation list, and stops at the first command that fails. The [installation guide](GUIDE.md) describes it step by step.
+
 Each block can be pasted as-is into Terminal. Lines beginning with `#` are comments.
 
 ```bash
