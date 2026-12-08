@@ -18,7 +18,7 @@ follow one further hop under a fixed budget.
 you want to install and run it yourself.
 ([Word](docs/eosc-basic-compliance-guide.docx) · [PDF](docs/eosc-basic-compliance-guide.pdf))
 
-👉 **[`new-installer-runner.sh`](new-installer-runner.sh)** — one script that
+👉 **[`Linux-MacOS-installer-runner.sh`](Linux-MacOS-installer-runner.sh)** — one script that
 clones the repository, verifies the installation, installs Chromium and runs the
 checker (see [Usage](#usage)).
 
@@ -573,13 +573,13 @@ the git history in which GÉANT was behind the challenge rescore the same way.
 ## Usage
 
 To install and run everything in one go, download
-[`new-installer-runner.sh`](new-installer-runner.sh) from the top level of the
+[`Linux-MacOS-installer-runner.sh`](Linux-MacOS-installer-runner.sh) from the top level of the
 repository and run it from the folder that should contain the new clone (it
 needs only `git` and `uv`):
 
 ```bash
-curl -LsSfO https://raw.githubusercontent.com/marioreale/eosc-basic-compliance/main/new-installer-runner.sh
-bash new-installer-runner.sh
+curl -LsSfO https://raw.githubusercontent.com/marioreale/eosc-basic-compliance/main/Linux-MacOS-installer-runner.sh
+bash Linux-MacOS-installer-runner.sh
 ```
 
 It clones the repository into `./eosc-basic-compliance`, runs `uv sync --locked`,
