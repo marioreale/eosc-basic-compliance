@@ -311,10 +311,10 @@ This downloads roughly 660 MB (see the note in section 1). On Linux,
 only want to re-render reports from evidence already in the repository, skip
 this step.
 
-### All in one step: `Linux-MacOS-installer-runner.sh`
+### All in one step: `Linux-macOS-installer-runner.sh`
 
 The repository's top level holds
-[`Linux-MacOS-installer-runner.sh`](../Linux-MacOS-installer-runner.sh), which runs this
+[`Linux-macOS-installer-runner.sh`](../Linux-macOS-installer-runner.sh), which runs this
 section's steps, the checks in "Verifying the installation" below, and a full
 run, in order:
 
@@ -331,8 +331,8 @@ The script clones the repository itself, so run it from the folder that should
 contain the clone, not from inside an existing checkout:
 
 ```bash
-curl -LsSfO https://raw.githubusercontent.com/marioreale/eosc-basic-compliance/main/Linux-MacOS-installer-runner.sh
-bash Linux-MacOS-installer-runner.sh
+curl -LsSfO https://raw.githubusercontent.com/marioreale/eosc-basic-compliance/main/Linux-macOS-installer-runner.sh
+bash Linux-macOS-installer-runner.sh
 ```
 
 It stops at the first command that fails (`set -euo pipefail`), so a failing
