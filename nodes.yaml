@@ -105,3 +105,8 @@ nodes:
     # Added on 16 November 2026.
     url: https://services.metrofood-services.eu/eosc
     eosc_page: https://eosc.eu/building-the-eosc-federation/eosc-node-metrofood-ri/
+  - id: envri
+    name: ENVRI
+    # Added on 10 December 2026.
+    url: https://envri-hub.envri.eu/pages/envri-node-entry-point/
+    eosc_page: https://eosc.eu/building-the-eosc-federation/eosc-node-envri/

@@ -42,6 +42,13 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 
 ## What it found
 
+> **Node added on 10 December 2026.** **ENVRI** was added (`envri`, landing page
+> `https://envri-hub.envri.eu/pages/envri-node-entry-point/`, approved name
+> "EOSC Node | ENVRI", EOSC page `eosc-node-envri`) to `nodes.yaml`, the shipped
+> default copy and both approved-name lists, now nineteen names (SHA-256
+> `54f8515f…`). Nineteen nodes are configured. Run `web-49`, described below,
+> predates this change; ENVRI enters the report at the next run.
+
 > **The published report is run `web-49`, collected at `--depth 2`, and it has
 > not been reviewed yet.** It was collected on 8 December 2026 between 06:44 and
 > 06:54 UTC by the GitHub workflow ([run 48004641644](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48004641644), commit `d6cce27`), from all
