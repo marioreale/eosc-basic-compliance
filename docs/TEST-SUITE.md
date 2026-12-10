@@ -197,7 +197,7 @@ Two depth-2 runs on 21 September, of 18 and 14 second-hop requests, each changed
 
 ### The node list — a YAML file
 
-The landing pages you want checked live in a configuration file, and that is the intended way to change them. `nodes.yaml` sits at the repository root and currently lists **eighteen** nodes: `bbmri-eric`, `cern`, `eosc-cz`, `eosc-dto`, `data-terra`, `eosc-fi`, `panosc`, `eudat`, `egi`, `geant`, `eosc-pl`, `eosc-it`, `eosc-sk`, `life-sciences-connect` (since 9 October 2026), `eosc-de` (since 20 October), `eosc-lv` and `scholarly-commons` (since 10 November), and `metrofood-ri` (since 16 November 2026, replacing `ebrains-ri`, which was removed together with its approved names).
+The landing pages you want checked live in a configuration file, and that is the intended way to change them. `nodes.yaml` sits at the repository root and currently lists **nineteen** nodes: `bbmri-eric`, `cern`, `eosc-cz`, `eosc-dto`, `data-terra`, `eosc-fi`, `panosc`, `eudat`, `egi`, `geant`, `eosc-pl`, `eosc-it`, `eosc-sk`, `life-sciences-connect` (since 9 October 2026), `eosc-de` (since 20 October), `eosc-lv` and `scholarly-commons` (since 10 November), and `metrofood-ri` (since 16 November 2026, replacing `ebrains-ri`, which was removed together with its approved names), and `envri` (since 10 December 2026).
 
 ```yaml
 nodes:
@@ -364,7 +364,7 @@ does not record (section 3 of [the analysis workflow](ANALYSIS-WORKFLOW.md)), or
 capture date. For the full procedure of each case, with every file and
 command, see the worked examples in section 11. Each command writes to
 `results/`, the published run, by default. Add `--results /tmp/copy` to work on
-a copy first. The published run, `web-49`, covers all eighteen configured nodes, so `assess` on
+a copy first. The published run, `web-50`, covers all nineteen configured nodes, so `assess` on
 `results/` needs no `--skip`. To rebuild a run made with another node list, pass
 the node and name lists it was made with (`--nodes` and `--approved-names`), not
 `--skip`: from commit `77afd2c` for `web-37` and earlier runs with EBRAINS-RI,
@@ -814,9 +814,30 @@ The clone above uses HTTPS, so the first `git push` will ask for credentials. Gi
 
 ## 10. The published figures
 
-> **Run `web-49` (8 December 2026) is the published run.** It covers the eighteen nodes configured since 16 November 2026, when EBRAINS-RI was removed from `nodes.yaml`, the shipped default copy and both approved-name lists, and METROFOOD-RI (id `metrofood-ri`, `https://services.metrofood-services.eu/eosc`, approved name "EOSC Node | METROFOOD-RI") was added (commit `403e185`; approved list SHA-256 `6d8c249a…`). Since 11 November 2026 (commit `77afd2c`) a landing page that answers with a Cloudflare challenge is scored `FIREWALL` on all ten points rather than review (section 4 of the [analysis workflow](ANALYSIS-WORKFLOW.md); `tests/test_firewall.py`).
+> **Run `web-50` (10 December 2026) is the published run.** It covers the nineteen nodes configured since 10 December 2026, when ENVRI (id `envri`, `https://envri-hub.envri.eu/pages/envri-node-entry-point/`, approved name "EOSC Node | ENVRI") was added (commit `f3621eb`; approved list SHA-256 `54f8515f…`). Before that it was the eighteen nodes configured since 16 November 2026, when EBRAINS-RI was removed from `nodes.yaml`, the shipped default copy and both approved-name lists, and METROFOOD-RI (id `metrofood-ri`, `https://services.metrofood-services.eu/eosc`, approved name "EOSC Node | METROFOOD-RI") was added (commit `403e185`; approved list SHA-256 `6d8c249a…`). Since 11 November 2026 (commit `77afd2c`) a landing page that answers with a Cloudflare challenge is scored `FIREWALL` on all ten points rather than review (section 4 of the [analysis workflow](ANALYSIS-WORKFLOW.md); `tests/test_firewall.py`).
 
-### Current run: web-49 at depth 2, 8 December 2026 (unreviewed)
+### Current run: web-50 at depth 2, 10 December 2026 (unreviewed)
+
+From `results/results.json`, run `web-50`, collected on 10 December 2026 between 17:23 and 17:40 UTC by the GitHub workflow ([run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`) at `--depth 2`, under the re-issued checklist v3.2 and the nineteen-name list (SHA-256 `54f8515f…`): **94 PASS, 3 FAIL, 73 MANUAL_REVIEW, 20 FIREWALL, 0 ERROR** at depth 2 (93 / 3 / 74 / 20 / 0 at depth 1). It made 129 page requests (19 + 76 + 34).
+
+| Verdict | Depth 2 | Depth 1 |
+|---|---|---|
+| 🟢 PASS | 94 | 93 |
+| 🔴 FAIL | 3 | 3 |
+| 🟠 MANUAL_REVIEW | 73 | 74 |
+| <img src="../results/firewall-icon.png" alt="" height="16"> FIREWALL | 20 | 20 |
+| 🟣 ERROR | 0 | 0 |
+| **Total** | **190** (19 nodes × 10 points) | **190** |
+
+**What changed against `web-49`.** ENVRI is new: 6 PASS (1, 4, 5b, 5c, 6, 7) and 4 review (1R, 2, 3, 5a), the same at both depths. Every verdict and every message of the other eighteen nodes is as in `web-49`. The three FAILs are Germany 5b, 5c and 6; the twenty `FIREWALL` cells are Latvia and GÉANT.
+
+**How ENVRI was collected.** In the workflow ENVRI's collection hit the 300 s per-node limit (`--node-timeout`), so its ten cells came back ERROR. It was collected again on its own at 17:39 UTC with `uv run basic-check run --update-results-for-node envri --depth 2 --node-timeout 600`, outside the workflow, and the report was then rebuilt offline from the complete evidence with `uv run basic-check assess --run web-50`. The rebuild gave the same verdicts, messages and evidence as the row update, and carries no updated-row banner, so `tests/test_update_row.py` can still copy the published run.
+
+**Masking.** The placeholders of `web-49` were carried over (the same counts in every file); no new name was found in the other eighteen nodes. ENVRI's page credits four people by name; they were replaced by a same-length placeholder (`envri.json`), and its screenshot shows no personal name. CERN's attribution strip was copied from the published copy again. The masking has not been reviewed by hand.
+
+**Tests pinned to the published run.** `test_names.py::test_the_official_names_match_the_nodes_that_show_them` now expects twelve matches (ENVRI added), and `test_update_row.py` nineteen nodes. 489 cases (487 run, 2 opt-in browser cases skipped) pass.
+
+### Previous run: web-49 at depth 2, 8 December 2026 (unreviewed)
 
 From `results/results.json`, run `web-49`, collected on 8 December 2026 between 06:44 and 06:54 UTC by the GitHub workflow ([run 48004641644](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48004641644), commit `d6cce27`) at `--depth 2`, under the re-issued checklist v3.2 and the eighteen-name list (SHA-256 `6d8c249a…`): **88 PASS, 3 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL, 0 ERROR** at depth 2 (87 / 3 / 70 / 20 / 0 at depth 1). It made 124 page requests (18 + 71 + 35; budget 35 of 60).
 
@@ -1518,7 +1539,7 @@ Three caveats the tool states itself, and which matter more than the count:
 - The `<title>` element is not searched, only the page body. Several of the six "not found" results say so explicitly.
 - Most of those six pages *do* contain the phrase "EOSC Node"; what is absent is the full approved form.
 
-The current default list carries **eighteen** names (since 10 November 2026, when Latvia and Scholarly Commons were added), one per configured node, with a scoped variant that binds each name to its node id. The 21 September run predates that and used the nine-name version. The published run of 24 September used the thirteen-name list, and point 3 is `MANUAL_REVIEW` for all twelve of its nodes, for the same reason.
+The current default list carries **nineteen** names (since 10 December 2026, when ENVRI was added; eighteen from 10 November 2026, when Latvia and Scholarly Commons were added), one per configured node, with a scoped variant that binds each name to its node id. The 21 September run predates that and used the nine-name version. The published run of 24 September used the thirteen-name list, and point 3 is `MANUAL_REVIEW` for all twelve of its nodes, for the same reason.
 
 
 ## 11. Worked examples
@@ -1934,5 +1955,5 @@ the documents together, so the commit shows the whole change.
 - Figures in section 10, current run: `results/results.json`, run `web-13`, collected 28 September 2026 at depth 2 by [workflow run 36494907672](https://github.com/marioreale/eosc-basic-compliance/actions/runs/36494907672) under checklist v3.2, not reviewed; the same verdicts as run `web-12` ([workflow run 36493197701](https://github.com/marioreale/eosc-basic-compliance/actions/runs/36493197701)) and the same verdicts as run `web-11` ([workflow run 36431202625](https://github.com/marioreale/eosc-basic-compliance/actions/runs/36431202625)) re-scored offline against v3.2
 - Figures in section 10, 24 September run: `results/results.json` at commit `800d632`, run `live-2026-09-24-no-italy`, reviewed in `results/REVIEW-2026-09-24.md`
 - Figures in section 10, previous run: `results/results.json` at commit `47f08af` (unchanged since `014682c`) — evidence collected 21 September 2026 13:04–13:07 UTC, report regenerated 17:38 UTC
-- Approved node names: `checklist/approved-names.txt` (eighteen names, SHA-256 `b9f0fbec…`, since 10 November 2026; sixteen, `24b816b0…`, from 20 October 2026; fifteen, `e23f7d1c…`, from 9 October 2026; thirteen names, `46af586b…`, from 28 September 2026; `871161a5…` before, with the name of the node listed by mistake) and the node-scoped variant `checklist/approved-names-scoped.txt`
+- Approved node names: `checklist/approved-names.txt` (nineteen names, SHA-256 `54f8515f…`, since 10 December 2026; eighteen, `6d8c249a…`, from 16 November 2026; eighteen, `b9f0fbec…`, from 10 November 2026; sixteen, `24b816b0…`, from 20 October 2026; fifteen, `e23f7d1c…`, from 9 October 2026; thirteen names, `46af586b…`, from 28 September 2026; `871161a5…` before, with the name of the node listed by mistake) and the node-scoped variant `checklist/approved-names-scoped.txt`
 - Test counts, line counts, runtimes, name-list results and command options in this document were measured on 25 September 2026 against a clean clone of the repository state it is committed with (the test count re-checked on 26 September at `4c5dea7`), not carried over from the previous edition

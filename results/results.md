@@ -2,11 +2,11 @@
 
 # EOSC Node Landing Page compliance — checklist v3.2
 
-Run `web-49` · 2026-12-08T06:55:12+00:00 · 18 nodes · one page request per node plus 71 followed link(s), then 35 second-hop page(s) (depth 2).
+Run `web-50` · 2026-12-10T17:41:58+00:00 · 19 nodes · one page request per node plus 76 followed link(s), then 34 second-hop page(s) (depth 2).
 
 > **This is not a compliance statement.** Points marked 🟠 review are ones this tool refuses to guess at: they either turn on a judgement ("clearly state") or quantify over things this tool does not enumerate ("all Node Exchange research resources").
 
-**Node names.** 18 approved node name(s) were used, from the official list committed with the checklist (`checklist/approved-names.txt`, sha256 `6d8c249a0b2e…`), as an unscoped list: a match shows the name appears on the page but not that it is that node's own name. Separator glyphs are treated as interchangeable, so a page writing “EOSC Node - X” satisfies a list writing “EOSC Node | X”.
+**Node names.** 19 approved node name(s) were used, from the official list committed with the checklist (`checklist/approved-names.txt`, sha256 `54f8515f0311…`), as an unscoped list: a match shows the name appears on the page but not that it is that node's own name. Separator glyphs are treated as interchangeable, so a page writing “EOSC Node - X” satisfies a list writing “EOSC Node | X”.
 
 🟢 PASS — satisfied, with evidence · 🔴 **FAIL** — violated, with evidence · 🟠 review — a human must decide · 🟣 ERROR — could not be assessed · <img src="firewall-icon.png" alt="" height="16"> **Firewall** — the site is up but served a bot-protection challenge (Cloudflare), so nothing can be asserted
 
@@ -16,7 +16,7 @@ This run was collected at `--depth=2`, so it is reported twice: once using only 
 
 Landing page plus links that can settle a checklist point (policies, contact, about). This is the default the tool ships with.
 
-180 cells: 🟢 87 PASS · 🔴 3 FAIL · 🟠 70 review · <img src="firewall-icon.png" alt="" height="16"> 20 firewall.
+190 cells: 🟢 93 PASS · 🔴 3 FAIL · 🟠 74 review · <img src="firewall-icon.png" alt="" height="16"> 20 firewall.
 
 | Node | 1 | 1R | 2 | 3 | 4 | 5a | 5b | 5c | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -38,12 +38,13 @@ Landing page plus links that can settle a checklist point (policies, contact, ab
 | EOSC Node Latvia | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** |
 | Scholarly Commons | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟠 review | 🟠 review | 🟢 PASS |
 | METROFOOD-RI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
+| ENVRI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 
 ### Results at depth 2
 
-The same evidence plus 35 page(s) reached one further hop out, under a shared run budget.
+The same evidence plus 34 page(s) reached one further hop out, under a shared run budget.
 
-180 cells: 🟢 88 PASS · 🔴 3 FAIL · 🟠 69 review · <img src="firewall-icon.png" alt="" height="16"> 20 firewall.
+190 cells: 🟢 94 PASS · 🔴 3 FAIL · 🟠 73 review · <img src="firewall-icon.png" alt="" height="16"> 20 firewall.
 
 | Node | 1 | 1R | 2 | 3 | 4 | 5a | 5b | 5c | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -65,6 +66,7 @@ The same evidence plus 35 page(s) reached one further hop out, under a shared ru
 | EOSC Node Latvia | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** | <img src="firewall-icon.png" alt="" height="16"> **Firewall** |
 | Scholarly Commons | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟠 review | 🟠 review | 🟢 PASS |
 | METROFOOD-RI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
+| ENVRI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 
 ### What the second hop changed
 
@@ -95,7 +97,6 @@ The same evidence plus 35 page(s) reached one further hop out, under a shared ru
 | EOSC DTO (D4Science) | 5b | <https://www.d4science.org/terms-of-use> | 404 |
 | EOSC DTO (D4Science) | 6 | <https://support.d4science.org/projects/eosc-node-eu-dto-support/issues/new> | 200 |
 | Data Terra | 2 | <https://www.earth-data.eu/fr/about-2/> | 200 |
-| EOSC Finland | 5b | <https://research.csc.fi/terms-of-use/export-restrictions-and-sanctions/> | 200 |
 | EOSC Finland | 2 | <https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/eosc-aai-technical-guidelines/> | 200 |
 | EOSC Finland | 6 | <https://research.csc.fi/training/csc-research-support-coffee-every-wednesday-at-1400-finnish-time/> | 200 |
 | EOSC Finland | 2 | <https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-privacy-notice/> | 200 |
@@ -252,7 +253,7 @@ The NLP itself is in English. Other pages need not be, except for the informatio
   - EOSC-referencing image asset(s): 2
   - img: EOSC Node CERN
   - img: EOSC Node CERN
-  - NONE of the 18 approved name(s) for this node appear in the page body — the phrase "EOSC Node" does occur 3 times, but never followed by an approved name — note the <title> is not searched
+  - NONE of the 19 approved name(s) for this node appear in the page body — the phrase "EOSC Node" does occur 3 times, but never followed by an approved name — note the <title> is not searched
   - *Reviewer action:* Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list.
 - **4** 🟢 PASS — Links to a specific node entry under eosc.eu/building-the-eosc-federation.
   - "CERN Node on eosc.eu ↗" -> https://eosc.eu/building-the-eosc-federation/eosc-node-cern
@@ -424,7 +425,7 @@ The NLP itself is in English. Other pages need not be, except for the informatio
 <https://eosc.fi/>
 
 - **1** 🟢 PASS — Served content to an anonymous request, satisfying branch (a).
-  - HTTP 200 anonymously, 4031 characters of text rendered
+  - HTTP 200 anonymously, 3970 characters of text rendered
   - redirects followed: 1
 - **1R** 🟠 review — Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.
   - 8 distinct external host(s) linked from the landing page
@@ -433,9 +434,9 @@ The NLP itself is in English. Other pages need not be, except for the informatio
   - my.csc.fi (MyCSC - User portal (External link), User portal – my.csc.fi (External link))
   - *Reviewer action:* Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI.
 - **2** 🟠 review — Requires reading the page: "clearly state" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.
-  - opening main text: "Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland ..."
+  - opening main text: "Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service Description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC Finnish Forum Open Science EOSC Working Group Competence Data Stewards Training Contact Services and resources Welcome to the EOSC Finland ..."
   - organisation-like names found: CSC; Copyright CSC; Docs CSC; IT Center; Policies CSC; Purchasing CSC
-  - about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: "Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC..."
+  - about page one level down: https://research.csc.fi/eosc-the-finnish-candidate-node/about/eosc-node-finland/node-policies/ (HTTP 200) opening text: "Welcome to EOSC Node Finland About EOSC Node Finland EOSC AAI Technical Guidelines Node Policies Node Privacy Notice Service Description For organisations For researchers The EOSC Federation EOSC AAI – your gateway to European research Use cases Community EOSC..."
   - *Reviewer action:* Read the extracted text and confirm all three elements are present and clear.
 - **3** 🟠 review — An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is "clearly and visibly" shown, and whether the name found is this node's own — an approved name was found in the page body, but the list supplied is unscoped, so it does not say which node the name belongs to.
   - EOSC-referencing image asset(s): 2
@@ -446,13 +447,13 @@ The NLP itself is in English. Other pages need not be, except for the informatio
 - **4** 🟢 PASS — Links to a specific node entry under eosc.eu/building-the-eosc-federation.
   - "EOSC Node Finland (External link)" -> https://eosc.eu/building-the-eosc-federation/eosc-node-finland
 - **5a** 🟠 review — Quantifies over "all Node Exchange research resources offered by the Node", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.
-  - 105 outbound link(s) on the landing page
+  - 104 outbound link(s) on the landing page
   - main text length: 1549 characters
   - *Reviewer action:* List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata.
 - **5b** 🟢 PASS — The landing page links to an Acceptable Use Policy, and the target was fetched and reads like a policy document.
   - "Terms of use" -> https://research.csc.fi/terms-of-use/
-  - "Prerequisites and responsibilities for a CSC project manager" -> https://research.csc.fi/terms-of-use/prerequisites-for-a-project-manager/
-  - followed: https://research.csc.fi/terms-of-use/ -> HTTP 200, 19493 chars, title: Terms of use - Services for Research
+  - "Personal Data Processing Agreement" -> https://research.csc.fi/terms-of-use/data-processing-agreement/
+  - followed: https://research.csc.fi/terms-of-use/ -> HTTP 200, 19432 chars, title: Terms of use - Services for Research
   - policy wording found: Terms, comply, conditions, permitted
   - *Reviewer action:* Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read.
 - **5c** 🟢 PASS — The landing page links to a User Access Policy, and the target was fetched and reads like a policy document.
@@ -489,7 +490,7 @@ The NLP itself is in English. Other pages need not be, except for the informatio
   - EOSC-referencing image asset(s): 2
   - img: EOSC Federation User Forum
   - img: European Open Science Cloud
-  - NONE of the 18 approved name(s) for this node appear in the page body — the phrase "EOSC Node" does occur 2 times, but never followed by an approved name — note the <title> is not searched
+  - NONE of the 19 approved name(s) for this node appear in the page body — the phrase "EOSC Node" does occur 2 times, but never followed by an approved name — note the <title> is not searched
   - *Reviewer action:* Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list.
 - **4** 🟢 PASS — Links to a specific node entry under eosc.eu/building-the-eosc-federation.
   - "PaNOSC Node" -> https://eosc.eu/building-the-eosc-federation/eosc-node-panosc
@@ -583,7 +584,7 @@ The NLP itself is in English. Other pages need not be, except for the informatio
 - **3** 🟠 review — An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is "clearly and visibly" shown, and whether the node name on the page is the official Tripartite-approved one — it was looked for and not found in the page body, which is not proof of absence, since the <title> is not searched.
   - EOSC-referencing image asset(s): 1
   - img: EOSC Node EGI in operation
-  - NONE of the 18 approved name(s) for this node appear in the page body — the phrase "EOSC Node" does occur 3 times, but never followed by an approved name — note the <title> is not searched
+  - NONE of the 19 approved name(s) for this node appear in the page body — the phrase "EOSC Node" does occur 3 times, but never followed by an approved name — note the <title> is not searched
   - *Reviewer action:* Confirm the logo is visible without scrolling, and check the node name against the Tripartite-approved list.
 - **4** 🟢 PASS — Links to a specific node entry under eosc.eu/building-the-eosc-federation.
   - "EGI EOSC Node on EOSC Association's website" -> https://eosc.eu/building-the-eosc-federation/eosc-node-egi
@@ -815,28 +816,29 @@ The NLP itself is in English. Other pages need not be, except for the informatio
 <https://eosc-lifesciences-connect.eu/home>
 
 - **1** 🟢 PASS — Served content to an anonymous request, satisfying branch (a).
-  - HTTP 200 anonymously, 1693 characters of text rendered
+  - HTTP 200 anonymously, 1696 characters of text rendered
   - redirects followed: 3
 - **1R** 🟠 review — Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.
-  - 1 distinct external host(s) linked from the landing page
+  - 5 distinct external host(s) linked from the landing page
   - aria.services (ARIA)
-  - depth 1: 4 of 4 followed page(s) were served anonymously, so those are publicly accessible
+  - elixir-europe.org (ELIXIR)
+  - instruct-eric.org (Instruct-ERIC)
   - *Reviewer action:* Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI.
 - **2** 🟠 review — Requires reading the page: "clearly state" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.
-  - opening main text: "The EOSC Life Sciences Connect Node brings together four world-leading European Research Infrastructures to form a thematic Life Science Node within the European Open Science Cloud (EOSC) Federation: ELIXIR: A distributed life science data infrastructure, bringing together 600+ services including databases, software and workflows, training, standards, data management and compute. EMBL: Europe’s fl..."
+  - opening main text: "The EOSC Life Sciences Connect Node brings together four world-leading European Research Infrastructures to form a thematic Life Science Node within the European Open Science Cloud (EOSC) Federation: ELIXIR : A distributed life science data infrastructure, bringing together 600+ services including databases, software and workflows, training, standards, data management and compute. EMBL : Europe’s ..."
   - organisation-like names found: ERIC; Euro-BioImaging ERIC
   - about page one level down: https://eosc-lifesciences-connect.eu/about (HTTP 200) opening text: "About the LSC Node About the Life Sciences Connect Node Life science research generates vast, complex, and diverse data — from molecular structures and biological images to genomic sequences and biodiversity observations. These data are produced across distrib..."
   - *Reviewer action:* Read the extracted text and confirm all three elements are present and clear.
 - **3** 🟠 review — No EOSC-referencing image asset was found in the markup. This is NOT proof of absence: a logo shown as a CSS background image, an SVG sprite reference, or a file named without "eosc" would all be missed by this check.
-  - 6 image/SVG element(s) examined, none referencing EOSC
+  - 4 image/SVG element(s) examined, none referencing EOSC
   - mentions of EOSC in page text: 8
-  - NONE of the 18 approved name(s) for this node appear in the page body — note the <title> is not searched
+  - NONE of the 19 approved name(s) for this node appear in the page body — note the <title> is not searched
   - *Reviewer action:* Look at the page (or its screenshot) and confirm whether an EOSC logo is visibly displayed.
 - **4** 🟢 PASS — Links to a specific node entry under eosc.eu/building-the-eosc-federation.
   - "our dedicated page on the EOSC Federation website" -> https://eosc.eu/building-the-eosc-federation/eosc-node-life-sciences-connect
 - **5a** 🟠 review — Quantifies over "all Node Exchange research resources offered by the Node", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.
-  - 9 outbound link(s) on the landing page
-  - main text length: 1506 characters
+  - 13 outbound link(s) on the landing page
+  - main text length: 1509 characters
   - *Reviewer action:* List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata.
 - **5b** 🟢 PASS — The landing page links to an Acceptable Use Policy, and the target was fetched and reads like a policy document.
   - "AUP and UAP" -> https://eosc-lifesciences-connect.eu/aup-and-uap
@@ -1059,6 +1061,52 @@ The NLP itself is in English. Other pages need not be, except for the informatio
   - "Contact us" -> mailto:premotec-helpdesk@scc.kit.edu
   - "premotec-helpdesk@scc.kit.edu" -> mailto:premotec-helpdesk@scc.kit.edu
   - "Contact us" -> mailto:premotec-helpdesk@scc.kit.edu
+  - *Reviewer action:* Confirm the route reaches the node's user support. A helpdesk behind a sign-in form is still a means of contact, but note it.
+- **7** 🟢 PASS — The main content is English and the page declares English.
+  - declared lang attribute: "en"
+  - detected language: en (confidence 1.0)
+
+### ENVRI
+<https://envri-hub.envri.eu/pages/envri-node-entry-point/>
+
+- **1** 🟢 PASS — Served content to an anonymous request, satisfying branch (a).
+  - HTTP 200 anonymously, 4556 characters of text rendered
+- **1R** 🟠 review — Not assessable in full: it quantifies over every Node Exchange resource reachable through the landing page, including through intermediate pages, and whether a given login is genuinely EOSC AAI compliant is settled under requirement [P.2] of the Production 1.0 Checklist rather than by reading HTML. One level of crawling narrows this but cannot close it.
+  - 7 distinct external host(s) linked from the landing page
+  - catalogue.envri.eu (Catalog of Services, Catalogue of Services)
+  - chat.envri.eu (AI Environmental Expert, AI Expert)
+  - datacatalog.envri.eu (Catalogue of Data)
+  - *Reviewer action:* Walk the external hosts above; for each resource, confirm it is either anonymous or behind EOSC AAI.
+- **2** 🟠 review — Requires reading the page: "clearly state" is a judgement about whether the prose conveys scope, intended users, and the responsible organisation to a researcher. Evidence is extracted below so the decision is quick.
+  - meta description: "ENVRI HUB"
+  - opening main text: "ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in t..."
+  - organisation-like names found: ACTRIS ERIC; EOSC Association
+  - about page one level down: https://envri-hub.envri.eu/pages/about/ (HTTP 200) opening text: "ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I under..."
+  - *Reviewer action:* Read the extracted text and confirm all three elements are present and clear.
+- **3** 🟠 review — An EOSC-referencing image asset is present, so the logo requirement is likely met. Two things remain human judgements: whether it is "clearly and visibly" shown, and whether the name found is this node's own — an approved name was found in the page body, but the list supplied is unscoped, so it does not say which node the name belongs to.
+  - EOSC-referencing image asset(s): 2
+  - img: Page Banner
+  - img: EOSC Node Logo
+  - approved name matched from the unscoped list: "EOSC Node | ENVRI" — the list does not say which name belongs to which node, so this does not establish it is this node's own name
+  - *Reviewer action:* Confirm the EOSC logo is visible without scrolling. Confirm the matched name is this node's own; the list supplied does not say.
+- **4** 🟢 PASS — Links to a specific node entry under eosc.eu/building-the-eosc-federation.
+  - "EOSC Node | ENVRI profile" -> https://eosc.eu/building-the-eosc-federation/eosc-node-envri
+- **5a** 🟠 review — Quantifies over "all Node Exchange research resources offered by the Node", which cannot be enumerated from the landing page alone. Since checklist v3.2 each resource's purpose description must be on the NLP that presents it (directly or on a page the NLP links to) and in the resource's metadata in the EOSC Catalogue; the tool reads neither the resource list nor the Catalogue.
+  - 36 outbound link(s) on the landing page
+  - main text length: 3713 characters
+  - *Reviewer action:* List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata.
+- **5b** 🟢 PASS — The landing page links to an Acceptable Use Policy, and the target was fetched and reads like a policy document.
+  - "User Access Policy and the Acceptable Use Policy" -> https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/
+  - followed: https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/ -> HTTP 200, 965 chars, title: ENVRI Hub
+  - policy wording found: Conditions, Policy, Terms, permitted
+  - *Reviewer action:* Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read.
+- **5c** 🟢 PASS — The landing page links to a User Access Policy, and the target was fetched and reads like a policy document.
+  - "User Access Policy and the Acceptable Use Policy" -> https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/
+  - followed: https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/ -> HTTP 200, 965 chars, title: ENVRI Hub
+  - policy wording found: Conditions, Policy, Terms, permitted
+  - *Reviewer action:* Confirm it covers all the node's resources and is in English. Checklist v3.2 also requires it in each resource's metadata in the EOSC Catalogue, which this tool does not read.
+- **6** 🟢 PASS — The landing page links to a route identified as a helpdesk or user support.
+  - "Help Desk" -> https://helpdesk.envri.eu/
   - *Reviewer action:* Confirm the route reaches the node's user support. A helpdesk behind a sign-in form is still a means of contact, but note it.
 - **7** 🟢 PASS — The main content is English and the page declares English.
   - declared lang attribute: "en"

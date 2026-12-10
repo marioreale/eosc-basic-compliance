@@ -2,7 +2,7 @@
   "node_id": "eosc-pl",
   "node_name": "EOSC Node Poland",
   "requested_url": "https://eosc.pl/",
-  "fetched_at": "2026-12-08T06:51:36+00:00",
+  "fetched_at": "2026-12-10T17:30:11+00:00",
   "final_url": "https://eosc.pl/",
   "http_status": 200,
   "redirect_chain": [
@@ -1790,7 +1790,7 @@
     "https://eosc.pl/privacy-policy (already fetched at depth 1)",
     "https://eosc.pl/search/software?q=*&standard=true&exact=false&radioValueAuthor=A&radioValueExact=A&radioValueTitle=A&radioValueKeyword=A (already fetched at depth 1)"
   ],
-  "crawl_note": "depth 2: 34 link(s) on the landing page, 4 followed because they matched a checklist point, 1 matched but dropped by a cap, the rest not relevant to any point; 2 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 1 page(s); fetch budget: 35 of 60 used",
+  "crawl_note": "depth 2: 34 link(s) on the landing page, 4 followed because they matched a checklist point, 1 matched but dropped by a cap, the rest not relevant to any point; 2 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 1 page(s); fetch budget: 34 of 60 used",
   "scripted_links": [
     {
       "text": "Contact our team",

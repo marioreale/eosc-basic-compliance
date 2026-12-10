@@ -2,7 +2,7 @@
   "node_id": "metrofood-ri",
   "node_name": "METROFOOD-RI",
   "requested_url": "https://services.metrofood-services.eu/eosc",
-  "fetched_at": "2026-12-08T06:54:02+00:00",
+  "fetched_at": "2026-12-10T17:32:27+00:00",
   "final_url": "https://services.metrofood-services.eu/eosc",
   "http_status": 200,
   "redirect_chain": [
@@ -670,7 +670,7 @@
     "https://services.metrofood-services.eu/#contact (already fetched at depth 1)",
     "https://services.metrofood-services.eu/#contact (already fetched at depth 1)"
   ],
-  "crawl_note": "depth 2: 34 link(s) on the landing page, 1 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; 4 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 0 page(s); fetch budget: 35 of 60 used",
+  "crawl_note": "depth 2: 34 link(s) on the landing page, 1 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; 4 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 0 page(s); fetch budget: 34 of 60 used",
   "scripted_links": [
     {
       "text": "How can I access METROFOOD-RI resources in EOSC?",

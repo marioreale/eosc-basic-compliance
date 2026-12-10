@@ -2,7 +2,7 @@
   "node_id": "egi",
   "node_name": "EGI",
   "requested_url": "https://www.egi.eu/egi-node",
-  "fetched_at": "2026-12-08T06:51:02+00:00",
+  "fetched_at": "2026-12-10T17:29:37+00:00",
   "final_url": "https://www.egi.eu/egi-node",
   "http_status": 200,
   "redirect_chain": [],
@@ -4173,14 +4173,14 @@
       "error": "",
       "frames": [
         {
-          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=bnwvmyim1b8z",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=ulsa9crmxoti",
           "title": "",
           "chars": 0,
           "links": 0,
           "outcome": "not read: another site"
         },
         {
-          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA7A7E0V83TpXSU5NnAj1iDzJCkVYD1YMczJrI-sP21Za8U9NZFlNTGKPylqyzkjYgPWujtNcJF0VPhMcJT3HPnYPewN7A",
+          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA4qULSSNXhzunVZeQuE0npGMKvHgOEAb3QNNxNxbKlzOBA4BABeiB6FnloPGS9a_TrYk6AAv01s0K6u9Lup8T2zD7xCEw",
           "title": "",
           "chars": 0,
           "links": 0,
@@ -4965,14 +4965,14 @@
           "outcome": "not read: another site"
         },
         {
-          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=92n4migyl24r",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=xg8o48tyzxnr",
           "title": "",
           "chars": 0,
           "links": 0,
           "outcome": "not read: another site"
         },
         {
-          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA6kmVAz4IPi5PDONJGr1fhAHyVSNzvN4xerXGrXrpipFNF_gA4UtLXew8xaxdwmPWadQ5UpaRP_3u5hWh5dbmiSVvIwfA",
+          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA5JdcZ2Ema68yv7DrIxmilnOsWY77JPNWVuQ8aFbwk2ontDBBnFHqt6y-hiwjS-nLN7vQscRftUevHJAy33aIQdTtKEnA",
           "title": "",
           "chars": 0,
           "links": 0,
@@ -5750,14 +5750,14 @@
       "error": "",
       "frames": [
         {
-          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=ndf6m2iobweh",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=ccqogui7i6v8",
           "title": "",
           "chars": 0,
           "links": 0,
           "outcome": "not read: another site"
         },
         {
-          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA7O2ZKslSWfqRnIZT1S6jGp3oEgeFeC6r3cMCSNGLLwog60cIKL8h9sHcfjCtA1dAlPQgAgNFwFLzXJ6oeXBq7-jlDoQg",
+          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA76xtltZzX_la8ijFeEW0x7q3wbn3T_1Ttlq2pNVrEAMnjX6BslIU0M_YeU-tiNypPXFFFVC2CzFKKfyNwQg5uyuIWVpQ",
           "title": "",
           "chars": 0,
           "links": 0,
@@ -6535,14 +6535,14 @@
       "error": "",
       "frames": [
         {
-          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=e8c83mvd5djy",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=npqfts5vlrmn",
           "title": "",
           "chars": 0,
           "links": 0,
           "outcome": "not read: another site"
         },
         {
-          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA4bOle8OM_4SjAgQy2WnBnjf_PKhIh9P-feMK7aXIkQR_N8CgmdNvWNn6M4ldUfPVMnyyNpLFMtyp0UbE1iAkdShKdUlw",
+          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA55eLJTWAGet-6eS37c0be8cSd6AsnSyhA0s6sY6S6X-Cs5_RxkrwjFlrmngSEPHPv3Akuw8El0c5LDjYw7HrJ4rIeFQA",
           "title": "",
           "chars": 0,
           "links": 0,
@@ -7320,14 +7320,14 @@
       "error": "",
       "frames": [
         {
-          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=yieop2m1swax",
+          "url": "https://www.google.com/recaptcha/api2/anchor?ar=1&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&co=aHR0cHM6Ly93d3cuZWdpLmV1OjQ0Mw..&hl=en&type=image&v=iIMlVqyIGPIhVKfa-y7tyNNN&theme=light&size=invisible&badge=bottomright&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=wwnl2slnxj0b",
           "title": "",
           "chars": 0,
           "links": 0,
           "outcome": "not read: another site"
         },
         {
-          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA5I6wmQXzs3oE74nhl9unj41yFSB5gSczOLs-Hhq68dffewA5IC3BFfmrlbp66kEgYyNXR7VAQRb215kzvjaGr2aNUGaA",
+          "url": "https://www.google.com/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN&k=6LdBZEMkAAAAAIKbEiqlP8XkpKBeXwLol5yXVZSC&bft=0dAFcWeA5yqud4tsLnSW8ea1nYHDSo92eY5rGXB2JEIAGpn3gvktGi2fONAdJUGPs-flDI1z_bdR89BS0UsDD4lTolxzxhlPgw6Q",
           "title": "",
           "chars": 0,
           "links": 0,
@@ -7398,7 +7398,7 @@
     "https://www.egi.eu/about/ (already fetched at depth 1)",
     "https://www.egi.eu/contact-us/ (already fetched at depth 1)"
   ],
-  "crawl_note": "depth 2: 192 link(s) on the landing page, 5 followed because they matched a checklist point, 31 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 1 page(s); fetch budget: 34 of 60 used",
+  "crawl_note": "depth 2: 192 link(s) on the landing page, 5 followed because they matched a checklist point, 31 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 1 page(s); fetch budget: 33 of 60 used",
   "scripted_links": [],
   "frames": []
 }

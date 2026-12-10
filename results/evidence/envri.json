@@ -1,0 +1,933 @@
+{
+  "node_id": "envri",
+  "node_name": "ENVRI",
+  "requested_url": "https://envri-hub.envri.eu/pages/envri-node-entry-point/",
+  "fetched_at": "2026-12-10T17:39:56+00:00",
+  "final_url": "https://envri-hub.envri.eu/pages/envri-node-entry-point/",
+  "http_status": 200,
+  "redirect_chain": [],
+  "robots_allowed": true,
+  "robots_note": "no robots.txt (HTTP 404); nothing disallowed",
+  "title": "ENVRI Hub",
+  "lang_attr": "en",
+  "main_text": "ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in the sense of the GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the Hub is denied. Cookies The ENVRI Hub uses strictly necessary cookies. These cookies are essential to browse the website and use its features. EOSC Node | ENVRI The ENVRI EOSC Node supports seamless interoperability across Europe’s Environmental Research Infrastructures (ENVRIs) and enables cross-domain scientific research. Part of the EOSC Federation and coordinated by ACTRIS ERIC, it connects open, federated data, services, and training assets across the atmosphere, hydrosphere, biosphere, and geosphere—allowing users to search, filter, and analyse environmental resources alongside broader assets across the EOSC Federation. Through the ENVRI-Hub , researchers can explore long-term observations, derived data products, and analysis tools. The Catalogue of Services and Knowledge Base help users find relevant resources and trace them back to the teams that produced them, while example notebooks and workflows provide a practical starting point for combining datasets and making analyses reproducible. In practice: Follow a question across the Earth system After a volcanic eruption, satellite images show a change in ocean colour. Is it a phytoplankton bloom, or is ash interfering with the satellite measurement? To find out, researchers need observations from the volcano, the atmosphere, and the ocean. With the ENVRI EOSC Node, a researcher can start with a place, an event, or a variable and discover relevant observations beyond their own discipline—even without knowing which infrastructure holds the data. Intended users Environmental and Earth system researchers studying how changes in one part of the Earth system affect another, from drought and ecosystem response to ocean–atmosphere interactions. Researchers in health, agriculture and other field s who want to bring environmental evidence into their own studies. Research infrastructures, data stewards and research software teams making datasets, tools and workflows reusable across disciplines and EOSC Nodes. Environmental agencies and policy analysts looking for observations they can trace and cite in assessments. Educators and students using real measurements to explore how the Earth system works. European and international research projects and consortia looking to combine data from different infrastructures, develop shared analysis and make their results reusable beyond the lifetime of the project Governance & Access Resources are available according to the User Access Policy and the Acceptable Use Policy . If you are looking for the ENVRI services solely, please go here . Visit the EOSC Node | ENVRI profile at the EOSC Association nodes collection . What is EOSC Node | ENVRI? EOSC Node ENVRI offers a user-centered, integrated and federated service portfolio for environmental researchers. For researchers For organisations EOSC Node | ENVRI resources In our resource catalogue you can find the right services, tools, and data for your research. Catalog of Services AI Expert Knowledge Base Virtual Research Env. Join our community The EOSC ENVRI Node Forum (Help Desk) and the EOSC ENVRI User Group offer opportunities to contribute to the EOSC ENVRI Node. Help Desk User Group",
+  "full_text": "ENVRI Resources Catalogue of Services Catalogue of Data ENVRI Innovation Hub (EIH) Knowledge Base AI Environmental Expert Training Gateway ENVRI VRE/API Science Demonstrators Data Portals SPARQL Search FAQ About Feedback Discover ENVRI Community Login ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in the sense of the GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the Hub is denied. Cookies The ENVRI Hub uses strictly necessary cookies. These cookies are essential to browse the website and use its features. EOSC Node | ENVRI The ENVRI EOSC Node supports seamless interoperability across Europe’s Environmental Research Infrastructures (ENVRIs) and enables cross-domain scientific research. Part of the EOSC Federation and coordinated by ACTRIS ERIC, it connects open, federated data, services, and training assets across the atmosphere, hydrosphere, biosphere, and geosphere—allowing users to search, filter, and analyse environmental resources alongside broader assets across the EOSC Federation. Through the ENVRI-Hub , researchers can explore long-term observations, derived data products, and analysis tools. The Catalogue of Services and Knowledge Base help users find relevant resources and trace them back to the teams that produced them, while example notebooks and workflows provide a practical starting point for combining datasets and making analyses reproducible. In practice: Follow a question across the Earth system After a volcanic eruption, satellite images show a change in ocean colour. Is it a phytoplankton bloom, or is ash interfering with the satellite measurement? To find out, researchers need observations from the volcano, the atmosphere, and the ocean. With the ENVRI EOSC Node, a researcher can start with a place, an event, or a variable and discover relevant observations beyond their own discipline—even without knowing which infrastructure holds the data. Intended users Environmental and Earth system researchers studying how changes in one part of the Earth system affect another, from drought and ecosystem response to ocean–atmosphere interactions. Researchers in health, agriculture and other field s who want to bring environmental evidence into their own studies. Research infrastructures, data stewards and research software teams making datasets, tools and workflows reusable across disciplines and EOSC Nodes. Environmental agencies and policy analysts looking for observations they can trace and cite in assessments. Educators and students using real measurements to explore how the Earth system works. European and international research projects and consortia looking to combine data from different infrastructures, develop shared analysis and make their results reusable beyond the lifetime of the project Governance & Access Resources are available according to the User Access Policy and the Acceptable Use Policy . If you are looking for the ENVRI services solely, please go here . Visit the EOSC Node | ENVRI profile at the EOSC Association nodes collection . What is EOSC Node | ENVRI? EOSC Node ENVRI offers a user-centered, integrated and federated service portfolio for environmental researchers. For researchers For organisations EOSC Node | ENVRI resources In our resource catalogue you can find the right services, tools, and data for your research. Catalog of Services AI Expert Knowledge Base Virtual Research Env. Join our community The EOSC ENVRI Node Forum (Help Desk) and the EOSC ENVRI User Group offer opportunities to contribute to the EOSC ENVRI Node. Help Desk User Group FAQ About Policy Feedback Discover Onboarding This virtual ENVRI-Hub platform was developed and is maintained by the ENVRI community. Its upgrade is currently funded by the ENVRI-Hub NEXT project (from the European Union’s Horizon Europe research and innovation action under the grant agreement No 101131141) and previously received funding from the ENVRI-FAIR project (from the European Union’s Horizon 2020 research and innovation action under grant agreement No 824068). This work used the EGI infrastructure with dedicated support from EOSC Future (project No 101017536) and CESNET-MCC.",
+  "links": [
+    {
+      "href": "https://envri-hub.envri.eu/",
+      "text": "ENVRI Hub Logo",
+      "visible": true
+    },
+    {
+      "href": "https://catalogue.envri.eu/",
+      "text": "Catalogue of Services",
+      "visible": true
+    },
+    {
+      "href": "https://datacatalog.envri.eu/",
+      "text": "Catalogue of Data",
+      "visible": true
+    },
+    {
+      "href": "https://innovation.envri.eu/",
+      "text": "ENVRI Innovation Hub (EIH)",
+      "visible": true
+    },
+    {
+      "href": "https://search.envri.eu/search/",
+      "text": "Knowledge Base",
+      "visible": true
+    },
+    {
+      "href": "https://chat.envri.eu/",
+      "text": "AI Environmental Expert",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/training",
+      "text": "Training Gateway",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/programmatic-access",
+      "text": "ENVRI VRE/API",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/science-demonstrators",
+      "text": "Science Demonstrators",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/data-portals",
+      "text": "Data Portals",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/sparql/rdflib",
+      "text": "SPARQL Search",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/faq/",
+      "text": "FAQ",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/about/",
+      "text": "About",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/feedback",
+      "text": "Feedback",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/discover/",
+      "text": "Discover",
+      "visible": true
+    },
+    {
+      "href": "https://envri.eu/",
+      "text": "ENVRI Community",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/get-pdf",
+      "text": "",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/get-pdf",
+      "text": "",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/",
+      "text": "User Access Policy and the Acceptable Use Policy",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/",
+      "text": "here",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-envri",
+      "text": "EOSC Node | ENVRI profile",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.eu/building-the-eosc-federation#advgb-tab-_89a65f-5c-1",
+      "text": "nodes collection",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/discover/",
+      "text": "For researchers",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/serve-page/onboarding/",
+      "text": "For organisations",
+      "visible": true
+    },
+    {
+      "href": "https://catalogue.envri.eu/",
+      "text": "Catalog of Services",
+      "visible": true
+    },
+    {
+      "href": "https://chat.envri.eu/",
+      "text": "AI Expert",
+      "visible": true
+    },
+    {
+      "href": "https://search.envri.eu/search/",
+      "text": "Knowledge Base",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/programmatic-access",
+      "text": "Virtual Research Env.",
+      "visible": true
+    },
+    {
+      "href": "https://helpdesk.envri.eu/",
+      "text": "Help Desk",
+      "visible": true
+    },
+    {
+      "href": "https://envri.eu/envri-hub-user-group/",
+      "text": "User Group",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/faq/",
+      "text": "FAQ",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/about/",
+      "text": "About",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/privacy",
+      "text": "Policy",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/feedback",
+      "text": "Feedback",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/pages/discover/",
+      "text": "Discover",
+      "visible": true
+    },
+    {
+      "href": "https://envri-hub.envri.eu/serve-page/onboarding/",
+      "text": "Onboarding",
+      "visible": true
+    }
+  ],
+  "images": [
+    {
+      "src": "https://envri-hub.envri.eu/static/img/logos/ENVRI_hub.svg",
+      "alt": "ENVRI Hub Logo",
+      "aria_label": "",
+      "title": "",
+      "css_class": "",
+      "inline_svg": false
+    },
+    {
+      "src": "https://envri-hub.envri.eu/static/img/banners/eosc-banner.jpg",
+      "alt": "Page Banner",
+      "aria_label": "",
+      "title": "",
+      "css_class": "top-banner-image mt-0",
+      "inline_svg": false
+    },
+    {
+      "src": "https://envri-hub.envri.eu/static/img/logos/EOSC_Node_ENVRI.png",
+      "alt": "EOSC Node Logo",
+      "aria_label": "",
+      "title": "",
+      "css_class": "",
+      "inline_svg": false
+    },
+    {
+      "src": "https://envri-hub.envri.eu/static/img/logos/ENVRI_hub.svg",
+      "alt": "ENVRI Hub Logo",
+      "aria_label": "",
+      "title": "",
+      "css_class": "footer-logo",
+      "inline_svg": false
+    },
+    {
+      "src": "https://envri-hub.envri.eu/static/img/155px-Flag_of_Europe.svg.png",
+      "alt": "European flag",
+      "aria_label": "",
+      "title": "",
+      "css_class": "mb-3",
+      "inline_svg": false
+    }
+  ],
+  "controls": [
+    {
+      "text": "Toggle navigation",
+      "href": "https://envri-hub.envri.eu/pages/envri-node-entry-point/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "ENVRI Resources",
+      "href": "https://envri-hub.envri.eu/pages/envri-node-entry-point/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Catalogue of Services",
+      "href": "https://catalogue.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Catalogue of Data",
+      "href": "https://datacatalog.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "ENVRI Innovation Hub (EIH)",
+      "href": "https://innovation.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Knowledge Base",
+      "href": "https://search.envri.eu/search/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "AI Environmental Expert",
+      "href": "https://chat.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Training Gateway",
+      "href": "https://envri-hub.envri.eu/training",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "ENVRI VRE/API",
+      "href": "https://envri-hub.envri.eu/programmatic-access",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Science Demonstrators",
+      "href": "https://envri-hub.envri.eu/science-demonstrators",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Data Portals",
+      "href": "https://envri-hub.envri.eu/data-portals",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "SPARQL Search",
+      "href": "https://envri-hub.envri.eu/sparql/rdflib",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "FAQ",
+      "href": "https://envri-hub.envri.eu/pages/faq/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "About",
+      "href": "https://envri-hub.envri.eu/pages/about/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Feedback",
+      "href": "https://envri-hub.envri.eu/feedback",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Discover",
+      "href": "https://envri-hub.envri.eu/pages/discover/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "ENVRI Community",
+      "href": "https://envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Login",
+      "href": "https://envri-hub.envri.eu/pages/envri-node-entry-point/#",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "User Access Policy and the Acceptable Use Policy",
+      "href": "https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "here",
+      "href": "https://envri-hub.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EOSC Node | ENVRI profile",
+      "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-envri",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "nodes collection",
+      "href": "https://eosc.eu/building-the-eosc-federation#advgb-tab-_89a65f-5c-1",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "For researchers",
+      "href": "https://envri-hub.envri.eu/pages/discover/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "For organisations",
+      "href": "https://envri-hub.envri.eu/serve-page/onboarding/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Catalog of Services",
+      "href": "https://catalogue.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "AI Expert",
+      "href": "https://chat.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Knowledge Base",
+      "href": "https://search.envri.eu/search/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Virtual Research Env.",
+      "href": "https://envri-hub.envri.eu/programmatic-access",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Help Desk",
+      "href": "https://helpdesk.envri.eu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "User Group",
+      "href": "https://envri.eu/envri-hub-user-group/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "FAQ",
+      "href": "https://envri-hub.envri.eu/pages/faq/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "About",
+      "href": "https://envri-hub.envri.eu/pages/about/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Policy",
+      "href": "https://envri-hub.envri.eu/privacy",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Feedback",
+      "href": "https://envri-hub.envri.eu/feedback",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Discover",
+      "href": "https://envri-hub.envri.eu/pages/discover/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Onboarding",
+      "href": "https://envri-hub.envri.eu/serve-page/onboarding/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Submit",
+      "href": "https://envri-hub.envri.eu/pages/envri-node-entry-point/",
+      "tag": "input",
+      "visible": true
+    }
+  ],
+  "meta_description": "ENVRI HUB",
+  "error": "",
+  "screenshot": "envri.png",
+  "crawl_depth": 2,
+  "children": [
+    {
+      "url": "https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/",
+      "selected_for": [
+        "5b",
+        "5c"
+      ],
+      "link_text": "User Access Policy and the Acceptable Use Policy",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://envri-hub.envri.eu/pages/envri-node-entry-point/user-access-policy-and-the-acceptable-use-policy/",
+      "title": "ENVRI Hub",
+      "lang_attr": "en",
+      "main_text": "ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in the sense of the GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the Hub is denied. Cookies The ENVRI Hub uses strictly necessary cookies. These cookies are essential to browse the website and use its features. User Access Policy and the Acceptable Use Policy Defines how users access the EOSC ENVRI Node services and data, how federated environments and thematic resources are governed, and which uses of APIs, SPARQL endpoints, and shared computing resources are permitted or prohibited. t.b.d.",
+      "full_text": "ENVRI Resources Catalogue of Services Catalogue of Data ENVRI Innovation Hub (EIH) Knowledge Base AI Environmental Expert Training Gateway ENVRI VRE/API Science Demonstrators Data Portals SPARQL Search FAQ About Feedback Discover ENVRI Community Login ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in the sense of the GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the Hub is denied. Cookies The ENVRI Hub uses strictly necessary cookies. These cookies are essential to browse the website and use its features. User Access Policy and the Acceptable Use Policy Defines how users access the EOSC ENVRI Node services and data, how federated environments and thematic resources are governed, and which uses of APIs, SPARQL endpoints, and shared computing resources are permitted or prohibited. t.b.d. FAQ About Policy Feedback Discover Onboarding This virtual ENVRI-Hub platform was developed and is maintained by the ENVRI community. Its upgrade is currently funded by the ENVRI-Hub NEXT project (from the European Union’s Horizon Europe research and innovation action under the grant agreement No 101131141) and previously received funding from the ENVRI-FAIR project (from the European Union’s Horizon 2020 research and innovation action under grant agreement No 824068). This work used the EGI infrastructure with dedicated support from EOSC Future (project No 101017536) and CESNET-MCC.",
+      "links": [
+        {
+          "href": "https://envri-hub.envri.eu/",
+          "text": "ENVRI Hub Logo",
+          "visible": true
+        },
+        {
+          "href": "https://catalogue.envri.eu/",
+          "text": "Catalogue of Services",
+          "visible": true
+        },
+        {
+          "href": "https://datacatalog.envri.eu/",
+          "text": "Catalogue of Data",
+          "visible": true
+        },
+        {
+          "href": "https://innovation.envri.eu/",
+          "text": "ENVRI Innovation Hub (EIH)",
+          "visible": true
+        },
+        {
+          "href": "https://search.envri.eu/search/",
+          "text": "Knowledge Base",
+          "visible": true
+        },
+        {
+          "href": "https://chat.envri.eu/",
+          "text": "AI Environmental Expert",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/training",
+          "text": "Training Gateway",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/programmatic-access",
+          "text": "ENVRI VRE/API",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/science-demonstrators",
+          "text": "Science Demonstrators",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/data-portals",
+          "text": "Data Portals",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/sparql/rdflib",
+          "text": "SPARQL Search",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/faq/",
+          "text": "FAQ",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/about/",
+          "text": "About",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/feedback",
+          "text": "Feedback",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/discover/",
+          "text": "Discover",
+          "visible": true
+        },
+        {
+          "href": "https://envri.eu/",
+          "text": "ENVRI Community",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/get-pdf",
+          "text": "",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/get-pdf",
+          "text": "",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/faq/",
+          "text": "FAQ",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/about/",
+          "text": "About",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/privacy",
+          "text": "Policy",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/feedback",
+          "text": "Feedback",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/discover/",
+          "text": "Discover",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/serve-page/onboarding/",
+          "text": "Onboarding",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://helpdesk.envri.eu/",
+      "selected_for": [
+        "6"
+      ],
+      "link_text": "Help Desk",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://helpdesk.envri.eu/#login",
+      "title": "Zammad Helpdesk - Sign in",
+      "lang_attr": "en",
+      "main_text": "Log in to helpdesk.envri.eu Username / email Password Remember me Sign in Forgot password? You're already registered with your email address if you've been in touch with our Support team. You can request your password here. Register as a new customer Powered by Loading…",
+      "full_text": "Log in to helpdesk.envri.eu Username / email Password Remember me Sign in Forgot password? You're already registered with your email address if you've been in touch with our Support team. You can request your password here. Register as a new customer Powered by Loading…",
+      "links": [
+        {
+          "href": "https://zammad.org",
+          "text": "",
+          "visible": true
+        },
+        {
+          "href": "https://zammad.org",
+          "text": "",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://envri-hub.envri.eu/pages/about/",
+      "selected_for": [
+        "2"
+      ],
+      "link_text": "About",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://envri-hub.envri.eu/pages/about/",
+      "title": "ENVRI Hub",
+      "lang_attr": "en",
+      "main_text": "ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in the sense of the GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the Hub is denied. Cookies The ENVRI Hub uses strictly necessary cookies. These cookies are essential to browse the website and use its features. About the ENVRI-Hub Platform Federated Access to European Environmental Research Infrastructure The ENVRI-Hub is a digital platform supporting seamless interoperability across European Environmental Research Infrastructures ( ENVRIs ) and cross-domain scientific research. We provide open, federated access to integrated data, services, and training assets—empowering researchers to easily search, filter, and analyze environmental resources. Are you interested in what can ENVRI-Hub offer to scientific users? Watch our short video featuring three young scientists who ask questions about the ENVRI-Hub and how it is going to make their work easier. Core Platform Capabilities Our platform unifies the entire ENVRI ecosystem into a single entry point: Catalogue of Data – Discover federated environmental data across domains. Catalogue of Services – Access specialized digital tools and analytical services. Training Gateway – Explore educational resources, workshops, and learning paths. Environmental Expert – Connect with environmental domain expertise across Europe. Advanced Interoperability & Automated Workflows Built for advanced research, ENVRI-Hub supports direct Programmatic Access via dedicated libraries to enable automated workflows (following the API First principle ): Federated Time & Geographical Subsetting: Extract precise datasets matching exact spatial and temporal boundaries. Essential Variables Filtering: Seamlessly filter and cross-reference data across all participating ENVRIs using standardized Essential Environmental Variables. ENVRI ID harmonizing authentication across RIs Supporting European Climate Resilience “ Climate resilience has become a strategic priority in the European Union [...]. Within this context, Research Infrastructures provide essential capabilities for understanding, anticipating and responding to climate risks. [...] Environmental Research Infrastructures, supported by increasingly sophisticated digital services and modelling platforms, provide a strong scientific foundation for climate resilience policies and risk management. ” — European Research Executive Agency ( Mapping the European portfolio across climate risks and adaptation pathways, 2026 ) ENVRI-Hub User Group The ENVRI-Hub User Group is a collaborative space for researchers, data scientists, and environmental professionals to shape the development of digital research infrastructure. As a member, you can test new tools, provide feedback, define training needs, and help grow ENVRI-Hub services . Join the ENVRI-Hub User Group News & Announcements - Stay Updated Looking for the latest developments, platform releases, and announcements? 👉 Check out the latest news in the Sign up for the ENVRI Community Newsletter ENVRI News Section ENVRI Community YouTube page Contributors Credits for the ENVRI-Hub Website development at the Institute of Climate and Energy Systems - Troposphere (ICE-3), Forschungszentrum Jülich GmbH, Jülich, Germany [names removed___________________________________________________] This virtual ENVRI-Hub platform was developed and is maintained by the ENVRI community. Its upgrade is currently funded by the ENVRI-Hub NEXT project (from the European Union’s Horizon Europe research and innovation action under the grant agreement No 101131141) and previously received funding from the ENVRI-FAIR project (from the European Union’s Horizon 2020 research and innovation action under grant agreement No 824068). This work used the EGI infrastructure with dedicated support from EOSC Future (project No 101017536) and CESNET-MCC. Contact ENVRI-Hub NEXT: XXXXX@mailman.egi.eu WEB DEVELOPERS: XXXXX@fz-juelich.de Statistics 3 Science Demonstrators 4 Contributing Research Infrastructures 1 Scientific Domains",
+      "full_text": "ENVRI Resources Catalogue of Services Catalogue of Data ENVRI Innovation Hub (EIH) Knowledge Base AI Environmental Expert Training Gateway ENVRI VRE/API Science Demonstrators Data Portals SPARQL Search FAQ About Feedback Discover ENVRI Community Login ENVRI Hub Policies I consent to the Terms and Conditions Here you will find the conditions under which you use the ENVRI Hub. This includes acceptable use and liability disclaimer. If you do not consent to such use of the Hub, further access is denied. I understand and acknowledge the Privacy Policy The Privacy policy explains how the ENVRI Hub manages and protects personal data, particularly in the sense of the GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the Hub is denied. Cookies The ENVRI Hub uses strictly necessary cookies. These cookies are essential to browse the website and use its features. About the ENVRI-Hub Platform Federated Access to European Environmental Research Infrastructure The ENVRI-Hub is a digital platform supporting seamless interoperability across European Environmental Research Infrastructures ( ENVRIs ) and cross-domain scientific research. We provide open, federated access to integrated data, services, and training assets—empowering researchers to easily search, filter, and analyze environmental resources. Are you interested in what can ENVRI-Hub offer to scientific users? Watch our short video featuring three young scientists who ask questions about the ENVRI-Hub and how it is going to make their work easier. Core Platform Capabilities Our platform unifies the entire ENVRI ecosystem into a single entry point: Catalogue of Data – Discover federated environmental data across domains. Catalogue of Services – Access specialized digital tools and analytical services. Training Gateway – Explore educational resources, workshops, and learning paths. Environmental Expert – Connect with environmental domain expertise across Europe. Advanced Interoperability & Automated Workflows Built for advanced research, ENVRI-Hub supports direct Programmatic Access via dedicated libraries to enable automated workflows (following the API First principle ): Federated Time & Geographical Subsetting: Extract precise datasets matching exact spatial and temporal boundaries. Essential Variables Filtering: Seamlessly filter and cross-reference data across all participating ENVRIs using standardized Essential Environmental Variables. ENVRI ID harmonizing authentication across RIs Supporting European Climate Resilience “ Climate resilience has become a strategic priority in the European Union [...]. Within this context, Research Infrastructures provide essential capabilities for understanding, anticipating and responding to climate risks. [...] Environmental Research Infrastructures, supported by increasingly sophisticated digital services and modelling platforms, provide a strong scientific foundation for climate resilience policies and risk management. ” — European Research Executive Agency ( Mapping the European portfolio across climate risks and adaptation pathways, 2026 ) ENVRI-Hub User Group The ENVRI-Hub User Group is a collaborative space for researchers, data scientists, and environmental professionals to shape the development of digital research infrastructure. As a member, you can test new tools, provide feedback, define training needs, and help grow ENVRI-Hub services . Join the ENVRI-Hub User Group News & Announcements - Stay Updated Looking for the latest developments, platform releases, and announcements? 👉 Check out the latest news in the Sign up for the ENVRI Community Newsletter ENVRI News Section ENVRI Community YouTube page Contributors Credits for the ENVRI-Hub Website development at the Institute of Climate and Energy Systems - Troposphere (ICE-3), Forschungszentrum Jülich GmbH, Jülich, Germany [names removed___________________________________________________] This virtual ENVRI-Hub platform was developed and is maintained by the ENVRI community. Its upgrade is currently funded by the ENVRI-Hub NEXT project (from the European Union’s Horizon Europe research and innovation action under the grant agreement No 101131141) and previously received funding from the ENVRI-FAIR project (from the European Union’s Horizon 2020 research and innovation action under grant agreement No 824068). This work used the EGI infrastructure with dedicated support from EOSC Future (project No 101017536) and CESNET-MCC. Contact ENVRI-Hub NEXT: XXXXX@mailman.egi.eu WEB DEVELOPERS: XXXXX@fz-juelich.de Statistics 3 Science Demonstrators 4 Contributing Research Infrastructures 1 Scientific Domains FAQ About Policy Feedback Discover Onboarding This virtual ENVRI-Hub platform was developed and is maintained by the ENVRI community. Its upgrade is currently funded by the ENVRI-Hub NEXT project (from the European Union’s Horizon Europe research and innovation action under the grant agreement No 101131141) and previously received funding from the ENVRI-FAIR project (from the European Union’s Horizon 2020 research and innovation action under grant agreement No 824068). This work used the EGI infrastructure with dedicated support from EOSC Future (project No 101017536) and CESNET-MCC.",
+      "links": [
+        {
+          "href": "https://envri-hub.envri.eu/",
+          "text": "ENVRI Hub Logo",
+          "visible": true
+        },
+        {
+          "href": "https://catalogue.envri.eu/",
+          "text": "Catalogue of Services",
+          "visible": true
+        },
+        {
+          "href": "https://datacatalog.envri.eu/",
+          "text": "Catalogue of Data",
+          "visible": true
+        },
+        {
+          "href": "https://innovation.envri.eu/",
+          "text": "ENVRI Innovation Hub (EIH)",
+          "visible": true
+        },
+        {
+          "href": "https://search.envri.eu/search/",
+          "text": "Knowledge Base",
+          "visible": true
+        },
+        {
+          "href": "https://chat.envri.eu/",
+          "text": "AI Environmental Expert",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/training",
+          "text": "Training Gateway",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/programmatic-access",
+          "text": "ENVRI VRE/API",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/science-demonstrators",
+          "text": "Science Demonstrators",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/data-portals",
+          "text": "Data Portals",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/sparql/rdflib",
+          "text": "SPARQL Search",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/faq/",
+          "text": "FAQ",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/about/",
+          "text": "About",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/feedback",
+          "text": "Feedback",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/discover/",
+          "text": "Discover",
+          "visible": true
+        },
+        {
+          "href": "https://envri.eu/",
+          "text": "ENVRI Community",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/get-pdf",
+          "text": "",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/get-pdf",
+          "text": "",
+          "visible": true
+        },
+        {
+          "href": "https://envri.eu/",
+          "text": "ENVRIs",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/essential-variables/",
+          "text": "Essential Variables",
+          "visible": true
+        },
+        {
+          "href": "https://doi.org/10.2848/0838717",
+          "text": "Mapping the European portfolio across climate risks and adaptation pathways, 2026",
+          "visible": true
+        },
+        {
+          "href": "https://preview.mailerlite.io/forms/998963/144945898197092342/share",
+          "text": "Join the ENVRI-Hub User Group",
+          "visible": true
+        },
+        {
+          "href": "https://envri.eu/newsletter/",
+          "text": "Sign up for the ENVRI Community Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://envri.eu/news/",
+          "text": "ENVRI News Section",
+          "visible": true
+        },
+        {
+          "href": "https://www.youtube.com/@envricommunity",
+          "text": "ENVRI Community YouTube page",
+          "visible": true
+        },
+        {
+          "href": "mailto:XXXXX@mailman.egi.eu",
+          "text": "XXXXX@mailman.egi.eu",
+          "visible": true
+        },
+        {
+          "href": "mailto:XXXXX@fz-juelich.de",
+          "text": "XXXXX@fz-juelich.de",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/faq/",
+          "text": "FAQ",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/about/",
+          "text": "About",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/privacy",
+          "text": "Policy",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/feedback",
+          "text": "Feedback",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/pages/discover/",
+          "text": "Discover",
+          "visible": true
+        },
+        {
+          "href": "https://envri-hub.envri.eu/serve-page/onboarding/",
+          "text": "Onboarding",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": [
+        {
+          "url": "https://www.youtube.com/embed/I-fd5ieKXvs",
+          "title": "",
+          "chars": 0,
+          "links": 0,
+          "outcome": "not read: another site"
+        }
+      ]
+    },
+    {
+      "url": "https://catalogue.envri.eu/",
+      "selected_for": [
+        "5s"
+      ],
+      "link_text": "Catalogue of Services",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://catalogue.envri.eu/",
+      "title": "ENVRI-Hub Next",
+      "lang_attr": "en",
+      "main_text": "Login / Register Forgotten Password/Manage Account By using ENVRI portal you accept the ENVRI terms and conditions.",
+      "full_text": "Catalogue of Services summarize ECVs Use Cases share Share person Login User Guest Login / Register Forgotten Password/Manage Account By using ENVRI portal you accept the ENVRI terms and conditions. menu Menu chevron_left DATA Free text search Filters Coordinates Last Month Last Week Last Day Data and Service Providers ECV Filter Data Visualization Clear All All data and services 133 Favourites 0 Services 66 Notebooks 10 External Repositories 19 Under review 38 filter_alt All data and services 133 A RESTful endpoint to access our historical weather data. Accepts POST requests with JSON payload. star_border expand_more Categories: Under review > Under review ACTRIS - Aerosols ECV star_border expand_more Categories: Services > Services ACTRIS - Carbon Dioxide, Methane and Other Greenhouse Gases ECV star_border expand_more Categories: Services > Services ACTRIS - Clouds ECV star_border expand_more Categories: Services > Services ACTRIS - Ozone ECV star_border expand_more Categories: Services > Services ACTRIS - Precursors for Aerosols and Ozone ECV star_border expand_more Categories: Services > Services ACTRIS REST API - ContentAttributes star_border expand_more Categories: Under review > Under review ACTRIS REST API - List of Metadata star_border expand_more Categories: Under review > Under review ACTRIS REST API - List of networks star_border expand_more Categories: Under review > Under review ACTRIS REST API - Stations star_border expand_more Categories: Under review > Under review Results per page: 10 Page 1 of 14 chevron_left TABLE 0 open_in_new Data cannot be visualised in a tabular format. chevron_left GRAPH open_in_new Data cannot be visualised in a graphable format. Position + − Draw a rectangle 1000 km Leaflet | © EuropeanEnvironmentAgency Basemap World Imagery None World Imagery Open Street Map Open Street Map - Topographic OSM Positron Composite OSM Blossom Composite Ocean add Add external layer Powered by the EPOS Platform Open Source project ENVRI CATALOGUE OF SERVICES POLICIES ℹ️ Welcome to the evolving ENVRI Catalogue of Services! expand_more 🛠️ The ENVRI Catalogue of Services is being continuously improved ✅ \"Services\" with \"Data Visualization = Map\" are tested and fully functional ⚙️ Some \"Legacy\" services are still being updated and may offer limited functionality I consent to Terms and Conditions Here you will find the conditions under which you use the ENVRI Catalogue of Services. This includes acceptable use and liability disclaimer. If you do not consent to such use of the catalogue, further access to the catalogue is denied. Read Terms and Conditions open_in_new I understand and acknowledge the Privacy Policy document The Privacy policy explains how ENVRI Catalogue of Services manages and protects personal data, particularly in the sense of GDPR (General Data Protection Regulation). If you do not consent to such use of your personal data, further access to the catalogue is denied. Read Privacy Policy open_in_new COOKIES Websites utilise cookies to store certain information. ENVRI Catalogue of Services uses cookies only to monitor performance anonymously, information used in improving the catalogue. You may choose to allow these cookies or not. Either choice does not prevent use of the catalogue. Read Cookie Policy open_in_new Submit Cancel Apply Clear Cancel Apply Clear Clear all filters Start Date (local) End Date (local) °North °South °West °East Confirm Rectangular Selection Open Table Tab Open Gragh Tab Close Data Tab Filter by categories Details Advanced search filters Add to favourites Under review Services",
+      "links": [
+        {
+          "href": "https://login.envri.eu/auth/realms/envri",
+          "text": "Forgotten Password/Manage Account",
+          "visible": true
+        },
+        {
+          "href": "https://leafletjs.com",
+          "text": "Leaflet",
+          "visible": true
+        },
+        {
+          "href": "https://www.eea.europa.eu/en/",
+          "text": "EuropeanEnvironmentAgency",
+          "visible": true
+        },
+        {
+          "href": "https://epos-eu.github.io/epos-open-source/#/",
+          "text": "Powered by the EPOS Platform Open Source project",
+          "visible": true
+        },
+        {
+          "href": "https://catalogue.envri.eu/assets/policies and services/ENVRI Catalogue of Services Terms and Conditions.pdf",
+          "text": "Read Terms and Conditions open_in_new",
+          "visible": true
+        },
+        {
+          "href": "https://catalogue.envri.eu/assets/policies and services/ENVRI Catalogue of Services PRIVACY POLICY.pdf",
+          "text": "Read Privacy Policy open_in_new",
+          "visible": true
+        },
+        {
+          "href": "https://catalogue.envri.eu/assets/policies and services/ENVRI Catalogue of Services - Cookie Policy.pdf",
+          "text": "Read Cookie Policy open_in_new",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://datacatalog.envri.eu/",
+      "selected_for": [
+        "5s"
+      ],
+      "link_text": "Catalogue of Data",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://datacatalog.envri.eu/",
+      "title": "ENVRI Data Catalog",
+      "lang_attr": "",
+      "main_text": "ENVRI Federated Data Catalog Search datasets by variable, bounding box and time across ENVRI RIs. · SPARQL endpoint · variable editor 5 RIs · 3 domains · 28 variables · 7166 datasets · 16224 distributions harvested from ENVRI ↺ revert to search Variables grouped by ECV BBox (minLon,minLat,maxLon,maxLat) Europe Asia Africa North America South America Oceania Global Depth/height m (min,max) Search view query clear Start End searching… Per page 20 50 100 show map Projection Orthographic (globe) Natural Earth ☌ center on me reset view ▢ select area show single-file collections Time resolution (5/5) ▾ All None hourly daily weekly monthly annual ← prev next → + − RI Dataset (collection) iAdopt variable Format DOI Start End Depth/ht (m) Files",
+      "full_text": "ENVRI Federated Data Catalog Search datasets by variable, bounding box and time across ENVRI RIs. · SPARQL endpoint · variable editor 5 RIs · 3 domains · 28 variables · 7166 datasets · 16224 distributions harvested from ENVRI ↺ revert to search Variables grouped by ECV BBox (minLon,minLat,maxLon,maxLat) Europe Asia Africa North America South America Oceania Global Depth/height m (min,max) Search view query clear Start End searching… Per page 20 50 100 show map Projection Orthographic (globe) Natural Earth ☌ center on me reset view ▢ select area show single-file collections Time resolution (5/5) ▾ All None hourly daily weekly monthly annual ← prev next → + − RI Dataset (collection) iAdopt variable Format DOI Start End Depth/ht (m) Files",
+      "links": [
+        {
+          "href": "https://datacatalog.envri.eu/sparql",
+          "text": "SPARQL endpoint",
+          "visible": true
+        },
+        {
+          "href": "https://datacatalog.envri.eu/editor",
+          "text": "variable editor",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    }
+  ],
+  "children_skipped": [
+    "https://envri-hub.envri.eu/pages/about/ (already fetched at depth 1)",
+    "https://envri-hub.envri.eu/pages/about/ (already fetched at depth 1)",
+    "https://envri-hub.envri.eu/pages/about/ (already fetched at depth 1)",
+    "https://envri-hub.envri.eu/pages/about/ (already fetched at depth 1)"
+  ],
+  "crawl_note": "depth 2: 36 link(s) on the landing page, 5 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; 1 clickable item(s) without a link address clicked, 0 opened a page (recorded as links); depth 2 added 0 page(s); fetch budget: 0 of 60 used",
+  "scripted_links": [
+    {
+      "text": "ENVRI Resources",
+      "href": "",
+      "outcome": "clicking it did not open a page"
+    }
+  ],
+  "frames": []
+}
