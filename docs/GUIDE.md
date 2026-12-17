@@ -52,29 +52,29 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **The published run changed again on 10 December 2026.**
 > `results/` now holds run `web-50`, collected by the GitHub workflow at
-> `--depth 2` on 10 December 2026 between 17:23 and 17:40 UTC from all nineteen
+> `--depth 2` on 10 December 2026 between 18:23 and 18:40 CET from all nineteen
 > nodes ([run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`): 94 PASS, 3 FAIL, 73 MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (93 / 3 / 74 / 20 / 0 at depth 1), in 129 page requests (19 + 76 + 34). ENVRI, added the same day, is new: 6 PASS and 4 review. In the workflow its collection hit the 300 s per-node limit, so it was collected again on its own with `run --update-results-for-node envri --depth 2 --node-timeout 600` and the report rebuilt offline from the complete evidence with `assess --run web-50` (same verdicts, messages and evidence as the row update, without the updated-row banner). Every verdict and message of the other eighteen nodes is as in `web-49`.
 >
 > Run `web-49`, collected by the GitHub workflow at
-> `--depth 2` on 8 December 2026 between 06:44 and 06:54 UTC from all eighteen
+> `--depth 2` on 8 December 2026 between 07:44 and 07:54 CET from all eighteen
 > nodes ([run 48004641644](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48004641644), commit `d6cce27`): 88 PASS, 3 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (87 / 3 / 70 / 20 / 0 at depth 1), in 124 page requests (18 + 71 + 35; budget 35 of 60). Every verdict and message is as in `web-48`.
 >
 > Run `web-48`, collected by the GitHub workflow at
-> `--depth 2` on 3 December 2026 between 16:08 and 16:18 UTC from all eighteen
+> `--depth 2` on 3 December 2026 between 17:08 and 17:18 CET from all eighteen
 > nodes ([run 47146611315](https://github.com/marioreale/eosc-basic-compliance/actions/runs/47146611315), commit `f85555a`): 88 PASS, 3 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (87 / 3 / 70 / 20 / 0 at depth 1), in 124 page requests (18 + 71 + 35; budget 35 of 60). Two cells changed against `web-47`, at both depths, both METROFOOD-RI's: its landing page now links "View the dedicated Node Page on eosc.eu", so point 4 is PASS (was FAIL), and links an "Acceptable Use Policy" and a "User Access Policy" as DOCX drafts, which the tool does not download, so 5c is PASS (was review) on a pointer only, and 5b stays PASS on the landing page's own link. Point 3 messages changed for METROFOOD-RI and European DTO, whose page bodies now carry an approved name, with no verdict change. Latvia and GÉANT are still FIREWALL. The three FAILs are Germany 5b, 5c and 6.
 >
 > Run `web-47`, collected by the GitHub workflow at
-> `--depth 2` on 21 November 2026 between 18:32 and 18:41 UTC from all eighteen
-> nodes ([run 44935982407](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44935982407), commit `0ed8bff`): 86 PASS, 4 FAIL, 70 MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (85 / 4 / 71 / 20 / 0 at depth 1), in 127 page requests (18 + 72 + 37; budget 37 of 60). Ten cells changed against `web-45`, at both depths, all GÉANT's: its page answered `HTTP 403` with Cloudflare's "Performing security verification" page again, so its 5 PASS and 5 review became FIREWALL. Latvia is still FIREWALL. The four FAILs are Germany 5b, 5c and 6 and METROFOOD-RI 4. `web-46` ([run 44934649253](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44934649253), same commit, 18:17 UTC) had exactly the same verdicts and was not published.
+> `--depth 2` on 21 November 2026 between 19:32 and 19:41 CET from all eighteen
+> nodes ([run 44935982407](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44935982407), commit `0ed8bff`): 86 PASS, 4 FAIL, 70 MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (85 / 4 / 71 / 20 / 0 at depth 1), in 127 page requests (18 + 72 + 37; budget 37 of 60). Ten cells changed against `web-45`, at both depths, all GÉANT's: its page answered `HTTP 403` with Cloudflare's "Performing security verification" page again, so its 5 PASS and 5 review became FIREWALL. Latvia is still FIREWALL. The four FAILs are Germany 5b, 5c and 6 and METROFOOD-RI 4. `web-46` ([run 44934649253](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44934649253), same commit, 19:17 CET) had exactly the same verdicts and was not published.
 >
 > Run `web-45`, collected earlier the same day by the GitHub workflow at
-> `--depth 2` on 21 November 2026 between 13:18 and 13:28 UTC from all eighteen
+> `--depth 2` on 21 November 2026 between 14:18 and 14:28 CET from all eighteen
 > nodes ([run 44908150417](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44908150417), commit `d5db2cf`): 91 PASS, 4 FAIL, 75 MANUAL_REVIEW, 10 FIREWALL and 0 ERROR at depth 2 (90 / 4 / 76 / 10 / 0 at depth 1), in 143 page requests (18 + 80 + 45; budget 45 of 60). Twelve cells changed against `web-44`, at both depths. **Scholarly Commons 5b is now PASS and 5c review** (both FAIL before): since commit `d5db2cf` the tool reads the same-site embedded frame that carries each of its pages' content, so it reads the contact page's "Acceptable Use Policy" link to `/terms-and-policies`; 5c is review because the User Access Policy is a section of that same page, reached only by in-page links. Its point 6 stays review: the contact page, now read, is a form that names no helpdesk. **GÉANT was served** (HTTP 200, no Cloudflare challenge): its ten cells went from FIREWALL to 5 PASS (1, 4, 5b, 6, 7) and 5 review (1R, 2, 3, 5a, 5c), as in `web-34`; it may be behind the challenge again in a later run. The four FAILs are Germany 5b, 5c and 6 and METROFOOD-RI 4; the ten FIREWALL cells are Latvia's.
 >
-> Run `web-44`, collected earlier the same day between 08:33 and 08:41 UTC from all eighteen
+> Run `web-44`, collected earlier the same day between 09:33 and 09:41 CET from all eighteen
 > nodes ([run 44885336959](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44885336959), commit `65b7c4f`): 85 PASS, 6 FAIL, 69 MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (84 / 6 / 70 / 20 / 0 at depth 1), in 127 page requests. Five cells changed against `web-43`, at both depths, all FAIL before: **Life Sciences Connect 5b, 5c and 6 are now PASS** and **METROFOOD-RI 5b is PASS and 5c review**. The Life Sciences Connect cells are the correction of a tool error: its "AUP and UAP" footer item and "Contact Us" menu item have no link address and navigate by script, and since commit `65b7c4f` the tool clicks such items (all four clicks opened a page: `/about`, `/contact-information`, `/catalogue`, `/aup-and-uap`), reads the policy page, and counts the `help@eosc-lifesciences-connect.eu` address on the contact page as a helpdesk. In `web-43` and before these three FAILs were false negatives. METROFOOD-RI's change comes from the new render wait: its service catalogue (`catalogues.staging.metrofood-services.eu`), empty in `web-43`, was now read, and its "Terms of use" page, one hop further, is taken as an Acceptable Use Policy (5b) and, as AUP and UAP may be one document, 5c is review. A reviewer should confirm that a staging catalogue's terms are the node's AUP. EOSC Poland's software search page, also read in full for the first time (8512 characters, 1858 before), changed no verdict. 127 page requests (18 + 72 + 37; budget 37 of 60).
 >
-> Run `web-43`, collected earlier the same day between 07:52 and 07:59 UTC ([run 44882165868](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44882165868), commit `05b8500`), under the re-issued v3.2 and the
+> Run `web-43`, collected earlier the same day between 08:52 and 08:59 CET ([run 44882165868](https://github.com/marioreale/eosc-basic-compliance/actions/runs/44882165868), commit `05b8500`), under the re-issued v3.2 and the
 > eighteen-name approved list (SHA-256 `6d8c249a…`): 81 PASS, 11 FAIL, 68
 > MANUAL_REVIEW, 20 FIREWALL and 0 ERROR at depth 2 (80 / 11 / 69 / 20 / 0 at
 > depth 1), in 122 page requests (18 landing pages, 69 direct links, 35
@@ -113,7 +113,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Earlier, on 11 November 2026.**
 > `results/` then held run `web-36`, collected by the GitHub workflow at
-> `--depth 2` on 11 November 2026 between 08:24 and 08:32 UTC from all eighteen
+> `--depth 2` on 11 November 2026 between 09:24 and 09:32 CET from all eighteen
 > nodes ([run 42986689788](https://github.com/marioreale/eosc-basic-compliance/actions/runs/42986689788), commit `7b215f2`), under the re-issued v3.2 and the
 > eighteen-name approved list (SHA-256 `b9f0fbec…`): 83 PASS, 7 FAIL, 90
 > MANUAL_REVIEW and 0 ERROR at depth 2 (81 / 7 / 92 / 0 at depth 1), in 133 page
@@ -132,7 +132,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Previously, on 5 November 2026,**
 > `results/` held run `web-35`, collected by the GitHub workflow at
-> `--depth 2` on 5 November 2026 between 13:59 and 14:10 UTC from all sixteen
+> `--depth 2` on 5 November 2026 between 14:59 and 15:10 CET from all sixteen
 > nodes ([run 42040464373](https://github.com/marioreale/eosc-basic-compliance/actions/runs/42040464373), commit `fc050b3`), under the re-issued v3.2: 76 PASS, 6 FAIL,
 > 68 MANUAL_REVIEW and 10 ERROR at depth 2 (75 / 6 / 69 / 10 at depth 1), in 120 page
 > requests (16 landing pages, 69 direct links, 35 second-hop pages; the shared
@@ -147,7 +147,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Previously, on 27 October 2026,**
 > `results/` held run `web-34`, collected by the GitHub workflow at
-> `--depth 2` on 27 October 2026 between 10:20 and 10:29 UTC from all sixteen
+> `--depth 2` on 27 October 2026 between 11:20 and 11:29 CET from all sixteen
 > nodes ([run 40486581247](https://github.com/marioreale/eosc-basic-compliance/actions/runs/40486581247), commit `55657ac`), under the re-issued v3.2: 85 PASS, 7 FAIL
 > and 68 MANUAL_REVIEW at depth 2 (83 / 7 / 70 at depth 1), in 145 page
 > requests (16 landing pages, 77 direct links, 52 second-hop pages; the shared
@@ -158,7 +158,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Previously, on 20 October 2026,**
 > `results/` held run `web-33`, collected by the GitHub workflow at
-> `--depth 2` on 20 October 2026 between 20:13 and 20:21 UTC from all sixteen
+> `--depth 2` on 20 October 2026 between 22:13 and 22:21 CEST from all sixteen
 > nodes ([run 39489960802](https://github.com/marioreale/eosc-basic-compliance/actions/runs/39489960802), commit `1353fda`), under the re-issued v3.2: 81 PASS, 7 FAIL
 > and 72 MANUAL_REVIEW at depth 2 (79 / 7 / 74 at depth 1), in 130 page
 > requests. It adds **EOSC Node Germany** (`eosc-de`, `https://eosc-node.de`,
@@ -170,7 +170,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Previously, on 19 October 2026,**
 > `results/` held run `web-31`, collected by the GitHub workflow at
-> `--depth 2` on 19 October 2026 between 20:44 and 20:51 UTC from all fifteen
+> `--depth 2` on 19 October 2026 between 22:44 and 22:51 CEST from all fifteen
 > nodes ([run 39321743220](https://github.com/marioreale/eosc-basic-compliance/actions/runs/39321743220), commit `e9c5f9c`), under the re-issued v3.2: 78 PASS, 4 FAIL
 > and 68 MANUAL_REVIEW at depth 2 (76 / 4 / 70 at depth 1), in 129 page
 > requests. PaNOSC's landing page changed that day to
@@ -182,7 +182,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Previously, on 9 October 2026,**
 > `results/` held run `web-28`, collected by the GitHub workflow at
-> `--depth 2` on 9 October 2026 between 14:24 and 14:32 UTC from all **fifteen**
+> `--depth 2` on 9 October 2026 between 16:24 and 16:32 CEST from all **fifteen**
 > nodes ([run 37943784224](https://github.com/marioreale/eosc-basic-compliance/actions/runs/37943784224), commit `df4be09`), under the re-issued v3.2: 78 PASS, 4 FAIL
 > and 68 MANUAL_REVIEW at depth 2 (77 / 4 / 69 at depth 1), in 129 page
 > requests. Two nodes were added that day: EBRAINS-RI (`https://ebrains.eu/`) and
@@ -197,7 +197,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 >
 > **Before that,** on 7 October 2026,
 > `results/` held run `web-27`, collected by the GitHub workflow at
-> `--depth 2` on 7 October 2026 between 21:59 and 22:05 UTC from all thirteen
+> `--depth 2` in the night of 7 to 8 October 2026, between 23:59 and 00:05 CEST, from all thirteen
 > nodes ([run 37692836637](https://github.com/marioreale/eosc-basic-compliance/actions/runs/37692836637), commit `5e0e6ce`), under the re-issued v3.2: 69 PASS, 0 FAIL
 > and 61 MANUAL_REVIEW at both depths, in 109 page requests. Two cells changed,
 > both Poland's: its page rendered in full again, so point 4 (its own `eosc.eu`
@@ -214,8 +214,8 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 > re-issued v3.2 (50 PASS, 8 FAIL, 72 MANUAL_REVIEW).
 >
 > **Before that,** `results/` held run
-> `web-13`, collected by the GitHub workflow at `--depth 2` on 28 September 2026
-> between 22:53 and 22:57 UTC from all thirteen nodes
+> `web-13`, collected by the GitHub workflow at `--depth 2` in the night of 28 to 29 September 2026,
+> between 00:53 and 00:57 CEST, from all thirteen nodes
 > ([run 36494907672](https://github.com/marioreale/eosc-basic-compliance/actions/runs/36494907672)), under the first copy of v3.2: 49 PASS, 14 FAIL, 67
 > MANUAL_REVIEW at both depths, since the 19 second-hop pages changed no
 > verdict. It repeats cell for cell `web-12`
@@ -358,7 +358,7 @@ This distinction saves a large download in CI and on review machines:
 | `pytest` | no | no | The whole test suite is offline |
 
 Verified: with `PLAYWRIGHT_BROWSERS_PATH` pointed at an empty directory, all
-489 tests still pass (487, plus two opt-in browser tests skipped), while `collect` fails with Playwright's
+491 tests still pass (489, plus two opt-in browser tests skipped), while `collect` fails with Playwright's
 `Executable doesn't exist … run playwright install`.
 
 ### Verifying the installation
@@ -1210,11 +1210,11 @@ deliberately restrained: one request per node every two seconds, a per-node cap
 on followed links, and a single run-wide budget for second-hop requests rather
 than a per-node one.
 
-This is not theoretical. `geant.org` served `HTTP 200` at 12:43 UTC on
-21 September, `HTTP 403` at 13:07 the same afternoon after several runs,
+This is not theoretical. `geant.org` served `HTTP 200` at 14:43 CEST on
+21 September, `HTTP 403` at 15:07 the same afternoon after several runs,
 redirecting to a Cloudflare bot-protection challenge, and `HTTP 200` again at
-18:39 from a GitHub runner — a different address that had made no requests that
-day. It happened again on the 25 September trial, at 04:42 UTC: GÉANT answered
+20:39 from a GitHub runner — a different address that had made no requests that
+day. It happened again on the 25 September trial, at 06:42 CEST: GÉANT answered
 HTTP 403 with the same challenge, and five of its cells that were decided on
 24 September moved to review. **Repeated automated runs are visible to the sites you are
 checking**, and the block tracks the requesting address rather than the tool's
@@ -1376,6 +1376,7 @@ uv run ruff check src tests         # lint
 | `test_privacy.py` | 51 | Personal-data masking: personal addresses and phone numbers masked, role mailboxes kept, the name beside an address masked but not a title or an acronym, that both the evidence files and every report format are written masked, and that the committed evidence stays masked. |
 | `test_report.py` | 37 | Matrix rendering, the column legend that follows the item 5 rule, the dual-depth tables, the mixed-freshness banner, the name-list provenance, and input that would break a table or a list — a `|` or a newline in a node name, an evidence line, a followed-link reason or a point title. |
 | `test_update_row.py` | 22 | `--update-results-for-node`, on a copy of the committed `results/`: only the named row changes, the reports gain one **Updated rows** line, `run` collects exactly one node, a failed fetch changes nothing unless `--accept-error`, a skipped node is inserted in `nodes.yaml` order, and every refusal. |
+| `test_rome.py` | 2 | Dates and times shown in Rome time (CET, or CEST in summer), across the clock changes and past midnight. |
 
 The suite makes no network requests and needs no browser, which is why CI runs
 it without downloading Chromium.

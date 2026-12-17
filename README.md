@@ -22,7 +22,7 @@ you want to install and run it yourself.
 clones the repository, verifies the installation, installs Chromium and runs the
 checker (see [Usage](#usage)).
 
-👉 **[Test suite and configuration overview](docs/TEST-SUITE.md)** — what the 489
+👉 **[Test suite and configuration overview](docs/TEST-SUITE.md)** — what the 491
 tests cover, every configuration option, the defects that earned a regression
 test, and what the published figures do and do not say.
 ([Word](docs/eosc-basic-compliance-testsuite.docx) · [PDF](docs/eosc-basic-compliance-testsuite.pdf))
@@ -43,8 +43,8 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 ## What it found
 
 > **The published report is run `web-50`, collected at `--depth 2`, and it has
-> not been reviewed yet.** It was collected on 10 December 2026 between 17:23 and
-> 17:40 UTC by the GitHub workflow ([run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`), from all
+> not been reviewed yet.** It was collected on 10 December 2026 between 18:23 and
+> 18:40 CET by the GitHub workflow ([run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`), from all
 > **nineteen** configured nodes, under the **re-issued checklist v3.2**, with the
 > nineteen-name approved list (SHA-256 `54f8515f…`). At depth 2 the tally is
 > **94 PASS, 3 FAIL, 73 review, 20 FIREWALL, 0 ERROR** (93 / 3 / 74 / 20 / 0 at
@@ -57,7 +57,7 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 > (1R, 2, 3, 5a). Its page writes the approved name, so twelve nodes now match
 > one (eleven in `web-49`). In the workflow ENVRI's collection hit the 300 s
 > per-node limit (its ten cells came back ERROR), so it was collected again on
-> its own at 17:39 UTC with `run --update-results-for-node envri --depth 2
+> its own at 18:39 CET with `run --update-results-for-node envri --depth 2
 > --node-timeout 600`, outside the workflow, and the report was then rebuilt
 > offline from the complete evidence with `assess --run web-50`, so it carries
 > no updated-row banner. The rebuild gave the same verdicts, messages and
@@ -679,7 +679,7 @@ nodes; `assess`, `points` and `show` work offline.
 | `--approved-names <path>` | A list of approved node names for point 3, replacing `checklist/approved-names.txt`. `node-id: Name` ties a name to one node; a bare name counts for every node. |
 | `--no-approved-names` | Use no name list at all; point 3's name requirement is then not assessed. |
 | `--strict-separators` | Match the separators in approved names exactly. By default spaces, `\|`, `-`, `–`, `:`, `/` and `·` count as equivalent. |
-| `--run <label>` | A label for the run, recorded in the report, such as `web-11` or `live-2026-09-24-no-italy`. By default, the current UTC time as `YYYY-MM-DD-HHMM`. |
+| `--run <label>` | A label for the run, recorded in the report, such as `web-11` or `live-2026-09-24-no-italy`. By default, the current Rome time (CET, or CEST in summer) as `YYYY-MM-DD-HHMM`. |
 
 **Where results go**
 
@@ -1014,7 +1014,7 @@ format, how matching works, and what each node shows.
 ## Tests
 
 ```bash
-uv run pytest -q          # 489 tests (2 opt-in browser tests skipped), no network
+uv run pytest -q          # 491 tests (2 opt-in browser tests skipped), no network
 uv run ruff check src tests
 ```
 

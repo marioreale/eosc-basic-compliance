@@ -26,6 +26,7 @@ from .fetch import (
     without_depth_2,
 )
 from .names import ApprovedNames
+from .rome import rome_now
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_NODES = ROOT / "nodes.yaml"
@@ -140,7 +141,7 @@ H_STRICT_SEPARATORS = (
 )
 H_RUN = (
     "Label for this run, recorded in the report, e.g. trial-1. "
-    "Default: the current UTC time as YYYY-MM-DD-HHMM."
+    "Default: the current Rome time (CET, or CEST in summer) as YYYY-MM-DD-HHMM."
 )
 
 EPILOG = (
@@ -394,7 +395,7 @@ def _update_nlp(node_id: str, new_url: str, nodes_file: Path | None = None) -> s
     i = hits[0]
     indent = _URL_LINE.match(lines[i]).group(1)
     eol = "\r\n" if lines[i].endswith("\r\n") else "\n"
-    today = datetime.now(UTC).strftime("%d %B %Y").lstrip("0")
+    today = rome_now().strftime("%d %B %Y").lstrip("0")
     lines[i:i + 1] = [
         f"{indent}# Changed on {today} from {old_url} (basic-check --update-nlp).{eol}",
         f"{indent}url: {new_url}{eol}",
@@ -425,7 +426,7 @@ def _restore_default_config(
 ) -> str:
     """Replace nodes.yaml with the shipped default and return what was done.
 
-    The current file, if it differs, is first copied to nodes.yaml.<UTC
+    The current file, if it differs, is first copied to nodes.yaml.<Rome
     date-time>.bak beside it, so a restore never loses an edit. The message
     names every node that the restore adds, removes, or points at another URL.
     """
@@ -441,7 +442,7 @@ def _restore_default_config(
             current = {n["id"]: n for n in current}
         except Exception:  # unreadable: restore it all the same, and say so
             current = None
-        stamp = datetime.now(UTC).strftime("%Y%m%d-%H%M%S")
+        stamp = rome_now().strftime("%Y%m%d-%H%M%S")
         backup = path.with_name(f"{path.name}.{stamp}.bak")
         shutil.copy2(path, backup)
     else:
@@ -1146,7 +1147,7 @@ def _do_assess(
     )
 
     run = {
-        "run_id": run_id or datetime.now(UTC).strftime("%Y-%m-%d-%H%M"),
+        "run_id": run_id or rome_now().strftime("%Y-%m-%d-%H%M"),
         "generated_at": datetime.now(UTC).isoformat(timespec="seconds"),
         "checklist": checklist,
         "approved_names": {

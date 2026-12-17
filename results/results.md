@@ -2,7 +2,7 @@
 
 # EOSC Node Landing Page compliance — checklist v3.2
 
-Run `web-50` · 2026-12-10T17:41:58+00:00 · 19 nodes · one page request per node plus 76 followed link(s), then 34 second-hop page(s) (depth 2).
+Run `web-50` · 10 December 2026, 18:41 CET · 19 nodes · one page request per node plus 76 followed link(s), then 34 second-hop page(s) (depth 2).
 
 > **This is not a compliance statement.** Points marked 🟠 review are ones this tool refuses to guess at: they either turn on a judgement ("clearly state") or quantify over things this tool does not enumerate ("all Node Exchange research resources").
 

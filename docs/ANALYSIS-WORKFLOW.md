@@ -81,7 +81,7 @@ command also takes `--help`.
 | `--approved-names <file>` | — | ✓ | ✓ | Approved-name list for point 3 (default `checklist/approved-names.txt`) |
 | `--no-approved-names` | — | ✓ | ✓ | Use no name list at all |
 | `--strict-separators` | — | ✓ | ✓ | Match separators in approved names literally |
-| `--run <label>` | — | ✓ | ✓ | Label recorded in every report (default: UTC time) |
+| `--run <label>` | — | ✓ | ✓ | Label recorded in every report (default: Rome time, CET or CEST) |
 | `--update-results-for-node <node>` | — | ✓ | ✓ | Update only that node's row in the stored results; `assess` re-judges its saved evidence, `run` fetches it again |
 | `--accept-error` | — | — | ✓ | With `--update-results-for-node`: merge the row even if the fetch failed |
 

@@ -15,6 +15,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from .privacy import mask_data
+from .rome import rome_date, rome_time
 
 VERDICT_STYLE = {
     "PASS": ("pass", "PASS", "✓"),
@@ -200,7 +201,7 @@ def _freshness_note(run: dict) -> str:
     if not reused:
         return ""
     dates = sorted(
-        {(n.get("fetch") or {}).get("fetched_at", "")[:10] for n in reused} - {""}
+        {rome_date((n.get("fetch") or {}).get("fetched_at", "")) for n in reused} - {""}
     )
     when = f" (captured {dates[0]})" if len(dates) == 1 else (
         f" (captured between {dates[0]} and {dates[-1]})" if dates else ""
@@ -234,8 +235,8 @@ def _row_updates_note(run: dict) -> str:
         if prev.get("url") and prev["url"] != u.get("url"):
             was = f", previously {prev['url']}"
         parts.append(
-            f"{u['id']} on {u.get('updated_at', '')[:10]} from {u.get('url', '')}"
-            f"{was} (captured {(u.get('fetched_at') or '')[:10] or 'date unknown'}; "
+            f"{u['id']} on {rome_date(u.get('updated_at'))} from {u.get('url', '')}"
+            f"{was} (captured {rome_date(u.get('fetched_at')) or 'date unknown'}; "
             f"{u.get('how', 'updated')})"
         )
     one = len(latest) == 1
@@ -303,7 +304,7 @@ def _url_mismatch_note(run: dict) -> str:
         return ""
     parts = [
         f"{m['id']} is configured as {m['configured_url']}, but its evidence was "
-        f"collected from {m['evidence_url']} ({(m.get('fetched_at') or '')[:10] or 'date unknown'})"
+        f"collected from {m['evidence_url']} ({rome_date(m.get('fetched_at')) or 'date unknown'})"
         for m in mismatches
     ]
     one = len(mismatches) == 1
@@ -663,7 +664,7 @@ def render_html(run: dict, out: Path) -> Path:
 <h1>EOSC Node Landing Page compliance</h1>
 <p class="sub">Node Landing Page Verification Checklist v{html.escape(run["checklist"]["checklist_version"])}
 ({html.escape(run["checklist"]["checklist_date"])}) · {len(run["nodes"])} nodes ·
-run <code>{html.escape(run["run_id"])}</code> · {html.escape(run["generated_at"])}</p>
+run <code>{html.escape(run["run_id"])}</code> · {html.escape(rome_time(run["generated_at"]))}</p>
 
 {ad_hoc_banner}
 <div class="banner"><strong>This is not a compliance statement.</strong> Of the
@@ -990,7 +991,8 @@ def render_markdown(run: dict, out: Path) -> Path:
             "",
         ]
     lines += [
-        f"Run `{run['run_id']}` · {run['generated_at']} · {len(run['nodes'])} nodes · {scope}.",
+        f"Run `{run['run_id']}` · {rome_time(run['generated_at'])} · "
+        f"{len(run['nodes'])} nodes · {scope}.",
         "",
         "> **This is not a compliance statement.** Points marked 🟠 review are ones this tool "
         "refuses to guess at: they either turn on a judgement (\"clearly state\") or quantify "
