@@ -8,7 +8,9 @@ Run `web-51` · 17 December 2026, 19:26 CET · 20 nodes · one page request per 
 
 **Node names.** 20 approved node name(s) were used, from the official list committed with the checklist (`checklist/approved-names.txt`, sha256 `8e6e0cdcec52…`), as an unscoped list: a match shows the name appears on the page but not that it is that node's own name. Separator glyphs are treated as interchangeable, so a page writing “EOSC Node - X” satisfies a list writing “EOSC Node | X”.
 
-🟢 PASS — satisfied, with evidence · 🔴 **FAIL** — violated, with evidence · 🟠 review — a human must decide · 🟣 ERROR — could not be assessed · <img src="firewall-icon.png" alt="" height="16"> **Firewall** — the site is up but served a bot-protection challenge (Cloudflare), so nothing can be asserted
+> **Reviewer determinations.** 2 cells carry a reviewer determination from reviews.yaml instead of the tool's verdict, marked ✎: EOSC Node Latvia 5b (FAIL → PASS, 2026-12-17); EOSC Node Latvia 5c (FAIL → PASS, 2026-12-17). The tool's own verdict, message and evidence are kept in each cell's detail.
+
+🟢 PASS — satisfied, with evidence · 🔴 **FAIL** — violated, with evidence · 🟠 review — a human must decide · 🟣 ERROR — could not be assessed · <img src="firewall-icon.png" alt="" height="16"> **Firewall** — the site is up but served a bot-protection challenge (Cloudflare), so nothing can be asserted · ✎ reviewer determination (the tool's own verdict is in the detail)
 
 This run was collected at `--depth=2`, so it is reported twice: once using only the landing page and its direct links, and once using the second hop as well. Both tables come from the **same capture** — the shallow view is the deep evidence with the second-hop pages set aside, not a separate run — so any difference between them is the hop itself and not the passage of time.
 
@@ -16,7 +18,7 @@ This run was collected at `--depth=2`, so it is reported twice: once using only 
 
 Landing page plus links that can settle a checklist point (policies, contact, about). This is the default the tool ships with.
 
-200 cells: 🟢 101 PASS · 🔴 6 FAIL · 🟠 83 review · <img src="firewall-icon.png" alt="" height="16"> 10 firewall.
+200 cells: 🟢 103 PASS · 🔴 4 FAIL · 🟠 83 review · <img src="firewall-icon.png" alt="" height="16"> 10 firewall.
 
 | Node | 1 | 1R | 2 | 3 | 4 | 5a | 5b | 5c | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -35,7 +37,7 @@ Landing page plus links that can settle a checklist point (policies, contact, ab
 | EOSC Node Slovakia | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 | Life Sciences Connect | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 | EOSC Node Germany | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🔴 **FAIL** | 🔴 **FAIL** | 🔴 **FAIL** | 🟢 PASS |
-| EOSC Node Latvia | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🔴 **FAIL** | 🔴 **FAIL** | 🟢 PASS | 🟢 PASS |
+| EOSC Node Latvia | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS ✎ | 🟢 PASS ✎ | 🟢 PASS | 🟢 PASS |
 | Scholarly Commons | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS |
 | METROFOOD-RI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 | ENVRI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
@@ -45,7 +47,7 @@ Landing page plus links that can settle a checklist point (policies, contact, ab
 
 The same evidence plus 39 page(s) reached one further hop out, under a shared run budget.
 
-200 cells: 🟢 102 PASS · 🔴 6 FAIL · 🟠 82 review · <img src="firewall-icon.png" alt="" height="16"> 10 firewall.
+200 cells: 🟢 104 PASS · 🔴 4 FAIL · 🟠 82 review · <img src="firewall-icon.png" alt="" height="16"> 10 firewall.
 
 | Node | 1 | 1R | 2 | 3 | 4 | 5a | 5b | 5c | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -64,7 +66,7 @@ The same evidence plus 39 page(s) reached one further hop out, under a shared ru
 | EOSC Node Slovakia | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 | Life Sciences Connect | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 | EOSC Node Germany | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🔴 **FAIL** | 🔴 **FAIL** | 🔴 **FAIL** | 🟢 PASS |
-| EOSC Node Latvia | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🔴 **FAIL** | 🔴 **FAIL** | 🟢 PASS | 🟢 PASS |
+| EOSC Node Latvia | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS ✎ | 🟢 PASS ✎ | 🟢 PASS | 🟢 PASS |
 | Scholarly Commons | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS |
 | METROFOOD-RI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
 | ENVRI | 🟢 PASS | 🟠 review | 🟠 review | 🟠 review | 🟢 PASS | 🟠 review | 🟢 PASS | 🟢 PASS | 🟢 PASS | 🟢 PASS |
@@ -935,14 +937,20 @@ The NLP itself is in English. Other pages need not be, except for the informatio
   - 46 outbound link(s) on the landing page
   - main text length: 6167 characters
   - *Reviewer action:* List the node's Node Exchange resources, then confirm each has an English purpose description on the NLP (or a page it links to) and in its EOSC Catalogue metadata.
-- **5b** 🔴 **FAIL** — No pointer to an Acceptable Use Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.
-  - 46 link(s) on the landing page examined, none matching an Acceptable Use Policy
-  - 2 linked page(s) read, none linking to an Acceptable Use Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/
-  - *Reviewer action:* Confirm on the live page, then ask the node to link an Acceptable Use Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy).
-- **5c** 🔴 **FAIL** — No pointer to a User Access Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.
-  - 46 link(s) on the landing page examined, none matching a User Access Policy
-  - 2 linked page(s) read, none linking to a User Access Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/
-  - *Reviewer action:* Confirm on the live page, then ask the node to link a User Access Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy).
+- **5b** 🟢 PASS ✎ — reviewer determination of 2026-12-17 (Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)): The AUP and the UAP are one document, the DataverseLV Terms of Use, which checklist v3.2 allows; it is reached from the landing page through the resource it presents. The tool did not find it because it does not follow links to the node's resources, and the policy is two hops from the landing page, under a Latvian address.
+  - The landing page https://eosc.lv/en/ presents the node's resources and links "DataverseLV" to https://dv.dataverse.lv/
+  - https://dv.dataverse.lv/ links "Terms of Use" to https://dataverse.lv/lietosanas-noteikumi/
+  - https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is "DataverseLV Terms of Use", covering the rules for using the repository, the rights and obligations of users, and the access conditions and access levels (open, restricted, closed)
+  - *The tool's own verdict:* 🔴 **FAIL** — No pointer to an Acceptable Use Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.
+    - 46 link(s) on the landing page examined, none matching an Acceptable Use Policy
+    - 2 linked page(s) read, none linking to an Acceptable Use Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/
+- **5c** 🟢 PASS ✎ — reviewer determination of 2026-12-17 (Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)): The AUP and the UAP are one document, the DataverseLV Terms of Use, which checklist v3.2 allows; it is reached from the landing page through the resource it presents. The tool did not find it because it does not follow links to the node's resources, and the policy is two hops from the landing page, under a Latvian address.
+  - The landing page https://eosc.lv/en/ presents the node's resources and links "DataverseLV" to https://dv.dataverse.lv/
+  - https://dv.dataverse.lv/ links "Terms of Use" to https://dataverse.lv/lietosanas-noteikumi/
+  - https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is "DataverseLV Terms of Use", covering the rules for using the repository, the rights and obligations of users, and the access conditions and access levels (open, restricted, closed)
+  - *The tool's own verdict:* 🔴 **FAIL** — No pointer to a User Access Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.
+    - 46 link(s) on the landing page examined, none matching a User Access Policy
+    - 2 linked page(s) read, none linking to a User Access Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/
 - **6** 🟢 PASS — The landing page links to a route identified as a helpdesk or user support.
   - "support@eosc.lv" -> mailto:support@eosc.lv
   - "support@eosc.lv" -> mailto:support@eosc.lv

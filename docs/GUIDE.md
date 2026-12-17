@@ -17,7 +17,7 @@ from the runs of 24 and 26 September and from a trial run on 25 September,
 and each figure says which. Where a command's behaviour is surprising, that is
 noted rather than smoothed over.
 
-This edition of 17 December 2026 publishes run `web-51` (twenty nodes), the first with EOSC Node Switzerland, added the same day: Switzerland has 2 PASS (1, 7), 1 FAIL (4) and 7 review (1R, 2, 3, 5a, 5b, 5c, 6). Latvia's page was served for the first time (4 PASS, 4 review, 2 FAIL: 5b and 5c), BBMRI-ERIC's 5c and Scholarly Commons' 6 went from review to PASS, GÉANT is still FIREWALL, every other verdict and message is as in `web-50`, and fourteen nodes now match an approved name. The edition of 10 December 2026 published run `web-50` (nineteen nodes), the first with ENVRI, added the same day: ENVRI has 6 PASS (1, 4, 5b, 5c, 6, 7) and 4 review (1R, 2, 3, 5a), and every verdict and message of the other eighteen nodes is as in `web-49`. The edition of 8 December 2026 published run `web-49` (eighteen nodes): every verdict and message is as in `web-48`. The edition of 3 December 2026 published run `web-48` (eighteen nodes): METROFOOD-RI's landing page now links its dedicated page on eosc.eu and DOCX drafts of its AUP and UAP, so its point 4 went from FAIL to PASS and its 5c from review to PASS; every other verdict is as in `web-47`, and eleven nodes now match an approved name. The edition of 21 November 2026 (evening) published run `web-47` (eighteen nodes): GÉANT was behind the Cloudflare challenge again, so its ten cells are FIREWALL; every other cell is as in `web-45`, and the run `web-46` collected half an hour before had the same verdicts and was not published. The results are also online on [GitHub Pages](https://marioreale.github.io/eosc-basic-compliance/), deployed from `results/` by the `pages` workflow. The edition published earlier the same day carried run `web-45`, the first collected after the tool learnt to read same-site embedded frames (commit `d5db2cf`): Scholarly Commons' 5b and 5c FAILs of `web-44` and before were false negatives (its pages load their content into a frame the tool did not read, not too late as stated earlier), and in `web-45` 5b is PASS and 5c review; GÉANT was served again, for the first time since `web-34`; the test count is 489. Earlier the same day, run `web-44`, the first collected after the tool learnt to click menu and footer items that have no link address (commit `65b7c4f`), turned Life Sciences Connect's 5b, 5c and 6 FAILs of `web-43` and before, false negatives, into PASS; run `web-43` had no change against `web-42`. The edition of 20 November 2026 published run `web-42` (one cell changed against `web-40`, Scholarly Commons point 6, PASS to review). The edition of 18 November 2026 published run `web-40` (eighteen nodes, with METROFOOD-RI in place of EBRAINS-RI since 16 November 2026) and documented the `FIREWALL` outcome of 11 November 2026. Runs `web-37`, `web-38` and `web-39`, published on 11, 16 and 17 November 2026 with the README only, are summarised in the note below; `web-41` (18 November 2026) was collected but not published. The edition of 11 November 2026 published run `web-36`, the first with all eighteen nodes, including **EOSC Node Latvia** and **Scholarly Commons**, which the edition of 10 November 2026 added (the test count is 464). The edition of 5 November 2026 published run `web-35`
+This edition of 17 December 2026 (evening) adds [reviewer determinations](#reviewer-determinations): a person's verdict on a cell, recorded in `reviews.yaml` and applied at assessment time with the tool's verdict kept beside it. The first settles EOSC Node Latvia's 5b and 5c as PASS (the tool said FAIL): the DataverseLV Terms of Use, reached from the landing page through its resource DataverseLV, are one document serving as AUP and UAP. `web-51` is now 104 PASS, 4 FAIL, 82 review and 10 FIREWALL at depth 2, and the test count is 506. The edition published earlier the same day published run `web-51` (twenty nodes), the first with EOSC Node Switzerland, added the same day: Switzerland has 2 PASS (1, 7), 1 FAIL (4) and 7 review (1R, 2, 3, 5a, 5b, 5c, 6). Latvia's page was served for the first time (4 PASS, 4 review, 2 FAIL: 5b and 5c), BBMRI-ERIC's 5c and Scholarly Commons' 6 went from review to PASS, GÉANT is still FIREWALL, every other verdict and message is as in `web-50`, and fourteen nodes now match an approved name. The edition of 10 December 2026 published run `web-50` (nineteen nodes), the first with ENVRI, added the same day: ENVRI has 6 PASS (1, 4, 5b, 5c, 6, 7) and 4 review (1R, 2, 3, 5a), and every verdict and message of the other eighteen nodes is as in `web-49`. The edition of 8 December 2026 published run `web-49` (eighteen nodes): every verdict and message is as in `web-48`. The edition of 3 December 2026 published run `web-48` (eighteen nodes): METROFOOD-RI's landing page now links its dedicated page on eosc.eu and DOCX drafts of its AUP and UAP, so its point 4 went from FAIL to PASS and its 5c from review to PASS; every other verdict is as in `web-47`, and eleven nodes now match an approved name. The edition of 21 November 2026 (evening) published run `web-47` (eighteen nodes): GÉANT was behind the Cloudflare challenge again, so its ten cells are FIREWALL; every other cell is as in `web-45`, and the run `web-46` collected half an hour before had the same verdicts and was not published. The results are also online on [GitHub Pages](https://marioreale.github.io/eosc-basic-compliance/), deployed from `results/` by the `pages` workflow. The edition published earlier the same day carried run `web-45`, the first collected after the tool learnt to read same-site embedded frames (commit `d5db2cf`): Scholarly Commons' 5b and 5c FAILs of `web-44` and before were false negatives (its pages load their content into a frame the tool did not read, not too late as stated earlier), and in `web-45` 5b is PASS and 5c review; GÉANT was served again, for the first time since `web-34`; the test count is 489. Earlier the same day, run `web-44`, the first collected after the tool learnt to click menu and footer items that have no link address (commit `65b7c4f`), turned Life Sciences Connect's 5b, 5c and 6 FAILs of `web-43` and before, false negatives, into PASS; run `web-43` had no change against `web-42`. The edition of 20 November 2026 published run `web-42` (one cell changed against `web-40`, Scholarly Commons point 6, PASS to review). The edition of 18 November 2026 published run `web-40` (eighteen nodes, with METROFOOD-RI in place of EBRAINS-RI since 16 November 2026) and documented the `FIREWALL` outcome of 11 November 2026. Runs `web-37`, `web-38` and `web-39`, published on 11, 16 and 17 November 2026 with the README only, are summarised in the note below; `web-41` (18 November 2026) was collected but not published. The edition of 11 November 2026 published run `web-36`, the first with all eighteen nodes, including **EOSC Node Latvia** and **Scholarly Commons**, which the edition of 10 November 2026 added (the test count is 464). The edition of 5 November 2026 published run `web-35`
 as is, on request (all sixteen nodes; EBRAINS-RI stopped at the per-node time
 limit, GÉANT behind the Cloudflare challenge again). The edition of 27 October
 2026 published run `web-34` (GÉANT's page served again). The edition of 20 October 2026
@@ -53,7 +53,7 @@ Sciences Connect's pages, made from a browser, is reported where it is used.
 > **The published run changed again on 17 December 2026.**
 > `results/` now holds run `web-51`, collected by the GitHub workflow at
 > `--depth 2` on 17 December 2026 between 19:14 and 19:26 CET from all twenty
-> nodes ([run 50123453524](https://github.com/marioreale/eosc-basic-compliance/actions/runs/50123453524), commit `80f19f8`): 102 PASS, 6 FAIL, 82 MANUAL_REVIEW, 10 FIREWALL and 0 ERROR at depth 2 (101 / 6 / 83 / 10 / 0 at depth 1), in 143 page requests (20 + 84 + 39; budget 39 of 60). EOSC Node Switzerland, added the same day, is new: 2 PASS (1, 7), 1 FAIL (4: no link to eosc.eu) and 7 review. Against `web-50`, Latvia's page was served for the first time (HTTP 200; 4 PASS, 4 review, 2 FAIL instead of ten FIREWALL), BBMRI-ERIC's 5c went from review to PASS and Scholarly Commons' 6 from review to PASS; GÉANT is still behind the Cloudflare challenge (HTTP 403), and every other verdict and message is as in `web-50`.
+> nodes ([run 50123453524](https://github.com/marioreale/eosc-basic-compliance/actions/runs/50123453524), commit `80f19f8`): 102 PASS, 6 FAIL, 82 MANUAL_REVIEW, 10 FIREWALL and 0 ERROR at depth 2 (101 / 6 / 83 / 10 / 0 at depth 1), in 143 page requests (20 + 84 + 39; budget 39 of 60), as collected; with the reviewer determination of the same evening for Latvia 5b and 5c (FAIL to PASS, see [Reviewer determinations](#reviewer-determinations)) it is 104 / 4 / 82 / 10 / 0 (103 / 4 / 83 / 10 / 0 at depth 1). EOSC Node Switzerland, added the same day, is new: 2 PASS (1, 7), 1 FAIL (4: no link to eosc.eu) and 7 review. Against `web-50`, Latvia's page was served for the first time (HTTP 200; 4 PASS, 4 review, 2 FAIL instead of ten FIREWALL), BBMRI-ERIC's 5c went from review to PASS and Scholarly Commons' 6 from review to PASS; GÉANT is still behind the Cloudflare challenge (HTTP 403), and every other verdict and message is as in `web-50`.
 >
 > Run `web-50`, collected by the GitHub workflow at
 > `--depth 2` on 10 December 2026 between 18:23 and 18:40 CET from all nineteen
@@ -362,7 +362,7 @@ This distinction saves a large download in CI and on review machines:
 | `pytest` | no | no | The whole test suite is offline |
 
 Verified: with `PLAYWRIGHT_BROWSERS_PATH` pointed at an empty directory, all
-491 tests still pass (489, plus two opt-in browser tests skipped), while `collect` fails with Playwright's
+506 tests still pass (504, plus two opt-in browser tests skipped), while `collect` fails with Playwright's
 `Executable doesn't exist … run playwright install`.
 
 ### Verifying the installation
@@ -997,6 +997,8 @@ accept the option.
 | `--approved-names path` | `assess`, `run` | Use this name list **instead of** the committed `checklist/approved-names.txt`. One name per line, ideally as `node-id: Name`. A path that does not exist is an error, not a fall back to the default. See section 3. |
 | `--no-approved-names` | `assess`, `run` | Use no name list at all, not even the committed default. Point 3's name requirement is then not assessed. |
 | `--strict-separators` | `assess`, `run` | Match the separator glyph in each approved name literally. By default a page writing a hyphen satisfies a list writing a pipe; with this flag it does not. See section 3. |
+| `--reviews path` | `assess`, `run` | Reviewer determinations to apply on top of the tool's verdicts, instead of `reviews.yaml`. See [Reviewer determinations](#reviewer-determinations). |
+| `--no-reviews` | `assess`, `run` | Apply no reviewer determinations: report the tool's verdicts alone. |
 | `--checklist path` | `assess`, `run`, `points` | Use a different checklist version. |
 | `--run LABEL` | `assess`, `run` | Label stored with the run, for telling one report from another. |
 | `--results path` | all but `points` | Write somewhere other than `results/`. |
@@ -1296,6 +1298,76 @@ it yields — is tabulated in section 5 of the
 cases where the tool is known to be wrong, which is the first place to look when
 a verdict surprises you.
 
+### Reviewer determinations
+
+The tool's verdicts are never edited by hand: a published cell is always what
+the checklist rules say about the committed evidence. When a person who has read
+the evidence decides a point the tool got wrong or cannot decide, the decision
+is recorded as data in `reviews.yaml`, at the repository root, beside
+`nodes.yaml`:
+
+```yaml
+reviews:
+  - node: eosc-lv                 # node id, as in nodes.yaml
+    points: [5b, 5c]              # the checklist points it settles
+    verdict: PASS                 # PASS or FAIL
+    url: https://eosc.lv/en/      # the landing page it was made for
+    date: 2026-12-17              # when the evidence was read
+    reviewer: Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)
+    evidence:                     # what was read; quote a line that has ": " in it
+      - The landing page https://eosc.lv/en/ ... links "DataverseLV" to https://dv.dataverse.lv/
+      - ...
+    note: >-
+      Why, in a sentence or two.
+```
+
+Every assessment (`assess`, `run`, and `--update-results-for-node` for its row)
+applies it last, after the rules:
+
+- the cell's `verdict` becomes the reviewer's, at depth 2 and at depth 1;
+- the tool's verdict stays beside it as `automated_verdict`, with its message
+  and evidence untouched, and the cell gains a `review` record (date, reviewer,
+  evidence, note);
+- `results.json` gains a top-level `reviews` record: the file, its SHA-256, the
+  cells it changed (`applied`) and any entry that did not apply (`not_applied`);
+- the HTML report marks the cell ✎ with a green outline, lists the reviewed
+  cells in a banner above the matrix, and shows the reviewer's evidence above
+  the tool's own in the node's detail (without the "Reviewer action", which the
+  determination has settled); the Markdown report does the same, and
+  `results.csv` has two more columns at the end, `automated_verdict` and
+  `reviewed_on`, empty for an unreviewed cell.
+
+A determination is bound to the landing page it judged: if the node's URL in
+`nodes.yaml` changes, it stops applying, the console says so and the run lists
+it under `reviews.not_applied`. A malformed entry (a missing field, an unknown
+point, a verdict other than PASS or FAIL, a date not written `YYYY-MM-DD`)
+stops the assessment with the entry and the field named. `--reviews <path>`
+reads another file, and `--no-reviews` reports the tool's verdicts alone:
+
+```bash
+uv run basic-check assess --run web-51               # with reviews.yaml
+uv run basic-check assess --run web-51 --no-reviews  # the tool's verdicts only
+```
+
+**The first determination, 17 December 2026: EOSC Node Latvia 5b and 5c are
+PASS** (the tool said FAIL in `web-51`). The landing page `https://eosc.lv/en/`
+presents the node's resources and links "DataverseLV" to
+`https://dv.dataverse.lv/`; that page links "Terms of Use" to
+`https://dataverse.lv/lietosanas-noteikumi/`, and the English version,
+[`https://dataverse.lv/en/lietosanas-noteikumi/`](https://dataverse.lv/en/lietosanas-noteikumi/)
+(HTTP 200), is the "DataverseLV Terms of Use": the rules for using the
+repository, the users' rights and obligations, and the access conditions and
+levels (open, restricted, closed). Checklist v3.2 allows one document to serve
+as both AUP and UAP, reached from the NLP directly or through intermediate
+pages. The tool missed it because it does not follow links to a node's
+resources: it follows only links on the node's own site whose text or address
+suggests they can settle a point, and "DataverseLV" is neither (another host,
+`dv.dataverse.lv`, and no policy word); and the policy is two hops from the
+landing page, under a Latvian address. Only DataverseLV's
+policy was read; the other resources the page presents (RSU Dataverse, a
+FileSender demo that answers 403, a Nextcloud demo behind a login) showed no
+policy link, and whether they are covered remains to be confirmed with the node.
+
 ### Personal data is masked
 
 Contact pages sometimes name individuals, such as a media officer with a direct
@@ -1364,7 +1436,7 @@ changed since then is shown against evidence taken from the old one (section 3,
 ## 7. The test suite
 
 ```bash
-uv run pytest -q                    # 464 tests, offline, a few seconds
+uv run pytest -q                    # 506 tests, offline, a few seconds
 uv run pytest -v                    # names of every test
 uv run pytest tests/test_checks.py  # one file
 uv run pytest -k depth              # anything about depth
@@ -1382,6 +1454,7 @@ uv run ruff check src tests         # lint
 | `test_privacy.py` | 51 | Personal-data masking: personal addresses and phone numbers masked, role mailboxes kept, the name beside an address masked but not a title or an acronym, that both the evidence files and every report format are written masked, and that the committed evidence stays masked. |
 | `test_report.py` | 37 | Matrix rendering, the column legend that follows the item 5 rule, the dual-depth tables, the mixed-freshness banner, the name-list provenance, and input that would break a table or a list — a `|` or a newline in a node name, an evidence line, a followed-link reason or a point title. |
 | `test_update_row.py` | 22 | `--update-results-for-node`, on a copy of the committed `results/`: only the named row changes, the reports gain one **Updated rows** line, `run` collects exactly one node, a failed fetch changes nothing unless `--accept-error`, a skipped node is inserted in `nodes.yaml` order, and every refusal. |
+| `test_reviews.py` | 15 | Reviewer determinations: `reviews.yaml` is validated field by field (an unquoted `text: more` evidence line is refused), a determination replaces the verdict at both depths and keeps the automated one, it does not apply to another URL, every report format marks the cell, and `--no-reviews` reverts the committed Latvia determination. |
 | `test_rome.py` | 2 | Dates and times shown in Rome time (CET, or CEST in summer), across the clock changes and past midnight. |
 
 The suite makes no network requests and needs no browser, which is why CI runs

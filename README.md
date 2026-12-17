@@ -22,7 +22,7 @@ you want to install and run it yourself.
 clones the repository, verifies the installation, installs Chromium and runs the
 checker (see [Usage](#usage)).
 
-👉 **[Test suite and configuration overview](docs/TEST-SUITE.md)** — what the 491
+👉 **[Test suite and configuration overview](docs/TEST-SUITE.md)** — what the 506
 tests cover, every configuration option, the defects that earned a regression
 test, and what the published figures do and do not say.
 ([Word](docs/eosc-basic-compliance-testsuite.docx) · [PDF](docs/eosc-basic-compliance-testsuite.pdf))
@@ -42,13 +42,31 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 
 ## What it found
 
-> **The published report is run `web-51`, collected at `--depth 2`, and it has
-> not been reviewed yet.** It was collected on 17 December 2026 between 19:14 and
+> **The published report is run `web-51`, collected at `--depth 2`; two of its
+> cells carry a reviewer determination, the rest has not been reviewed yet.** It was collected on 17 December 2026 between 19:14 and
 > 19:26 CET by the GitHub workflow ([run 50123453524](https://github.com/marioreale/eosc-basic-compliance/actions/runs/50123453524), commit `80f19f8`), from all
 > **twenty** configured nodes, under the **re-issued checklist v3.2**, with the
 > twenty-name approved list (SHA-256 `8e6e0cdc…`). At depth 2 the tally is
-> **102 PASS, 6 FAIL, 82 review, 10 FIREWALL, 0 ERROR** (101 / 6 / 83 / 10 / 0 at
-> depth 1). 143 page requests (20 + 84 + 39; budget 39 of 60).
+> **104 PASS, 4 FAIL, 82 review, 10 FIREWALL, 0 ERROR** (103 / 4 / 83 / 10 / 0 at
+> depth 1), after the reviewer determination below; the tool's own tally was
+> 102 / 6 / 82 / 10 / 0 (101 / 6 / 83 / 10 / 0). 143 page requests (20 + 84 + 39;
+> budget 39 of 60).
+>
+> **Reviewer determination, 17 December 2026: EOSC Node Latvia 5b and 5c are
+> PASS** (the tool said FAIL). The landing page links its resource
+> "DataverseLV" (`https://dv.dataverse.lv/`), whose "Terms of Use" link leads
+> to the [DataverseLV Terms of Use](https://dataverse.lv/en/lietosanas-noteikumi/)
+> (HTTP 200, in English): the rules for using the repository, the users' rights
+> and obligations, and the access conditions and levels (open, restricted,
+> closed). One document serving as both AUP and UAP is allowed by v3.2. The tool
+> missed it because it does not follow links to a node's resources, and the
+> policy is two hops from the landing page. The determination is recorded in
+> [`reviews.yaml`](reviews.yaml) and applied at assessment time; the tool's
+> verdict is kept beside it (`automated_verdict`) and every report marks the two
+> cells with ✎ (see [Reviewer determinations](docs/GUIDE.md#reviewer-determinations)).
+> Only DataverseLV's policy was checked: whether every other Node Exchange
+> resource the page presents (RSU Dataverse, the FileSender and Nextcloud demos)
+> has one too remains to be confirmed.
 >
 > **EOSC Node Switzerland was added on 17 December 2026** (`eosc-ch`, landing
 > page `https://eosc.ch/`, approved name "EOSC Node | Switzerland", EOSC page
@@ -70,7 +88,8 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 >   <img src="results/firewall-icon.png" alt="" height="16"> FIREWALL. Its ten cells are now **4 PASS** (1, 4, 6, 7), **4 review**
 >   (1R, 2, 3, 5a) and **2 FAIL** (5b, 5c: no pointer to an AUP or a UAP on the
 >   landing page or on the two pages it links to that the tool read). Its page
->   writes "EOSC Node Latvia", which matches its approved name.
+>   writes "EOSC Node Latvia", which matches its approved name. 5b and 5c are
+>   PASS by reviewer determination (above).
 > - **BBMRI-ERIC 5c, review to PASS**: a page linked from its landing page
 >   ("Find Services") links BBMRI-ERIC's policy for access to and sharing of
 >   biological samples and data, which was fetched and read as a User Access Policy.
@@ -78,8 +97,8 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 > - **GÉANT is still <img src="results/firewall-icon.png" alt="" height="16"> FIREWALL** (HTTP 403, Cloudflare); its
 >   ten cells are the only FIREWALL cells left.
 >
-> Every other verdict and message is as in `web-50`. The six FAILs are Germany
-> 5b, 5c and 6, Latvia 5b and 5c, and Switzerland 4. Fourteen nodes now match an
+> Every other verdict and message is as in `web-50`. The four FAILs are Germany
+> 5b, 5c and 6, and Switzerland 4 (the tool's own six included Latvia 5b and 5c). Fourteen nodes now match an
 > approved name (twelve in `web-50`): Latvia and Switzerland are the two new ones.
 >
 > Run `web-50` (10 December 2026, [run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`,
@@ -610,6 +629,19 @@ is 81 PASS, 7 FAIL, 72 review and 20 FIREWALL at depth 2 (79 / 7 / 74 / 20 at
 depth 1), the same cells as before for the other sixteen nodes. Earlier runs in
 the git history in which GÉANT was behind the challenge rescore the same way.
 
+**When a cell is marked ✎.** Since 17 December 2026 a person who has read the
+evidence can settle a cell the tool got wrong or cannot decide, by an entry in
+[`reviews.yaml`](reviews.yaml) (node, points, `PASS` or `FAIL`, the landing page
+URL it was made for, date, reviewer, evidence, note). The verdicts are still
+never edited by hand: the determination is applied each time the results are
+assessed, the tool's own verdict, message and evidence stay in the cell
+(`automated_verdict` in `results.json`, `automated_verdict` and `reviewed_on`
+in `results.csv`), and the HTML and Markdown reports mark the cell ✎, list it in
+a banner above the matrix and show the reviewer's evidence in the node's
+detail. A determination stops applying when the node's URL in `nodes.yaml`
+changes, and the run says so. `--no-reviews` gives the tool's verdicts alone.
+The first, for EOSC Node Latvia 5b and 5c, is described [above](#what-it-found).
+
 ## Usage
 
 To install and run everything in one go, download
@@ -701,6 +733,8 @@ nodes; `assess`, `points` and `show` work offline.
 | `--approved-names <path>` | A list of approved node names for point 3, replacing `checklist/approved-names.txt`. `node-id: Name` ties a name to one node; a bare name counts for every node. |
 | `--no-approved-names` | Use no name list at all; point 3's name requirement is then not assessed. |
 | `--strict-separators` | Match the separators in approved names exactly. By default spaces, `\|`, `-`, `–`, `:`, `/` and `·` count as equivalent. |
+| `--reviews <path>` | Reviewer determinations to apply on top of the tool's verdicts, instead of `reviews.yaml`. Each replaces the verdict of its cell, keeps the tool's verdict beside it (`automated_verdict`) and is marked ✎ in every report. See [Reviewer determinations](docs/GUIDE.md#reviewer-determinations). |
+| `--no-reviews` | Apply no reviewer determinations: report the tool's verdicts alone. |
 | `--run <label>` | A label for the run, recorded in the report, such as `web-11` or `live-2026-09-24-no-italy`. By default, the current Rome time (CET, or CEST in summer) as `YYYY-MM-DD-HHMM`. |
 
 **Where results go**
@@ -1036,7 +1070,7 @@ format, how matching works, and what each node shows.
 ## Tests
 
 ```bash
-uv run pytest -q          # 491 tests (2 opt-in browser tests skipped), no network
+uv run pytest -q          # 506 tests (2 opt-in browser tests skipped), no network
 uv run ruff check src tests
 ```
 

@@ -16,7 +16,7 @@ from urllib.parse import urlparse
 import typer
 import yaml
 
-from . import checks, report
+from . import checks, report, reviews
 from .fetch import (
     DEFAULT_FETCH_BUDGET,
     MAX_CHILDREN,
@@ -30,6 +30,8 @@ from .rome import rome_now
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_NODES = ROOT / "nodes.yaml"
+# Reviewer determinations applied at assessment time; see reviews.py.
+DEFAULT_REVIEWS = ROOT / "reviews.yaml"
 # The nodes.yaml of this release, as downloaded from GitHub, shipped inside the
 # package so --restore-default-config works without git (a zip download, say).
 # tests/test_nodes.py keeps it byte-identical to the committed nodes.yaml.
@@ -143,6 +145,12 @@ H_RUN = (
     "Label for this run, recorded in the report, e.g. trial-1. "
     "Default: the current Rome time (CET, or CEST in summer) as YYYY-MM-DD-HHMM."
 )
+H_REVIEWS = (
+    "Reviewer determinations to apply on top of the tool's verdicts (default: "
+    "reviews.yaml). Each one replaces the verdict of its cell, keeps the automated "
+    "verdict beside it and is marked as reviewed in every report."
+)
+H_NO_REVIEWS = "Apply no reviewer determinations: report the tool's verdicts alone."
 
 EPILOG = (
     f"Node ids (from nodes.yaml): {_node_ids()}.\n\n"
@@ -942,6 +950,10 @@ def assess(
         help=H_STRICT_SEPARATORS,
     ),
     run_id: str = typer.Option("", "--run", help=H_RUN),
+    reviews_file: Path = typer.Option(
+        DEFAULT_REVIEWS, "--reviews", help=H_REVIEWS, show_default="reviews.yaml"
+    ),
+    no_reviews: bool = typer.Option(False, "--no-reviews", help=H_NO_REVIEWS),
     update_row: str = typer.Option(
         "", "--update-results-for-node", metavar="NODE", help=H_UPDATE_ROW
     ),
@@ -970,6 +982,7 @@ def assess(
         strict_separators=strict_separators,
         selection=_selection(only),
         skipped=_skipped(nodes_file, skip, url),
+        reviews_file=None if no_reviews else reviews_file,
     )
 
 
@@ -1051,7 +1064,8 @@ def _item5_on_nlp(checklist: dict) -> bool:
 
 
 def _node_entry(
-    node: dict, evidence_dir: Path, names: ApprovedNames, item5_on_nlp: bool = False
+    node: dict, evidence_dir: Path, names: ApprovedNames, item5_on_nlp: bool = False,
+    determinations: list[dict] | None = None, stale: list[dict] | None = None,
 ) -> tuple[dict, dict | None]:
     """One node's row of results.json, assessed from its evidence file, and its
     url_mismatch record (or None). Shared by a full assess and by
@@ -1124,6 +1138,10 @@ def _node_entry(
             ),
         }
     )
+    # Reviewer determinations last, on top of the tool's verdicts (reviews.py).
+    not_applied = reviews.apply(entry, determinations or [])
+    if stale is not None:
+        stale.extend(not_applied)
     return entry, mismatch
 
 
@@ -1137,9 +1155,12 @@ def _do_assess(
     strict_separators: bool = False,
     selection: list[str] | None = None,
     skipped: list[str] | None = None,
+    reviews_file: Path | None = DEFAULT_REVIEWS,
 ) -> dict:
     """See _do_collect for why this is not the Typer command itself."""
     checklist = yaml.safe_load(checklist_file.read_text())
+    determinations, reviews_meta = _load_reviews(reviews_file)
+    stale: list[dict] = []
     evidence_dir = results_dir / "evidence"
 
     names, names_source, default_used, names_sha256 = _resolve_names(
@@ -1191,10 +1212,14 @@ def _do_assess(
         if not path.exists():
             missing.append(node["id"])
             continue
-        entry, mismatch = _node_entry(node, evidence_dir, names, _item5_on_nlp(checklist))
+        entry, mismatch = _node_entry(
+            node, evidence_dir, names, _item5_on_nlp(checklist), determinations, stale
+        )
         if mismatch:
             url_mismatch.append(mismatch)
         run["nodes"].append(entry)
+    run["reviews"] = reviews.summary(run, reviews_meta, stale)
+    _say_reviews(run["reviews"])
 
     for a in alternative:
         typer.secho(
@@ -1244,6 +1269,28 @@ def _do_assess(
     if missing:
         raise typer.Exit(2)
     return run
+
+
+def _load_reviews(path: Path | None) -> tuple[list[dict], dict]:
+    try:
+        return reviews.load(path)
+    except reviews.ReviewError as exc:
+        raise typer.BadParameter(str(exc)) from None
+
+
+def _say_reviews(rec: dict) -> None:
+    if rec["applied"]:
+        cells = ", ".join(f"{a['node']} {a['point_id']}" for a in rec["applied"])
+        typer.secho(
+            f"\n  {len(rec['applied'])} cell(s) carry a reviewer determination from "
+            f"{rec['source']}: {cells}", fg=typer.colors.CYAN,
+        )
+    for s in rec["not_applied"]:
+        typer.secho(
+            f"\n  The determination of {s['date']} for {s['node']} ({', '.join(s['points'])}) "
+            f"was made for {s['url']}, not {s['configured_url']}: not applied.",
+            fg=typer.colors.YELLOW,
+        )
 
 
 def _verdicts(entry: dict | None) -> dict[str, str]:
@@ -1364,7 +1411,11 @@ def _update_results_for_node(
             "instead of assess to fetch it"
         )
 
-    entry, mismatch = _node_entry(node, evidence_dir, names, _item5_on_nlp(checklist))
+    determinations, reviews_meta = _load_reviews(DEFAULT_REVIEWS)
+    stale: list[dict] = []
+    entry, mismatch = _node_entry(
+        node, evidence_dir, names, _item5_on_nlp(checklist), determinations, stale
+    )
     rows = stored["nodes"]
     ids = [r["id"] for r in rows]
     previous = rows[ids.index(node_id)] if node_id in ids else None
@@ -1411,6 +1462,8 @@ def _update_results_for_node(
         }
     )
 
+    kept = [x for x in (stored.get("reviews") or {}).get("not_applied", []) if x["node"] != node_id]
+    stored["reviews"] = reviews.summary(stored, reviews_meta, kept + stale)
     paths = report.write_all(stored, results_dir)
     before, after = _verdicts(previous), _verdicts(entry)
     typer.echo(
@@ -1463,6 +1516,10 @@ def run(
         help=H_STRICT_SEPARATORS,
     ),
     run_id: str = typer.Option("", "--run", help=H_RUN),
+    reviews_file: Path = typer.Option(
+        DEFAULT_REVIEWS, "--reviews", help=H_REVIEWS, show_default="reviews.yaml"
+    ),
+    no_reviews: bool = typer.Option(False, "--no-reviews", help=H_NO_REVIEWS),
     delay: float = typer.Option(2.0, "--delay", help=H_DELAY),
     depth: int = typer.Option(
         1,
@@ -1513,6 +1570,7 @@ def run(
         strict_separators=strict_separators,
         selection=_selection(only),
         skipped=_skipped(nodes_file, skip, url),
+        reviews_file=None if no_reviews else reviews_file,
     )
 
 

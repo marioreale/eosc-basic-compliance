@@ -1,0 +1,41 @@
+# Reviewer determinations: cells of the results where a person who read the
+# evidence decided the point, because the tool got it wrong or cannot decide it.
+#
+# They are applied when the results are assessed (`assess`, `run`, and
+# --update-results-for-node): the determination becomes the cell's verdict, the
+# tool's own verdict is kept beside it as `automated_verdict`, with its message
+# and evidence, and every report marks the cell as reviewed. The tool's
+# verdicts are never edited by hand. `--no-reviews` reports them alone.
+#
+# Each entry:
+#   node      node id, as in nodes.yaml
+#   points    checklist point ids the determination settles
+#   verdict   PASS or FAIL
+#   url       the Node Landing Page the determination was made for; it stops
+#             applying (and the run says so) when nodes.yaml gives another URL
+#   date      when the evidence was read (YYYY-MM-DD)
+#   reviewer  who decided
+#   evidence  what was read: pages, links followed, what they say
+#   note      why, in a sentence or two
+# See "Reviewer determinations" in docs/GUIDE.md.
+reviews:
+  - node: eosc-lv
+    points: [5b, 5c]
+    verdict: PASS
+    url: https://eosc.lv/en/
+    date: 2026-12-17
+    reviewer: Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)
+    evidence:
+      - The landing page https://eosc.lv/en/ presents the node's resources and links "DataverseLV" to https://dv.dataverse.lv/
+      - https://dv.dataverse.lv/ links "Terms of Use" to https://dataverse.lv/lietosanas-noteikumi/
+      - >-
+        https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is
+        "DataverseLV Terms of Use", covering the rules for using the repository,
+        the rights and obligations of users, and the access conditions and
+        access levels (open, restricted, closed)
+    note: >-
+      The AUP and the UAP are one document, the DataverseLV Terms of Use, which
+      checklist v3.2 allows; it is reached from the landing page through the
+      resource it presents. The tool did not find it because it does not follow
+      links to the node's resources, and the policy is two hops from the landing
+      page, under a Latvian address.

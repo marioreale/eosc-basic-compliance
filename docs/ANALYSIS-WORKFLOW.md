@@ -730,6 +730,17 @@ cover), and PaNOSC's stay review by branch 10 (its services site was not
 read). Run `web-15`, with the second hop no longer looking for services
 pages, kept all three, and so did `web-16` and `web-18`. In `web-21` Data Terra was read at its new address, `www.earth-data.eu`, which links an AUP: 5b passes by branch 1 and 5c is review by branch 7. In `web-22` PaNOSC links "Acceptable User Policy and User Access Policy" to a user-policies page: 5c passes by branch 5, and 5b is review by branch 7, because "Acceptable User Policy" does not match the AUP vocabulary.
 
+
+Branch 11 can be wrong when the policy is reached only through a resource
+the NLP presents. EOSC Node Latvia in `web-51` is the first published case:
+the landing page links its resource "DataverseLV" (`https://dv.dataverse.lv/`),
+which links the DataverseLV Terms of Use, one document serving as AUP and UAP.
+The crawler does not follow that link (another host, and a label naming the
+resource, not a policy), so no linked page read carries the policy, no
+candidate page is left unread, and 5b and 5c fail. A person read the chain on
+17 December 2026 and recorded both cells as `PASS` in `reviews.yaml`; see
+[Reviewer determinations](#reviewer-determinations) in section 7.
+
 ---
 
 ### Point 6 — means of contacting the node helpdesk
@@ -807,6 +818,19 @@ of text that misleads a detector, and it is excluded by construction.
 
 Listed because a checker whose limitations are undocumented invites more trust
 than it has earned.
+
+**Points 5b and 5c can fail when the policy hangs off a resource, not off the
+landing page — open, settled for Latvia by a reviewer determination.** The
+crawler follows only same-site links whose text or address suggests a policy,
+services or similar page. A node whose landing page links its resources by
+name, each to its own site, with the resource's policy there, gets branch 11's
+`FAIL` although the checklist accepts the chain. EOSC Node Latvia, served for
+the first time in `web-51`, links "DataverseLV" to `https://dv.dataverse.lv/`,
+whose "Terms of Use" are the [DataverseLV Terms of Use](https://dataverse.lv/en/lietosanas-noteikumi/);
+5b and 5c failed. They are `PASS` by the reviewer determination of 17 December
+2026 in `reviews.yaml`, with the tool's `FAIL` kept beside them. Following
+links to resources on other hosts would settle such cases automatically, at the
+cost of more requests to third-party sites; it has not been done.
 
 **Point 3 over-matched on the page's own hostname — fixed, and the first
 diagnosis of it was wrong.** The haystack included `img.src` in full, so for a
@@ -953,6 +977,25 @@ banner), and `nodes`. Each node carries `id`, `name`, `url`,
 `ad_hoc`, a `fetch` summary (status, final URL, robots note, screenshot, crawl
 depth, every child with its `selected_for` and outcome, and `children_skipped`),
 `results`, and `results_depth_1` when depth 2 was used.
+
+### Reviewer determinations
+
+`reviews` records the reviewer determinations applied to the run: `source`
+(normally `reviews.yaml`), its `sha256`, `applied` (one entry per changed cell:
+`node`, `point_id`, `verdict`, `automated_verdict`, `date`, `reviewer`) and
+`not_applied` (entries made for a landing page URL other than the configured
+one, which therefore did not apply). A reviewed cell carries the reviewer's
+`verdict`, the tool's as `automated_verdict`, the tool's `message` and
+`evidence` unchanged, and a `review` object (`date`, `reviewer`, `evidence`,
+`note`). The determinations are applied after every rule, at both depths, by
+`assess`, `run` and `--update-results-for-node`; nothing in `results/` is
+edited by hand. In the reports a reviewed cell is marked ✎ (in HTML with a green
+outline and a tooltip giving the automated verdict), a banner above the matrix
+lists them, and the node's detail shows the reviewer's evidence before the
+tool's own; `results.csv` adds `automated_verdict` and `reviewed_on` as its last
+two columns. `--no-reviews` reports the tool's verdicts alone. The file format
+and the first determination (Latvia 5b and 5c, 17 December 2026) are in the
+[run guide](GUIDE.md#reviewer-determinations).
 
 The same run is rendered to `index.html` (the matrix, with evidence expandable
 per cell), `results.md`, `results.csv`, and `checklist-v3.2.html` (named after the

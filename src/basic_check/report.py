@@ -45,6 +45,50 @@ VERDICT_MD = {
 # The order verdicts are counted and listed in, everywhere.
 VERDICT_ORDER = ("PASS", "FAIL", "MANUAL_REVIEW", "ERROR", "FIREWALL")
 
+# A cell whose verdict is a reviewer determination (reviews.yaml, reviews.py),
+# not the tool's: marked in every format, with the automated verdict kept.
+REVIEW_MARK = "✎"
+
+
+def _review_tip(res: dict) -> str:
+    """One line for a reviewed cell: who decided, when, and what the tool said."""
+    r = res["review"]
+    return (
+        f"Reviewer determination of {r['date']} ({r['reviewer']}): {res['verdict']}; "
+        f"automated verdict {res.get('automated_verdict', '?')}. {r.get('note', '')}"
+    ).strip()
+
+
+def _reviews_note(run: dict) -> str:
+    """The reviewed cells of the run, for the banner above the matrix."""
+    rec = run.get("reviews") or {}
+    applied = rec.get("applied") or []
+    names = {n["id"]: n["name"] for n in run["nodes"]}
+    parts = []
+    for a in applied:
+        parts.append(
+            f"{names.get(a['node'], a['node'])} {a['point_id']} "
+            f"({a.get('automated_verdict')} → {a['verdict']}, {a['date']})"
+        )
+    note = ""
+    if parts:
+        note = (
+            f"{len(parts)} cell{'s' if len(parts) != 1 else ''} carr"
+            f"{'y' if len(parts) != 1 else 'ies'} a reviewer determination from "
+            f"{rec.get('source') or 'reviews.yaml'} instead of the tool's verdict, marked "
+            f"{REVIEW_MARK}: {'; '.join(parts)}. The tool's own verdict, message and evidence "
+            "are kept in each cell's detail."
+        )
+    stale = rec.get("not_applied") or []
+    if stale:
+        note += (" " if note else "") + " ".join(
+            f"The determination of {s['date']} for {names.get(s['node'], s['node'])} "
+            f"({', '.join(s['points'])}) was made for {s['url']}, not the configured "
+            f"{s['configured_url']}, and was not applied."
+            for s in stale
+        )
+    return note
+
 # One line per checklist point, for readers who will not open the checklist PDF.
 # This is what the matrix columns mean in practice, as opposed to the formal
 # requirement text, which lives in checklist/v3.*.yaml and the generated
@@ -173,6 +217,13 @@ background:#f1f3f6;border-radius:3px;padding:.1rem .35rem;white-space:nowrap}
 .finding .act{margin:.5rem 0 0;font-size:.83rem;padding:.4rem .6rem;background:#f7f9fb;
 border-left:3px solid #c9d3de;border-radius:0 4px 4px 0}
 .finding .act b{color:var(--fg)}
+.rmark{font-weight:700;color:#0f7b3f;margin-left:.25rem}
+.v.reviewed{outline:2px solid #0f7b3f;outline-offset:1px}
+.finding .rev{margin:.5rem 0 0;font-size:.85rem;padding:.45rem .7rem;background:#e7f5ec;
+border-left:3px solid #0f7b3f;border-radius:0 4px 4px 0}
+.finding .rev p{margin:.2rem 0}
+.finding .rev ul{color:var(--fg)}
+.finding .rev .auto{color:var(--muted)}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em}
 .foot{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);
 color:var(--muted);font-size:.82rem}
@@ -363,6 +414,18 @@ def _names_sentence(run: dict) -> str:
     )
 
 
+def _html_cell(res: dict) -> str:
+    cls, label, _ = VERDICT_STYLE.get(res["verdict"], ("manual", res["verdict"], "?"))
+    if res.get("review"):
+        tip = html.escape(_review_tip(res)[:400])
+        return (
+            f'<td class="cell"><span class="v {cls} reviewed" title="{tip}">{label} '
+            f'<span class="rmark" aria-label="reviewer determination">{REVIEW_MARK}</span></span></td>'
+        )
+    tip = html.escape(res["message"][:300])
+    return f'<td class="cell"><span class="v {cls}" title="{tip}">{label}</span></td>'
+
+
 def render_html(run: dict, out: Path) -> Path:
     column_gloss = gloss_for(run.get("checklist"))
     points = run["checklist"]["points"]
@@ -393,11 +456,7 @@ def render_html(run: dict, out: Path) -> Path:
                 if not res:
                     cs.append('<td class="cell">—</td>')
                     continue
-                cls, label, _ = VERDICT_STYLE.get(res["verdict"], ("manual", res["verdict"], "?"))
-                tip = html.escape(res["message"][:300])
-                cs.append(
-                    f'<td class="cell"><span class="v {cls}" title="{tip}">{label}</span></td>'
-                )
+                cs.append(_html_cell(res))
             out.append(
                 f'<tr><td class="node"><a href="#{html.escape(node["id"])}">'
                 f'{html.escape(node["name"])}</a></td>{"".join(cs)}</tr>'
@@ -413,9 +472,7 @@ def render_html(run: dict, out: Path) -> Path:
             if not res:
                 cells.append('<td class="cell">—</td>')
                 continue
-            cls, label, _ = VERDICT_STYLE.get(res["verdict"], ("manual", res["verdict"], "?"))
-            tip = html.escape(res["message"][:300])
-            cells.append(f'<td class="cell"><span class="v {cls}" title="{tip}">{label}</span></td>')
+            cells.append(_html_cell(res))
         rows.append(
             f'<tr><td class="node"><a href="#{html.escape(node["id"])}">'
             f'{html.escape(node["name"])}</a></td>{"".join(cells)}</tr>'
@@ -429,13 +486,30 @@ def render_html(run: dict, out: Path) -> Path:
             ev_items = "".join(f"<li>{html.escape(str(e))}</li>" for e in res.get("evidence", []))
             act = (
                 f'<p class="act"><b>Reviewer action:</b> {html.escape(res["reviewer_action"])}</p>'
-                if res.get("reviewer_action")
+                # A reviewer determination has already settled the point.
+                if res.get("reviewer_action") and not res.get("review")
                 else ""
             )
+            rev = ""
+            if res.get("review"):
+                r = res["review"]
+                a_cls, a_label, _ = VERDICT_STYLE.get(
+                    res.get("automated_verdict"), ("manual", str(res.get("automated_verdict")), "?")
+                )
+                rev_items = "".join(f"<li>{html.escape(str(e))}</li>" for e in r.get("evidence", []))
+                rev = (
+                    f'<div class="rev"><p><b>{REVIEW_MARK} Reviewer determination</b> of '
+                    f'{html.escape(r["date"])}, {html.escape(r["reviewer"])}: '
+                    f'<span class="v {cls}">{label}</span>. {html.escape(r.get("note", ""))}</p>'
+                    f'{f"<ul>{rev_items}</ul>" if rev_items else ""}'
+                    f'<p class="auto">The tool\'s own verdict was <span class="v {a_cls}">{a_label}</span>; '
+                    "its message and evidence follow.</p></div>"
+                )
             findings.append(
                 f'<div class="finding"><div class="hd"><span class="v {cls}">{label}</span>'
+                f'{f"<span class=rmark>{REVIEW_MARK}</span>" if res.get("review") else ""}'
                 f'<span class="pid">{html.escape(res["point_id"])}</span>'
-                f'<span class="ti">{html.escape(res["title"])}</span></div>'
+                f'<span class="ti">{html.escape(res["title"])}</span></div>{rev}'
                 f'<p class="msg">{html.escape(res["message"])}</p>'
                 f'{f"<ul>{ev_items}</ul>" if ev_items else ""}{act}</div>'
             )
@@ -556,6 +630,12 @@ def render_html(run: dict, out: Path) -> Path:
             f'\n<div class="adhoc"><strong>Alternative URL, not a federation run.</strong> '
             f"{html.escape(alternative)}</div>\n"
         )
+    reviewed = _reviews_note(run)
+    if reviewed:
+        freshness_block += (
+            f'\n<div class="banner"><strong>Reviewer determinations.</strong> '
+            f"{html.escape(reviewed)}</div>\n"
+        )
     mismatch = _url_mismatch_note(run)
     if mismatch:
         freshness_block += (
@@ -654,6 +734,11 @@ def render_html(run: dict, out: Path) -> Path:
                 "the landing page: it is up and responding, but nothing can be asserted.",
             ),
         ]
+    ) + (
+        f'<div><span class="rmark">{REVIEW_MARK}</span> Reviewer determination: a person read '
+        "the evidence and decided the point; the tool's own verdict is kept in the detail.</div>"
+        if any(r.get("review") for n in run["nodes"] for r in n["results"])
+        else ""
     )
 
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -851,13 +936,18 @@ def _write(out: Path, doc: str) -> Path:
 def render_csv(run: dict, out: Path) -> Path:
     with out.open("w", newline="", encoding="utf-8") as fh:
         writer = csv.writer(fh)
-        writer.writerow(["node_id", "node_name", "url", "point_id", "point_title", "verdict", "message"])
+        # The two review columns are last, so readers of the older seven keep working.
+        writer.writerow(["node_id", "node_name", "url", "point_id", "point_title", "verdict",
+                         "message", "automated_verdict", "reviewed_on"])
         for node in run["nodes"]:
             for res in node["results"]:
+                rev = res.get("review") or {}
                 writer.writerow([
                     node["id"], node["name"], node["url"],
                     res["point_id"], res["title"], res["verdict"],
                     " ".join(res["message"].split()),
+                    res.get("automated_verdict", "") if rev else "",
+                    rev.get("date", ""),
                 ])
     return out
 
@@ -901,7 +991,11 @@ def _matrix_rows(run: dict, order: list[str], key: str) -> list[str]:
     rows = []
     for node in run["nodes"]:
         by_id = {r["point_id"]: r for r in node.get(key, node["results"])}
-        cells = [VERDICT_MD.get(by_id[p]["verdict"], "?") if p in by_id else "—" for p in order]
+        cells = [
+            (VERDICT_MD.get(by_id[p]["verdict"], "?") + (f" {REVIEW_MARK}" if by_id[p].get("review") else ""))
+            if p in by_id else "—"
+            for p in order
+        ]
         rows.append(f"| {_md_cell(node['name'])} | " + " | ".join(cells) + " |")
     return rows
 
@@ -1008,10 +1102,13 @@ def render_markdown(run: dict, out: Path) -> Path:
             if _url_mismatch_note(run)
             else []
         ),
+        *([f"> **Reviewer determinations.** {_md_text(_reviews_note(run))}", ""] if _reviews_note(run) else []),
         "🟢 PASS — satisfied, with evidence · 🔴 **FAIL** — violated, with evidence · "
         "🟠 review — a human must decide · 🟣 ERROR — could not be assessed · "
         f"{FW_MD} **Firewall** — the site is up but served a bot-protection challenge (Cloudflare), "
-        "so nothing can be asserted",
+        "so nothing can be asserted"
+        + (f" · {REVIEW_MARK} reviewer determination (the tool's own verdict is in the detail)"
+           if (run.get("reviews") or {}).get("applied") else ""),
         "",
     ]
 
@@ -1135,6 +1232,23 @@ def render_markdown(run: dict, out: Path) -> Path:
         lines.append(f"<{_md_text(node['url'])}>")
         lines.append("")
         for res in node["results"]:
+            if res.get("review"):
+                r = res["review"]
+                lines.append(
+                    f"- **{_md_text(res['point_id'])}** {short.get(res['verdict'], res['verdict'])} "
+                    f"{REVIEW_MARK} — reviewer determination of {_md_text(r['date'])} "
+                    f"({_md_text(r['reviewer'])}): {_md_text(r.get('note', ''))}"
+                )
+                for item in r.get("evidence", []):
+                    lines.append(f"  - {_md_text(item)}")
+                lines.append(
+                    f"  - *The tool's own verdict:* "
+                    f"{short.get(res.get('automated_verdict'), res.get('automated_verdict'))} — "
+                    f"{_md_text(res['message'])}"
+                )
+                for item in res.get("evidence", []):
+                    lines.append(f"    - {_md_text(str(item))}")
+                continue
             lines.append(
                 f"- **{_md_text(res['point_id'])}** "
                 f"{short.get(res['verdict'], res['verdict'])} — {_md_text(res['message'])}"

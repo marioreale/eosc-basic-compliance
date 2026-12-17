@@ -6152,24 +6152,46 @@
         {
           "point_id": "5b",
           "title": "Acceptable Use Policy (AUP) accessible",
-          "verdict": "FAIL",
+          "verdict": "PASS",
           "message": "No pointer to an Acceptable Use Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.",
           "evidence": [
             "46 link(s) on the landing page examined, none matching an Acceptable Use Policy",
             "2 linked page(s) read, none linking to an Acceptable Use Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/"
           ],
-          "reviewer_action": "Confirm on the live page, then ask the node to link an Acceptable Use Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy)."
+          "reviewer_action": "Confirm on the live page, then ask the node to link an Acceptable Use Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy).",
+          "automated_verdict": "FAIL",
+          "review": {
+            "date": "2026-12-17",
+            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
+            "evidence": [
+              "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
+              "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
+              "https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is \"DataverseLV Terms of Use\", covering the rules for using the repository, the rights and obligations of users, and the access conditions and access levels (open, restricted, closed)"
+            ],
+            "note": "The AUP and the UAP are one document, the DataverseLV Terms of Use, which checklist v3.2 allows; it is reached from the landing page through the resource it presents. The tool did not find it because it does not follow links to the node's resources, and the policy is two hops from the landing page, under a Latvian address."
+          }
         },
         {
           "point_id": "5c",
           "title": "User Access Policy (UAP) accessible",
-          "verdict": "FAIL",
+          "verdict": "PASS",
           "message": "No pointer to a User Access Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.",
           "evidence": [
             "46 link(s) on the landing page examined, none matching a User Access Policy",
             "2 linked page(s) read, none linking to a User Access Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/"
           ],
-          "reviewer_action": "Confirm on the live page, then ask the node to link a User Access Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy)."
+          "reviewer_action": "Confirm on the live page, then ask the node to link a User Access Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy).",
+          "automated_verdict": "FAIL",
+          "review": {
+            "date": "2026-12-17",
+            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
+            "evidence": [
+              "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
+              "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
+              "https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is \"DataverseLV Terms of Use\", covering the rules for using the repository, the rights and obligations of users, and the access conditions and access levels (open, restricted, closed)"
+            ],
+            "note": "The AUP and the UAP are one document, the DataverseLV Terms of Use, which checklist v3.2 allows; it is reached from the landing page through the resource it presents. The tool did not find it because it does not follow links to the node's resources, and the policy is two hops from the landing page, under a Latvian address."
+          }
         },
         {
           "point_id": "6",
@@ -6276,24 +6298,46 @@
         {
           "point_id": "5b",
           "title": "Acceptable Use Policy (AUP) accessible",
-          "verdict": "FAIL",
+          "verdict": "PASS",
           "message": "No pointer to an Acceptable Use Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.",
           "evidence": [
             "46 link(s) on the landing page examined, none matching an Acceptable Use Policy",
             "2 linked page(s) read, none linking to an Acceptable Use Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/"
           ],
-          "reviewer_action": "Confirm on the live page, then ask the node to link an Acceptable Use Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy)."
+          "reviewer_action": "Confirm on the live page, then ask the node to link an Acceptable Use Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy).",
+          "automated_verdict": "FAIL",
+          "review": {
+            "date": "2026-12-17",
+            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
+            "evidence": [
+              "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
+              "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
+              "https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is \"DataverseLV Terms of Use\", covering the rules for using the repository, the rights and obligations of users, and the access conditions and access levels (open, restricted, closed)"
+            ],
+            "note": "The AUP and the UAP are one document, the DataverseLV Terms of Use, which checklist v3.2 allows; it is reached from the landing page through the resource it presents. The tool did not find it because it does not follow links to the node's resources, and the policy is two hops from the landing page, under a Latvian address."
+          }
         },
         {
           "point_id": "5c",
           "title": "User Access Policy (UAP) accessible",
-          "verdict": "FAIL",
+          "verdict": "PASS",
           "message": "No pointer to a User Access Policy was found on the landing page. None of the 2 linked page(s) the tool read links to it either, and the landing page links to no other policies, legal, services or resources page. Checklist v3.2 requires it on the NLP, directly or via intermediate pages linked by the NLP, for every Node Exchange resource the page presents, as well as in each resource's EOSC Catalogue metadata; being in the Catalogue alone is not enough.",
           "evidence": [
             "46 link(s) on the landing page examined, none matching a User Access Policy",
             "2 linked page(s) read, none linking to a User Access Policy: https://eosc.lv/en/par-projektu/, https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/"
           ],
-          "reviewer_action": "Confirm on the live page, then ask the node to link a User Access Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy)."
+          "reviewer_action": "Confirm on the live page, then ask the node to link a User Access Policy from the NLP or a page it links to, for each of its resources (one document may cover all of them, and may be the same as the other policy).",
+          "automated_verdict": "FAIL",
+          "review": {
+            "date": "2026-12-17",
+            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
+            "evidence": [
+              "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
+              "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
+              "https://dataverse.lv/en/lietosanas-noteikumi/ (HTTP 200, in English) is \"DataverseLV Terms of Use\", covering the rules for using the repository, the rights and obligations of users, and the access conditions and access levels (open, restricted, closed)"
+            ],
+            "note": "The AUP and the UAP are one document, the DataverseLV Terms of Use, which checklist v3.2 allows; it is reached from the landing page through the resource it presents. The tool did not find it because it does not follow links to the node's resources, and the policy is two hops from the landing page, under a Latvian address."
+          }
         },
         {
           "point_id": "6",
@@ -7696,5 +7740,28 @@
         }
       ]
     }
-  ]
+  ],
+  "reviews": {
+    "source": "reviews.yaml",
+    "sha256": "1a1de81dedbbbb94d663420b56ee91b0ff909add2aaaaba9a846f0d893248459",
+    "applied": [
+      {
+        "node": "eosc-lv",
+        "point_id": "5b",
+        "verdict": "PASS",
+        "automated_verdict": "FAIL",
+        "date": "2026-12-17",
+        "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)"
+      },
+      {
+        "node": "eosc-lv",
+        "point_id": "5c",
+        "verdict": "PASS",
+        "automated_verdict": "FAIL",
+        "date": "2026-12-17",
+        "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)"
+      }
+    ],
+    "not_applied": []
+  }
 }
