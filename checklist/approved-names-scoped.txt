@@ -42,3 +42,4 @@ eosc-lv: EOSC Node | Latvia
 scholarly-commons: EOSC Node | Scholarly Commons
 metrofood-ri: EOSC Node | METROFOOD-RI
 envri: EOSC Node | ENVRI
+eosc-ch: EOSC Node | Switzerland

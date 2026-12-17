@@ -17,3 +17,4 @@ EOSC Node | Latvia
 EOSC Node | Scholarly Commons
 EOSC Node | METROFOOD-RI
 EOSC Node | ENVRI
+EOSC Node | Switzerland
