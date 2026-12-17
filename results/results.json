@@ -6162,7 +6162,6 @@
           "automated_verdict": "FAIL",
           "review": {
             "date": "2026-12-17",
-            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
             "evidence": [
               "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
               "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
@@ -6184,7 +6183,6 @@
           "automated_verdict": "FAIL",
           "review": {
             "date": "2026-12-17",
-            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
             "evidence": [
               "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
               "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
@@ -6308,7 +6306,6 @@
           "automated_verdict": "FAIL",
           "review": {
             "date": "2026-12-17",
-            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
             "evidence": [
               "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
               "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
@@ -6330,7 +6327,6 @@
           "automated_verdict": "FAIL",
           "review": {
             "date": "2026-12-17",
-            "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)",
             "evidence": [
               "The landing page https://eosc.lv/en/ presents the node's resources and links \"DataverseLV\" to https://dv.dataverse.lv/",
               "https://dv.dataverse.lv/ links \"Terms of Use\" to https://dataverse.lv/lietosanas-noteikumi/",
@@ -7743,23 +7739,21 @@
   ],
   "reviews": {
     "source": "reviews.yaml",
-    "sha256": "1a1de81dedbbbb94d663420b56ee91b0ff909add2aaaaba9a846f0d893248459",
+    "sha256": "d02b0a0c3505931f810265e53990a29070388e3897053b8049cec3a7c906e0ed",
     "applied": [
       {
         "node": "eosc-lv",
         "point_id": "5b",
         "verdict": "PASS",
         "automated_verdict": "FAIL",
-        "date": "2026-12-17",
-        "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)"
+        "date": "2026-12-17"
       },
       {
         "node": "eosc-lv",
         "point_id": "5c",
         "verdict": "PASS",
         "automated_verdict": "FAIL",
-        "date": "2026-12-17",
-        "reviewer": "Mario Reale (EOSC-A, Technical Coordination for the EOSC Federation)"
+        "date": "2026-12-17"
       }
     ],
     "not_applied": []

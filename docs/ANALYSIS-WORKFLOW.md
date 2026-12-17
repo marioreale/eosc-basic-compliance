@@ -739,7 +739,7 @@ The crawler does not follow that link (another host, and a label naming the
 resource, not a policy), so no linked page read carries the policy, no
 candidate page is left unread, and 5b and 5c fail. A person read the chain on
 17 December 2026 and recorded both cells as `PASS` in `reviews.yaml`; see
-[Reviewer determinations](#reviewer-determinations) in section 7.
+[Maintainer determinations](#maintainer-determinations) in section 7.
 
 ---
 
@@ -820,14 +820,14 @@ Listed because a checker whose limitations are undocumented invites more trust
 than it has earned.
 
 **Points 5b and 5c can fail when the policy hangs off a resource, not off the
-landing page — open, settled for Latvia by a reviewer determination.** The
+landing page — open, settled for Latvia by a maintainer determination.** The
 crawler follows only same-site links whose text or address suggests a policy,
 services or similar page. A node whose landing page links its resources by
 name, each to its own site, with the resource's policy there, gets branch 11's
 `FAIL` although the checklist accepts the chain. EOSC Node Latvia, served for
 the first time in `web-51`, links "DataverseLV" to `https://dv.dataverse.lv/`,
 whose "Terms of Use" are the [DataverseLV Terms of Use](https://dataverse.lv/en/lietosanas-noteikumi/);
-5b and 5c failed. They are `PASS` by the reviewer determination of 17 December
+5b and 5c failed. They are `PASS` by the maintainer determination of 17 December
 2026 in `reviews.yaml`, with the tool's `FAIL` kept beside them. Following
 links to resources on other hosts would settle such cases automatically, at the
 cost of more requests to third-party sites; it has not been done.
@@ -978,24 +978,24 @@ banner), and `nodes`. Each node carries `id`, `name`, `url`,
 depth, every child with its `selected_for` and outcome, and `children_skipped`),
 `results`, and `results_depth_1` when depth 2 was used.
 
-### Reviewer determinations
+### Maintainer determinations
 
-`reviews` records the reviewer determinations applied to the run: `source`
+`reviews` records the maintainer determinations applied to the run: `source`
 (normally `reviews.yaml`), its `sha256`, `applied` (one entry per changed cell:
-`node`, `point_id`, `verdict`, `automated_verdict`, `date`, `reviewer`) and
+`node`, `point_id`, `verdict`, `automated_verdict`, `date`) and
 `not_applied` (entries made for a landing page URL other than the configured
-one, which therefore did not apply). A reviewed cell carries the reviewer's
+one, which therefore did not apply). A reviewed cell carries the maintainers'
 `verdict`, the tool's as `automated_verdict`, the tool's `message` and
-`evidence` unchanged, and a `review` object (`date`, `reviewer`, `evidence`,
+`evidence` unchanged, and a `review` object (`date`, `evidence`,
 `note`). The determinations are applied after every rule, at both depths, by
 `assess`, `run` and `--update-results-for-node`; nothing in `results/` is
 edited by hand. In the reports a reviewed cell is marked ✎ (in HTML with a green
 outline and a tooltip giving the automated verdict), a banner above the matrix
-lists them, and the node's detail shows the reviewer's evidence before the
+lists them, and the node's detail shows the maintainers' evidence before the
 tool's own; `results.csv` adds `automated_verdict` and `reviewed_on` as its last
 two columns. `--no-reviews` reports the tool's verdicts alone. The file format
 and the first determination (Latvia 5b and 5c, 17 December 2026) are in the
-[run guide](GUIDE.md#reviewer-determinations).
+[run guide](GUIDE.md#maintainer-determinations).
 
 The same run is rendered to `index.html` (the matrix, with evidence expandable
 per cell), `results.md`, `results.csv`, and `checklist-v3.2.html` (named after the

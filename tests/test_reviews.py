@@ -1,4 +1,4 @@
-"""Tests for reviewer determinations (reviews.yaml, reviews.py).
+"""Tests for maintainer determinations (reviews.yaml, reviews.py).
 
 A determination replaces a cell's verdict only as data, bound to the landing
 page it was made for, and always visibly: the automated verdict stays in the
@@ -21,7 +21,6 @@ reviews:
     verdict: PASS
     url: https://lv.example/en/
     date: 2026-12-17
-    reviewer: A Reviewer
     evidence:
       - the terms of use page
     note: The policy is two hops away.
@@ -58,7 +57,7 @@ def test_no_file_or_no_reviews_means_no_determinations(tmp_path):
 
 
 @pytest.mark.parametrize("old,new,msg", [
-    ("    reviewer: A Reviewer\n", "", "missing reviewer"),
+    ("    date: 2026-12-17\n", "    date: 2026-12-17\n    reviewer: A Person\n", "name no person"),
     ("    evidence:\n      - the terms of use page\n", "", "missing evidence"),
     ("verdict: PASS", "verdict: MAYBE", "verdict must be"),
     ("[5b, 5c]", "[5b, 9]", "unknown point"),
@@ -78,7 +77,7 @@ def test_apply_keeps_the_automated_verdict_at_both_depths(tmp_path):
         for r in row[key]:
             if r["point_id"] in ("5b", "5c"):
                 assert r["verdict"] == "PASS" and r["automated_verdict"] == "FAIL"
-                assert r["review"]["reviewer"] == "A Reviewer"
+                assert set(r["review"]) == {"date", "evidence", "note"}
                 assert r["message"] == "no AUP link found"
     assert "review" not in row["results"][0]
 
@@ -121,12 +120,12 @@ def test_summary_lists_the_reviewed_cells(tmp_path):
 def test_every_report_marks_the_reviewed_cells(tmp_path):
     run = _run(tmp_path)
     md = report.render_markdown(run, tmp_path / "r.md").read_text(encoding="utf-8")
-    assert "Reviewer determinations." in md and "reviewer determination of 2026-12-17" in md
+    assert "Maintainer determinations." in md and "maintainer determination of 2026-12-17" in md
     assert "The tool's own verdict:" in md and "no AUP link found" in md
     page = report.render_html(run, tmp_path / "index.html").read_text(encoding="utf-8")
     # two cells in each of the depth-1 and depth-2 matrices
     assert page.count('class="v pass reviewed"') == 4
-    assert "Reviewer determination" in page and "automated verdict FAIL" in page
+    assert "Maintainer determination" in page and "automated verdict FAIL" in page
     assert "Reviewer action:" not in page
     csv = report.render_csv(run, tmp_path / "r.csv").read_text(encoding="utf-8").splitlines()
     assert csv[0].endswith("automated_verdict,reviewed_on")

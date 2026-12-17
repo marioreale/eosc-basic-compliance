@@ -45,16 +45,16 @@ VERDICT_MD = {
 # The order verdicts are counted and listed in, everywhere.
 VERDICT_ORDER = ("PASS", "FAIL", "MANUAL_REVIEW", "ERROR", "FIREWALL")
 
-# A cell whose verdict is a reviewer determination (reviews.yaml, reviews.py),
+# A cell whose verdict is a maintainer determination (reviews.yaml, reviews.py),
 # not the tool's: marked in every format, with the automated verdict kept.
 REVIEW_MARK = "✎"
 
 
 def _review_tip(res: dict) -> str:
-    """One line for a reviewed cell: who decided, when, and what the tool said."""
+    """One line for a reviewed cell: when it was decided, and what the tool said."""
     r = res["review"]
     return (
-        f"Reviewer determination of {r['date']} ({r['reviewer']}): {res['verdict']}; "
+        f"Maintainer determination of {r['date']}: {res['verdict']}; "
         f"automated verdict {res.get('automated_verdict', '?')}. {r.get('note', '')}"
     ).strip()
 
@@ -74,7 +74,7 @@ def _reviews_note(run: dict) -> str:
     if parts:
         note = (
             f"{len(parts)} cell{'s' if len(parts) != 1 else ''} carr"
-            f"{'y' if len(parts) != 1 else 'ies'} a reviewer determination from "
+            f"{'y' if len(parts) != 1 else 'ies'} a maintainer determination from "
             f"{rec.get('source') or 'reviews.yaml'} instead of the tool's verdict, marked "
             f"{REVIEW_MARK}: {'; '.join(parts)}. The tool's own verdict, message and evidence "
             "are kept in each cell's detail."
@@ -420,7 +420,7 @@ def _html_cell(res: dict) -> str:
         tip = html.escape(_review_tip(res)[:400])
         return (
             f'<td class="cell"><span class="v {cls} reviewed" title="{tip}">{label} '
-            f'<span class="rmark" aria-label="reviewer determination">{REVIEW_MARK}</span></span></td>'
+            f'<span class="rmark" aria-label="maintainer determination">{REVIEW_MARK}</span></span></td>'
         )
     tip = html.escape(res["message"][:300])
     return f'<td class="cell"><span class="v {cls}" title="{tip}">{label}</span></td>'
@@ -486,7 +486,7 @@ def render_html(run: dict, out: Path) -> Path:
             ev_items = "".join(f"<li>{html.escape(str(e))}</li>" for e in res.get("evidence", []))
             act = (
                 f'<p class="act"><b>Reviewer action:</b> {html.escape(res["reviewer_action"])}</p>'
-                # A reviewer determination has already settled the point.
+                # A maintainer determination has already settled the point.
                 if res.get("reviewer_action") and not res.get("review")
                 else ""
             )
@@ -498,8 +498,8 @@ def render_html(run: dict, out: Path) -> Path:
                 )
                 rev_items = "".join(f"<li>{html.escape(str(e))}</li>" for e in r.get("evidence", []))
                 rev = (
-                    f'<div class="rev"><p><b>{REVIEW_MARK} Reviewer determination</b> of '
-                    f'{html.escape(r["date"])}, {html.escape(r["reviewer"])}: '
+                    f'<div class="rev"><p><b>{REVIEW_MARK} Maintainer determination</b> of '
+                    f'{html.escape(r["date"])}: '
                     f'<span class="v {cls}">{label}</span>. {html.escape(r.get("note", ""))}</p>'
                     f'{f"<ul>{rev_items}</ul>" if rev_items else ""}'
                     f'<p class="auto">The tool\'s own verdict was <span class="v {a_cls}">{a_label}</span>; '
@@ -633,7 +633,7 @@ def render_html(run: dict, out: Path) -> Path:
     reviewed = _reviews_note(run)
     if reviewed:
         freshness_block += (
-            f'\n<div class="banner"><strong>Reviewer determinations.</strong> '
+            f'\n<div class="banner"><strong>Maintainer determinations.</strong> '
             f"{html.escape(reviewed)}</div>\n"
         )
     mismatch = _url_mismatch_note(run)
@@ -735,7 +735,7 @@ def render_html(run: dict, out: Path) -> Path:
             ),
         ]
     ) + (
-        f'<div><span class="rmark">{REVIEW_MARK}</span> Reviewer determination: a person read '
+        f'<div><span class="rmark">{REVIEW_MARK}</span> Maintainer determination: the maintainers read '
         "the evidence and decided the point; the tool's own verdict is kept in the detail.</div>"
         if any(r.get("review") for n in run["nodes"] for r in n["results"])
         else ""
@@ -1102,12 +1102,12 @@ def render_markdown(run: dict, out: Path) -> Path:
             if _url_mismatch_note(run)
             else []
         ),
-        *([f"> **Reviewer determinations.** {_md_text(_reviews_note(run))}", ""] if _reviews_note(run) else []),
+        *([f"> **Maintainer determinations.** {_md_text(_reviews_note(run))}", ""] if _reviews_note(run) else []),
         "🟢 PASS — satisfied, with evidence · 🔴 **FAIL** — violated, with evidence · "
         "🟠 review — a human must decide · 🟣 ERROR — could not be assessed · "
         f"{FW_MD} **Firewall** — the site is up but served a bot-protection challenge (Cloudflare), "
         "so nothing can be asserted"
-        + (f" · {REVIEW_MARK} reviewer determination (the tool's own verdict is in the detail)"
+        + (f" · {REVIEW_MARK} maintainer determination (the tool's own verdict is in the detail)"
            if (run.get("reviews") or {}).get("applied") else ""),
         "",
     ]
@@ -1236,8 +1236,8 @@ def render_markdown(run: dict, out: Path) -> Path:
                 r = res["review"]
                 lines.append(
                     f"- **{_md_text(res['point_id'])}** {short.get(res['verdict'], res['verdict'])} "
-                    f"{REVIEW_MARK} — reviewer determination of {_md_text(r['date'])} "
-                    f"({_md_text(r['reviewer'])}): {_md_text(r.get('note', ''))}"
+                    f"{REVIEW_MARK} — maintainer determination of {_md_text(r['date'])}: "
+                    f"{_md_text(r.get('note', ''))}"
                 )
                 for item in r.get("evidence", []):
                     lines.append(f"  - {_md_text(item)}")

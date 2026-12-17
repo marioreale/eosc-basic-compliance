@@ -30,7 +30,7 @@ from .rome import rome_now
 
 ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_NODES = ROOT / "nodes.yaml"
-# Reviewer determinations applied at assessment time; see reviews.py.
+# Maintainer determinations applied at assessment time; see reviews.py.
 DEFAULT_REVIEWS = ROOT / "reviews.yaml"
 # The nodes.yaml of this release, as downloaded from GitHub, shipped inside the
 # package so --restore-default-config works without git (a zip download, say).
@@ -146,11 +146,11 @@ H_RUN = (
     "Default: the current Rome time (CET, or CEST in summer) as YYYY-MM-DD-HHMM."
 )
 H_REVIEWS = (
-    "Reviewer determinations to apply on top of the tool's verdicts (default: "
+    "Maintainer determinations to apply on top of the tool's verdicts (default: "
     "reviews.yaml). Each one replaces the verdict of its cell, keeps the automated "
     "verdict beside it and is marked as reviewed in every report."
 )
-H_NO_REVIEWS = "Apply no reviewer determinations: report the tool's verdicts alone."
+H_NO_REVIEWS = "Apply no maintainer determinations: report the tool's verdicts alone."
 
 EPILOG = (
     f"Node ids (from nodes.yaml): {_node_ids()}.\n\n"
@@ -1138,7 +1138,7 @@ def _node_entry(
             ),
         }
     )
-    # Reviewer determinations last, on top of the tool's verdicts (reviews.py).
+    # Maintainer determinations last, on top of the tool's verdicts (reviews.py).
     not_applied = reviews.apply(entry, determinations or [])
     if stale is not None:
         stale.extend(not_applied)
@@ -1282,7 +1282,7 @@ def _say_reviews(rec: dict) -> None:
     if rec["applied"]:
         cells = ", ".join(f"{a['node']} {a['point_id']}" for a in rec["applied"])
         typer.secho(
-            f"\n  {len(rec['applied'])} cell(s) carry a reviewer determination from "
+            f"\n  {len(rec['applied'])} cell(s) carry a maintainer determination from "
             f"{rec['source']}: {cells}", fg=typer.colors.CYAN,
         )
     for s in rec["not_applied"]:

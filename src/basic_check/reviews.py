@@ -1,9 +1,10 @@
-"""Reviewer determinations: a person's verdict on a cell the tool got wrong or
+"""Maintainer determinations: a person's verdict on a cell the tool got wrong or
 could not decide, recorded in reviews.yaml and applied at assessment time.
 
 The tool never edits its own verdicts by hand, and it does not here either. A
-determination is data, committed next to nodes.yaml, with the date, the
-reviewer and the evidence the person read. When the results are assessed (by
+determination is data, committed next to nodes.yaml, with the date and
+the evidence that was read. It names no person: published results carry no
+personal data. When the results are assessed (by
 `assess` or `run`, or for one row by --update-results-for-node), each
 determination replaces the verdict of its cell and the automated verdict is
 kept beside it, in `automated_verdict`, with the tool's own message and
@@ -26,7 +27,7 @@ import yaml
 
 VERDICTS = ("PASS", "FAIL")
 POINTS = ("1", "1R", "2", "3", "4", "5a", "5b", "5c", "6", "7")
-REQUIRED = ("node", "points", "verdict", "url", "date", "reviewer", "evidence")
+REQUIRED = ("node", "points", "verdict", "url", "date", "evidence")
 
 
 class ReviewError(ValueError):
@@ -51,6 +52,9 @@ def load(path: Path | None) -> tuple[list[dict], dict]:
         where = f"{path.name}, entry {i}"
         if not isinstance(e, dict):
             raise ReviewError(f"{where}: not a mapping")
+        if "reviewer" in e:
+            # Published results carry no personal data: a determination names no one.
+            raise ReviewError(f"{where}: 'reviewer' is not a field (determinations name no person)")
         missing = [k for k in REQUIRED if not e.get(k)]
         if missing:
             raise ReviewError(f"{where}: missing {', '.join(missing)}")
@@ -72,7 +76,7 @@ def load(path: Path | None) -> tuple[list[dict], dict]:
             raise ReviewError(f"{where}: each evidence item must be plain text (quote it)")
         out.append({
             "node": str(e["node"]), "points": points, "verdict": e["verdict"],
-            "url": str(e["url"]), "date": when.isoformat(), "reviewer": str(e["reviewer"]),
+            "url": str(e["url"]), "date": when.isoformat(),
             "evidence": [str(x) for x in evidence],
             "note": " ".join(str(e.get("note", "")).split()),
         })
@@ -96,7 +100,7 @@ def apply(entry: dict, determinations: list[dict]) -> list[dict]:
                     continue
                 res.setdefault("automated_verdict", res["verdict"])
                 res["verdict"] = d["verdict"]
-                res["review"] = {k: d[k] for k in ("date", "reviewer", "evidence", "note")}
+                res["review"] = {k: d[k] for k in ("date", "evidence", "note")}
     return stale
 
 
@@ -110,6 +114,6 @@ def summary(run: dict, meta: dict, stale: list[dict]) -> dict:
                 applied.append({
                     "node": node["id"], "point_id": res["point_id"], "verdict": res["verdict"],
                     "automated_verdict": res.get("automated_verdict"),
-                    "date": res["review"]["date"], "reviewer": res["review"]["reviewer"],
+                    "date": res["review"]["date"],
                 })
     return {**meta, "applied": applied, "not_applied": stale}

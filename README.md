@@ -43,16 +43,16 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 ## What it found
 
 > **The published report is run `web-51`, collected at `--depth 2`; two of its
-> cells carry a reviewer determination, the rest has not been reviewed yet.** It was collected on 17 December 2026 between 19:14 and
+> cells carry a maintainer determination, the rest has not been reviewed yet.** It was collected on 17 December 2026 between 19:14 and
 > 19:26 CET by the GitHub workflow ([run 50123453524](https://github.com/marioreale/eosc-basic-compliance/actions/runs/50123453524), commit `80f19f8`), from all
 > **twenty** configured nodes, under the **re-issued checklist v3.2**, with the
 > twenty-name approved list (SHA-256 `8e6e0cdc…`). At depth 2 the tally is
 > **104 PASS, 4 FAIL, 82 review, 10 FIREWALL, 0 ERROR** (103 / 4 / 83 / 10 / 0 at
-> depth 1), after the reviewer determination below; the tool's own tally was
+> depth 1), after the maintainer determination below; the tool's own tally was
 > 102 / 6 / 82 / 10 / 0 (101 / 6 / 83 / 10 / 0). 143 page requests (20 + 84 + 39;
 > budget 39 of 60).
 >
-> **Reviewer determination, 17 December 2026: EOSC Node Latvia 5b and 5c are
+> **Maintainer determination, 17 December 2026: EOSC Node Latvia 5b and 5c are
 > PASS** (the tool said FAIL). The landing page links its resource
 > "DataverseLV" (`https://dv.dataverse.lv/`), whose "Terms of Use" link leads
 > to the [DataverseLV Terms of Use](https://dataverse.lv/en/lietosanas-noteikumi/)
@@ -63,7 +63,7 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 > policy is two hops from the landing page. The determination is recorded in
 > [`reviews.yaml`](reviews.yaml) and applied at assessment time; the tool's
 > verdict is kept beside it (`automated_verdict`) and every report marks the two
-> cells with ✎ (see [Reviewer determinations](docs/GUIDE.md#reviewer-determinations)).
+> cells with ✎ (see [Maintainer determinations](docs/GUIDE.md#maintainer-determinations)).
 > Only DataverseLV's policy was checked: whether every other Node Exchange
 > resource the page presents (RSU Dataverse, the FileSender and Nextcloud demos)
 > has one too remains to be confirmed.
@@ -89,7 +89,7 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 >   (1R, 2, 3, 5a) and **2 FAIL** (5b, 5c: no pointer to an AUP or a UAP on the
 >   landing page or on the two pages it links to that the tool read). Its page
 >   writes "EOSC Node Latvia", which matches its approved name. 5b and 5c are
->   PASS by reviewer determination (above).
+>   PASS by maintainer determination (above).
 > - **BBMRI-ERIC 5c, review to PASS**: a page linked from its landing page
 >   ("Find Services") links BBMRI-ERIC's policy for access to and sharing of
 >   biological samples and data, which was fetched and read as a User Access Policy.
@@ -632,12 +632,13 @@ the git history in which GÉANT was behind the challenge rescore the same way.
 **When a cell is marked ✎.** Since 17 December 2026 a person who has read the
 evidence can settle a cell the tool got wrong or cannot decide, by an entry in
 [`reviews.yaml`](reviews.yaml) (node, points, `PASS` or `FAIL`, the landing page
-URL it was made for, date, reviewer, evidence, note). The verdicts are still
+URL it was made for, date, evidence, note; it names no person, as the
+published results carry no personal data). The verdicts are still
 never edited by hand: the determination is applied each time the results are
 assessed, the tool's own verdict, message and evidence stay in the cell
 (`automated_verdict` in `results.json`, `automated_verdict` and `reviewed_on`
 in `results.csv`), and the HTML and Markdown reports mark the cell ✎, list it in
-a banner above the matrix and show the reviewer's evidence in the node's
+a banner above the matrix and show the maintainers' evidence in the node's
 detail. A determination stops applying when the node's URL in `nodes.yaml`
 changes, and the run says so. `--no-reviews` gives the tool's verdicts alone.
 The first, for EOSC Node Latvia 5b and 5c, is described [above](#what-it-found).
@@ -733,8 +734,8 @@ nodes; `assess`, `points` and `show` work offline.
 | `--approved-names <path>` | A list of approved node names for point 3, replacing `checklist/approved-names.txt`. `node-id: Name` ties a name to one node; a bare name counts for every node. |
 | `--no-approved-names` | Use no name list at all; point 3's name requirement is then not assessed. |
 | `--strict-separators` | Match the separators in approved names exactly. By default spaces, `\|`, `-`, `–`, `:`, `/` and `·` count as equivalent. |
-| `--reviews <path>` | Reviewer determinations to apply on top of the tool's verdicts, instead of `reviews.yaml`. Each replaces the verdict of its cell, keeps the tool's verdict beside it (`automated_verdict`) and is marked ✎ in every report. See [Reviewer determinations](docs/GUIDE.md#reviewer-determinations). |
-| `--no-reviews` | Apply no reviewer determinations: report the tool's verdicts alone. |
+| `--reviews <path>` | Maintainer determinations to apply on top of the tool's verdicts, instead of `reviews.yaml`. Each replaces the verdict of its cell, keeps the tool's verdict beside it (`automated_verdict`) and is marked ✎ in every report. See [Maintainer determinations](docs/GUIDE.md#maintainer-determinations). |
+| `--no-reviews` | Apply no maintainer determinations: report the tool's verdicts alone. |
 | `--run <label>` | A label for the run, recorded in the report, such as `web-11` or `live-2026-09-24-no-italy`. By default, the current Rome time (CET, or CEST in summer) as `YYYY-MM-DD-HHMM`. |
 
 **Where results go**
