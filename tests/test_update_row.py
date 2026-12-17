@@ -93,13 +93,13 @@ def _egi_evidence(stored: Path, **changes) -> dict:
 
 
 def test_published_results_are_the_run_these_tests_copy():
-    """The fixture relies on the committed run: rows and evidence for all 19 nodes
+    """The fixture relies on the committed run: rows and evidence for all 20 nodes
     (13 until run web-28, which added EBRAINS-RI and Life Sciences Connect; 15 until
     run web-33, which added EOSC Node Germany; 16 until run web-36, which added
     EOSC Node Latvia and EOSC Node Scholarly Commons; 18 until run web-50, which
-    added ENVRI)."""
+    added ENVRI; 19 until run web-51, which added EOSC Node Switzerland)."""
     run = _load(PUBLISHED)
-    assert len(run["nodes"]) == 19 and run["skipped"] == []
+    assert len(run["nodes"]) == 20 and run["skipped"] == []
     assert "row_updates" not in run
 
 

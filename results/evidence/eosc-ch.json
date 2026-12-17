@@ -1,0 +1,1019 @@
+{
+  "node_id": "eosc-ch",
+  "node_name": "EOSC Node Switzerland",
+  "requested_url": "https://eosc.ch/",
+  "fetched_at": "2026-12-17T18:25:36+00:00",
+  "final_url": "https://eosc.ch/",
+  "http_status": 200,
+  "redirect_chain": [],
+  "robots_allowed": true,
+  "robots_note": "robots.txt consulted",
+  "title": "EOSC-CH",
+  "lang_attr": "en-GB",
+  "main_text": "Welcome to EOSC Node Switzerland EOSC Node Switzerland is your gateway to Swiss research data, services and infrastructures. The node connects researchers at Swiss institutions with resources across the EOSC Federation, and makes Swiss resources available to researchers across Europe. EOSC Node Switzerland (EOSC-CH) is part of the EOSC Federation and is coordinated by ETH Zurich, with SERI, the SNSF and swissuniversities. EOSC Node Switzerland resources In our catalogues you can find the right data, services, infrastructures and training for your research. Resource catalogue Service catalogue What is EOSC Node Switzerland? EOSC Node Switzerland is not a new central infrastructure. It is a coordinating layer that connects the research data, services and infrastructures that already exist in Switzerland, for Swiss and European researchers. About Join our community The monthly Swiss EOSC Forum is open to all stakeholders and offers opportunities to contribute to EOSC Node Switzerland. Community",
+  "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact Welcome to EOSC Node Switzerland EOSC Node Switzerland is your gateway to Swiss research data, services and infrastructures. The node connects researchers at Swiss institutions with resources across the EOSC Federation, and makes Swiss resources available to researchers across Europe. EOSC Node Switzerland (EOSC-CH) is part of the EOSC Federation and is coordinated by ETH Zurich, with SERI, the SNSF and swissuniversities. EOSC Node Switzerland resources In our catalogues you can find the right data, services, infrastructures and training for your research. Resource catalogue Service catalogue What is EOSC Node Switzerland? EOSC Node Switzerland is not a new central infrastructure. It is a coordinating layer that connects the research data, services and infrastructures that already exist in Switzerland, for Swiss and European researchers. About Join our community The monthly Swiss EOSC Forum is open to all stakeholders and offers opportunities to contribute to EOSC Node Switzerland. Community © 2026 EOSC-CH Privacy policy User access policy",
+  "links": [
+    {
+      "href": "https://eosc.ch/",
+      "text": "EOSC Node Switzerland",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/about/",
+      "text": "EOSC Node Switzerland",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/about/eosc-federation/",
+      "text": "EOSC Federation",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/about/consortium/",
+      "text": "Consortium",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/about/eosc-ch-charter/",
+      "text": "EOSC-CH Charter",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/resource-catalogue/",
+      "text": "Resource catalogue",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/service-catalogue/",
+      "text": "Service catalogue",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/self-assessment/",
+      "text": "Self-assessment",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/newsletter/",
+      "text": "Newsletter",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/projects/",
+      "text": "Projects",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/news/",
+      "text": "News",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/contact/",
+      "text": "Contact",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/resource-catalogue/",
+      "text": "Resource catalogue",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/service-catalogue/",
+      "text": "Service catalogue",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/about/",
+      "text": "About",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/community/",
+      "text": "Community",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/privacy-policy/",
+      "text": "Privacy policy",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.ch/user-access-policy/",
+      "text": "User access policy",
+      "visible": true
+    }
+  ],
+  "images": [
+    {
+      "src": "https://eosc.ch/wp-content/themes/eosc-ch/assets/eosc-node-switzerland.png",
+      "alt": "EOSC Node Switzerland",
+      "aria_label": "",
+      "title": "",
+      "css_class": "brand__logo",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.ch/wp-content/themes/eosc-ch/assets/eosc-node-switzerland.png",
+      "alt": "EOSC Node Switzerland",
+      "aria_label": "",
+      "title": "",
+      "css_class": "",
+      "inline_svg": false
+    }
+  ],
+  "controls": [
+    {
+      "text": "About",
+      "href": "https://eosc.ch/#",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EOSC Node Switzerland",
+      "href": "https://eosc.ch/about/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EOSC Federation",
+      "href": "https://eosc.ch/about/eosc-federation/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Consortium",
+      "href": "https://eosc.ch/about/consortium/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "EOSC-CH Charter",
+      "href": "https://eosc.ch/about/eosc-ch-charter/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Catalogues",
+      "href": "https://eosc.ch/#",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Resource catalogue",
+      "href": "https://eosc.ch/resource-catalogue/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Service catalogue",
+      "href": "https://eosc.ch/service-catalogue/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Community",
+      "href": "https://eosc.ch/#",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Self-assessment",
+      "href": "https://eosc.ch/self-assessment/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Newsletter",
+      "href": "https://eosc.ch/newsletter/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Projects",
+      "href": "https://eosc.ch/projects/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "News",
+      "href": "https://eosc.ch/news/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Contact",
+      "href": "https://eosc.ch/contact/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Resource catalogue",
+      "href": "https://eosc.ch/resource-catalogue/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Service catalogue",
+      "href": "https://eosc.ch/service-catalogue/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "About",
+      "href": "https://eosc.ch/about/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Community",
+      "href": "https://eosc.ch/community/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Privacy policy",
+      "href": "https://eosc.ch/privacy-policy/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "User access policy",
+      "href": "https://eosc.ch/user-access-policy/",
+      "tag": "a",
+      "visible": true
+    }
+  ],
+  "meta_description": "",
+  "error": "",
+  "screenshot": "eosc-ch.png",
+  "crawl_depth": 2,
+  "children": [
+    {
+      "url": "https://eosc.ch/user-access-policy/",
+      "selected_for": [
+        "5c"
+      ],
+      "link_text": "User access policy",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/user-access-policy/",
+      "title": "User access policy – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "User access policy This page is being prepared.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact User access policy This page is being prepared. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/contact/",
+      "selected_for": [
+        "6"
+      ],
+      "link_text": "Contact",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/contact/",
+      "title": "Contact – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "Contact The EOSC-CH newsletter will launch soon. Until then, you can reach us at eosc@sl.ethz.ch .",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact Contact The EOSC-CH newsletter will launch soon. Until then, you can reach us at eosc@sl.ethz.ch . © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "mailto:eosc@sl.ethz.ch",
+          "text": "eosc@sl.ethz.ch",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/about/",
+      "selected_for": [
+        "2"
+      ],
+      "link_text": "EOSC Node Switzerland",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/about/",
+      "title": "EOSC Node Switzerland – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "EOSC Node Switzerland Connecting Swiss research to the European Open Science Cloud. EOSC-CH is Switzerland’s national entry point to the EOSC Federation. It connects Swiss data, services and infrastructures to Europe – and European resources to Swiss researchers. Not a new central infrastructure, but a coordinating layer over what already exists: institutions keep their autonomy, investments are reused. Coordinated by ETH Zurich, with SERI, the SNSF and swissuniversities. Open to all stakeholders through the monthly Swiss EOSC Forum. What EOSC-CH delivers EOSC-CH tackles four barriers: fragmented visibility, divergent interoperability practices, complex onboarding and limited cross-disciplinary connectivity. More Swiss resources in EOSC – FAIR-aligned data from text and audiovisual content to 3D data, library collections, biodata and long-term environmental records such as the World Glacier Monitoring Service. Seamless cross-node workflows – privacy-aware, secure computing across Swiss and European infrastructures, including CSCS and EuroHPC. Easy onboarding – clear pathways, harmonised metadata and shared registries for universities, research infrastructures, ERICs and public data providers. A bridge to Europe – trusted collaboration across legal, organisational and disciplinary borders, from a non-EU yet deeply connected research nation. Your way in One login – your institutional account via Switch edu-ID or MyAccessID – opens three platforms: Find – resources.eosc.ch: Swiss datasets, services, infrastructures and training in one searchable hub, with smart cross-disciplinary recommendations. Work – services.eosc.ch (coming soon): ready-made research workspaces such as Galaxy and Jupyter. Compute – hpc.eosc.ch (coming soon): high-performance computing and storage, including CSCS. Why it matters A Swiss EOSC Node is a strategic investment in research quality, digital sovereignty and resilience. It helps Switzerland: stay interoperable with European and global data ecosystems; share data securely, under Swiss and European law (FADP, GDPR); reduce duplication, so smaller institutions and the long tail of science gain access to services they could not build alone; remain a reliable partner in international science. Built with the community EOSC-CH was co-designed with the researchers, institutions and infrastructures it serves, through the SENPro prototype – in the Swiss tradition of subsidiarity and consensus. The SENPro Community Survey gathered input from Swiss researchers, data stewards and infrastructure providers across all disciplines. They asked for practical, researcher-oriented services, a federated approach building on existing Swiss and European services, clear legal and ethical guidance, and infrastructure hosted in Switzerland.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact EOSC Node Switzerland Connecting Swiss research to the European Open Science Cloud. EOSC-CH is Switzerland’s national entry point to the EOSC Federation. It connects Swiss data, services and infrastructures to Europe – and European resources to Swiss researchers. Not a new central infrastructure, but a coordinating layer over what already exists: institutions keep their autonomy, investments are reused. Coordinated by ETH Zurich, with SERI, the SNSF and swissuniversities. Open to all stakeholders through the monthly Swiss EOSC Forum. What EOSC-CH delivers EOSC-CH tackles four barriers: fragmented visibility, divergent interoperability practices, complex onboarding and limited cross-disciplinary connectivity. More Swiss resources in EOSC – FAIR-aligned data from text and audiovisual content to 3D data, library collections, biodata and long-term environmental records such as the World Glacier Monitoring Service. Seamless cross-node workflows – privacy-aware, secure computing across Swiss and European infrastructures, including CSCS and EuroHPC. Easy onboarding – clear pathways, harmonised metadata and shared registries for universities, research infrastructures, ERICs and public data providers. A bridge to Europe – trusted collaboration across legal, organisational and disciplinary borders, from a non-EU yet deeply connected research nation. Your way in One login – your institutional account via Switch edu-ID or MyAccessID – opens three platforms: Find – resources.eosc.ch: Swiss datasets, services, infrastructures and training in one searchable hub, with smart cross-disciplinary recommendations. Work – services.eosc.ch (coming soon): ready-made research workspaces such as Galaxy and Jupyter. Compute – hpc.eosc.ch (coming soon): high-performance computing and storage, including CSCS. Why it matters A Swiss EOSC Node is a strategic investment in research quality, digital sovereignty and resilience. It helps Switzerland: stay interoperable with European and global data ecosystems; share data securely, under Swiss and European law (FADP, GDPR); reduce duplication, so smaller institutions and the long tail of science gain access to services they could not build alone; remain a reliable partner in international science. Built with the community EOSC-CH was co-designed with the researchers, institutions and infrastructures it serves, through the SENPro prototype – in the Swiss tradition of subsidiarity and consensus. The SENPro Community Survey gathered input from Swiss researchers, data stewards and infrastructure providers across all disciplines. They asked for practical, researcher-oriented services, a federated approach building on existing Swiss and European services, clear legal and ethical guidance, and infrastructure hosted in Switzerland. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/about/eosc-federation/",
+      "selected_for": [
+        "2"
+      ],
+      "link_text": "EOSC Federation",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/about/eosc-federation/",
+      "title": "EOSC Federation – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "EOSC Federation A system of systems for Open Science in Europe. What is EOSC? The European Open Science Cloud is a Horizon Europe flagship and the Common European Data Space for Research and Innovation. It lets researchers find, access, share and reuse data and services across disciplines and borders – securely. A federation of Nodes EOSC Nodes are the entry points to the Federation. Each Node stays institutionally or nationally anchored while following shared standards. EOSC EU Node – the reference implementation, live since October 2024 National Nodes – entry points for a country’s institutions, such as EOSC-CH Thematic Nodes – for research communities, from biomedicine to Earth sciences Infrastructure Nodes – cross-cutting e-infrastructures Governance EOSC is steered by a tripartite governance: the European Commission, the EOSC Steering Board (Member States and associated countries – Switzerland is represented by SERI) and the EOSC Association (the research community). Milestones Oct 2024 – EOSC EU Node launched Mar 2025 – first-wave Nodes start building up Apr 2026 – 14 second-wave candidates invited, including Switzerland 8 Oct 2026 – Federation enters operations with 14 production-grade Nodes Switzerland’s place Switzerland joins as a second-wave national Node, alongside Croatia, Czechia, Latvia, North Macedonia, Slovenia, Sweden and Türkiye. EOSC-CH reuses European components instead of building parallel solutions – and brings high-value Swiss resources to researchers across Europe.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact EOSC Federation A system of systems for Open Science in Europe. What is EOSC? The European Open Science Cloud is a Horizon Europe flagship and the Common European Data Space for Research and Innovation. It lets researchers find, access, share and reuse data and services across disciplines and borders – securely. A federation of Nodes EOSC Nodes are the entry points to the Federation. Each Node stays institutionally or nationally anchored while following shared standards. EOSC EU Node – the reference implementation, live since October 2024 National Nodes – entry points for a country’s institutions, such as EOSC-CH Thematic Nodes – for research communities, from biomedicine to Earth sciences Infrastructure Nodes – cross-cutting e-infrastructures Governance EOSC is steered by a tripartite governance: the European Commission, the EOSC Steering Board (Member States and associated countries – Switzerland is represented by SERI) and the EOSC Association (the research community). Milestones Oct 2024 – EOSC EU Node launched Mar 2025 – first-wave Nodes start building up Apr 2026 – 14 second-wave candidates invited, including Switzerland 8 Oct 2026 – Federation enters operations with 14 production-grade Nodes Switzerland’s place Switzerland joins as a second-wave national Node, alongside Croatia, Czechia, Latvia, North Macedonia, Slovenia, Sweden and Türkiye. EOSC-CH reuses European components instead of building parallel solutions – and brings high-value Swiss resources to researchers across Europe. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/resource-catalogue/",
+      "selected_for": [
+        "5s"
+      ],
+      "link_text": "Resource catalogue",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/resource-catalogue/",
+      "title": "Resource catalogue – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "Resource catalogue This page is being prepared.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact Resource catalogue This page is being prepared. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/service-catalogue/",
+      "selected_for": [
+        "5s"
+      ],
+      "link_text": "Service catalogue",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/service-catalogue/",
+      "title": "Service catalogue – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "Service catalogue This page is being prepared.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact Service catalogue This page is being prepared. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/about/consortium/",
+      "selected_for": [
+        "2"
+      ],
+      "link_text": "Consortium",
+      "depth": 2,
+      "parent_url": "https://eosc.ch/user-access-policy/",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/about/consortium/",
+      "title": "Consortium – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "Consortium Built by Swiss institutions, for researchers in Switzerland and Europe. EOSC-CH is a bottom-up collaboration of the ETH Domain, universities, universities of applied sciences, research infrastructures and Switch, the national research and education network. Partners cover all five ESFRI science domains and contribute in-kind. Coordination ETH Zurich coordinates EOSC-CH and represents Switzerland in the EOSC Association. CSCS provides high-performance computing and data services. Partners Type Organisations ETH Domain ETH Zurich and CSCS, EPFL, PSI, Empa, Eawag Universities Basel, Geneva, Lausanne, Zurich, Fribourg, UniDistance Suisse Universities of applied sciences HES-SO, BFH National infrastructures and services Switch, SIB, FORS, DaSCH, BioMedIT, CHUV, Premotec European research infrastructure nodes CLARIN-CH, DARIAH-CH, ICOS-CH, ELIXIR Switzerland, CESSDA (FORS), SHARE National networks SRDSN, SSHOC-CH Policy and funding SERI, SNSF, swissuniversities Team Role Name Coordinator Prof. Dr. [removed________], ETH Zurich / CSCS Operations Officer Dr. [removed___], Premotec Cybersecurity Officer [removed____], Switch Legal Officer [removed_______], SIB Communications Officers Dr. [removed______], UZH; [removed_____], UniDistance Suisse Dataspace Expert Prof. Dr. [removed_______], BFH National framework EOSC-CH builds on the National Open Research Data Strategy (Action Plan 2022–2028), the National Open Access Strategy and SERI’s Strategic White Paper on a Swiss EOSC Node (2026). Analyses by the National ORD Strategy Council show a landscape that is still fragmented but holds strong potential for coordination – the gap EOSC-CH is designed to close. The ETH Domain ORD Programme and the Swiss Science Council’s 2026 recommendations on digital and AI infrastructure reinforce the case for interoperable, trusted data infrastructures. Since January 2025, Switzerland’s association to Horizon Europe allows full participation in EOSC, and a flexible, phased approach prepares the Node for the next EU Framework Programme (2028–2034). Contribute to EOSC-CH As EOSC-CH prepares to onboard resources and services into the EOSC Federation, community participation matters more than ever. Swiss higher education institutions, research infrastructures, service providers, data platforms and disciplinary communities all have a role in shaping a node that reflects Switzerland’s strengths and serves its researchers, and in making their own services visible to researchers across Europe. Does your institution offer research services, datasets, expertise, training or innovative use cases? Tell us about them through our online form, and we will get back to you to discuss the details.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact Consortium Built by Swiss institutions, for researchers in Switzerland and Europe. EOSC-CH is a bottom-up collaboration of the ETH Domain, universities, universities of applied sciences, research infrastructures and Switch, the national research and education network. Partners cover all five ESFRI science domains and contribute in-kind. Coordination ETH Zurich coordinates EOSC-CH and represents Switzerland in the EOSC Association. CSCS provides high-performance computing and data services. Partners Type Organisations ETH Domain ETH Zurich and CSCS, EPFL, PSI, Empa, Eawag Universities Basel, Geneva, Lausanne, Zurich, Fribourg, UniDistance Suisse Universities of applied sciences HES-SO, BFH National infrastructures and services Switch, SIB, FORS, DaSCH, BioMedIT, CHUV, Premotec European research infrastructure nodes CLARIN-CH, DARIAH-CH, ICOS-CH, ELIXIR Switzerland, CESSDA (FORS), SHARE National networks SRDSN, SSHOC-CH Policy and funding SERI, SNSF, swissuniversities Team Role Name Coordinator Prof. Dr. [removed________], ETH Zurich / CSCS Operations Officer Dr. [removed___], Premotec Cybersecurity Officer [removed____], Switch Legal Officer [removed_______], SIB Communications Officers Dr. [removed______], UZH; [removed_____], UniDistance Suisse Dataspace Expert Prof. Dr. [removed_______], BFH National framework EOSC-CH builds on the National Open Research Data Strategy (Action Plan 2022–2028), the National Open Access Strategy and SERI’s Strategic White Paper on a Swiss EOSC Node (2026). Analyses by the National ORD Strategy Council show a landscape that is still fragmented but holds strong potential for coordination – the gap EOSC-CH is designed to close. The ETH Domain ORD Programme and the Swiss Science Council’s 2026 recommendations on digital and AI infrastructure reinforce the case for interoperable, trusted data infrastructures. Since January 2025, Switzerland’s association to Horizon Europe allows full participation in EOSC, and a flexible, phased approach prepares the Node for the next EU Framework Programme (2028–2034). Contribute to EOSC-CH As EOSC-CH prepares to onboard resources and services into the EOSC Federation, community participation matters more than ever. Swiss higher education institutions, research infrastructures, service providers, data platforms and disciplinary communities all have a role in shaping a node that reflects Switzerland’s strengths and serves its researchers, and in making their own services visible to researchers across Europe. Does your institution offer research services, datasets, expertise, training or innovative use cases? Tell us about them through our online form, and we will get back to you to discuss the details. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.ch/about/eosc-ch-charter/",
+      "selected_for": [
+        "2"
+      ],
+      "link_text": "EOSC-CH Charter",
+      "depth": 2,
+      "parent_url": "https://eosc.ch/contact/",
+      "http_status": 200,
+      "final_url": "https://eosc.ch/about/eosc-ch-charter/",
+      "title": "EOSC-CH Charter – EOSC-CH",
+      "lang_attr": "en-GB",
+      "main_text": "EOSC-CH Charter Our roadmap into the EOSC Federation. The EOSC-CH Project Charter sets out how Switzerland builds, operates and federates its national Node over 24 months. It was submitted to the EOSC Tripartite Governance on 30 October 2026, after Switzerland was selected as a second-wave Candidate Node. Our value proposition EOSC-CH turns Swiss research resources into a coherent, interoperable and trustworthy part of the European Knowledge Commons. 1. Expanding the EOSC catalogue Onboards FAIR-aligned Swiss resources through an EOSC-ready Hub and Platform. Adds the disciplinary breadth of SRDSN, CLARIN, DARIAH, CESSDA and ICOS – from text and audiovisual content to 3D data and library collections. Federates long-term environmental data: World Glacier Monitoring Service, Empa’s ICOS Cities Zurich pilot, Eawag’s Datalakes. 2. Seamless cross-node workflows Privacy-aware, multisite computing with secure orchestration. A Swiss service catalogue interoperable with EuroHPC and the wider Federation. Reuse, not reinvention – proven capabilities from EOSC-CONNECT and EOSC Mesh, no parallel national solutions. 3. Onboarding more Swiss repositories Harmonises metadata from specialised schemas into EOSC-compatible catalogues (resources.eosc.ch). Flexible set-up: capabilities deployed locally, integrated from partners or consumed from other Nodes. Lowers the barrier for providers to reach production readiness (TRL 7+). 4. European integration and science diplomacy Connects Swiss communities, services and infrastructures with the EOSC Federation. Shows how trusted, secure collaboration works across legal, organisational and disciplinary borders. Supports Horizon Europe’s global engagement goals, from a non-EU yet deeply connected research nation. Six use cases Use case Partners 1. Federated multidisciplinary training material PSI, SIB 2. Reconstructing human history ETH Zurich, DaSCH, Universities of Basel, Geneva, Lausanne, SIB, Switch 3. Sensitive data in Trusted Research Environments SIB, FORS, CHUV, ETH Zurich, Universities of Basel, Lausanne, Zurich 4. Materials science: from data to FAIR publication PSI, Empa, ETH Zurich, UZH 5. Drug discovery and biodiversity SIB, HES-SO, University of Basel 6. Reproducible cross-node data analysis Premotec, ETH Zurich Run with first- and second-wave Nodes such as Life Science Connect, PaNOSC, Data Terra, CERN, EBRAINS and METROFOOD-RI. Our commitments Federated login – EOSC AAI via Switch edu-ID, eduGAIN, MyAccessID Catalogues – Swiss resources visible in the EOSC EU Node catalogue Interoperability – full alignment with the EOSC Interoperability Framework Service management – helpdesk, monitoring, accounting Security – information security management and a dedicated CSIRT Data protection – Swiss FADP and, where applicable, EU GDPR Our principles Open and reusable solutions, no vendor lock-in, modular opt-in participation, and full compliance with Swiss law. Timeline Months 1–7 – Align: governance, International Sounding Board, first Hub and Platform live. Months 8–18 – Implement: expand the Hub and Platform, onboarding pathways, tests with partner Nodes. Months 19–24 – Federate: mature governance, hardened services, business model, Node readiness.",
+      "full_text": "About EOSC Node Switzerland EOSC Federation Consortium EOSC-CH Charter Catalogues Resource catalogue Service catalogue Community Self-assessment Newsletter Projects News Contact EOSC-CH Charter Our roadmap into the EOSC Federation. The EOSC-CH Project Charter sets out how Switzerland builds, operates and federates its national Node over 24 months. It was submitted to the EOSC Tripartite Governance on 30 October 2026, after Switzerland was selected as a second-wave Candidate Node. Our value proposition EOSC-CH turns Swiss research resources into a coherent, interoperable and trustworthy part of the European Knowledge Commons. 1. Expanding the EOSC catalogue Onboards FAIR-aligned Swiss resources through an EOSC-ready Hub and Platform. Adds the disciplinary breadth of SRDSN, CLARIN, DARIAH, CESSDA and ICOS – from text and audiovisual content to 3D data and library collections. Federates long-term environmental data: World Glacier Monitoring Service, Empa’s ICOS Cities Zurich pilot, Eawag’s Datalakes. 2. Seamless cross-node workflows Privacy-aware, multisite computing with secure orchestration. A Swiss service catalogue interoperable with EuroHPC and the wider Federation. Reuse, not reinvention – proven capabilities from EOSC-CONNECT and EOSC Mesh, no parallel national solutions. 3. Onboarding more Swiss repositories Harmonises metadata from specialised schemas into EOSC-compatible catalogues (resources.eosc.ch). Flexible set-up: capabilities deployed locally, integrated from partners or consumed from other Nodes. Lowers the barrier for providers to reach production readiness (TRL 7+). 4. European integration and science diplomacy Connects Swiss communities, services and infrastructures with the EOSC Federation. Shows how trusted, secure collaboration works across legal, organisational and disciplinary borders. Supports Horizon Europe’s global engagement goals, from a non-EU yet deeply connected research nation. Six use cases Use case Partners 1. Federated multidisciplinary training material PSI, SIB 2. Reconstructing human history ETH Zurich, DaSCH, Universities of Basel, Geneva, Lausanne, SIB, Switch 3. Sensitive data in Trusted Research Environments SIB, FORS, CHUV, ETH Zurich, Universities of Basel, Lausanne, Zurich 4. Materials science: from data to FAIR publication PSI, Empa, ETH Zurich, UZH 5. Drug discovery and biodiversity SIB, HES-SO, University of Basel 6. Reproducible cross-node data analysis Premotec, ETH Zurich Run with first- and second-wave Nodes such as Life Science Connect, PaNOSC, Data Terra, CERN, EBRAINS and METROFOOD-RI. Our commitments Federated login – EOSC AAI via Switch edu-ID, eduGAIN, MyAccessID Catalogues – Swiss resources visible in the EOSC EU Node catalogue Interoperability – full alignment with the EOSC Interoperability Framework Service management – helpdesk, monitoring, accounting Security – information security management and a dedicated CSIRT Data protection – Swiss FADP and, where applicable, EU GDPR Our principles Open and reusable solutions, no vendor lock-in, modular opt-in participation, and full compliance with Swiss law. Timeline Months 1–7 – Align: governance, International Sounding Board, first Hub and Platform live. Months 8–18 – Implement: expand the Hub and Platform, onboarding pathways, tests with partner Nodes. Months 19–24 – Federate: mature governance, hardened services, business model, Node readiness. © 2026 EOSC-CH Privacy policy User access policy",
+      "links": [
+        {
+          "href": "https://eosc.ch/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/",
+          "text": "EOSC Node Switzerland",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-federation/",
+          "text": "EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/consortium/",
+          "text": "Consortium",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/about/eosc-ch-charter/",
+          "text": "EOSC-CH Charter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/resource-catalogue/",
+          "text": "Resource catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/service-catalogue/",
+          "text": "Service catalogue",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/self-assessment/",
+          "text": "Self-assessment",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/newsletter/",
+          "text": "Newsletter",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/projects/",
+          "text": "Projects",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/contact/",
+          "text": "Contact",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/privacy-policy/",
+          "text": "Privacy policy",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.ch/user-access-policy/",
+          "text": "User access policy",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    }
+  ],
+  "children_skipped": [
+    "https://eosc.ch/about/consortium/ (cap for point 2)",
+    "https://eosc.ch/about/eosc-ch-charter/ (cap for point 2)",
+    "https://eosc.ch/user-access-policy/ (already fetched at depth 1)",
+    "https://eosc.ch/contact/ (already fetched at depth 1)",
+    "https://eosc.ch/about/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-federation/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-ch-charter/ (depth 2 cap for point 2)",
+    "https://eosc.ch/user-access-policy/ (already fetched at depth 1)",
+    "https://eosc.ch/contact/ (already fetched at depth 1)",
+    "https://eosc.ch/about/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-federation/ (already fetched at depth 1)",
+    "https://eosc.ch/about/consortium/ (already fetched at depth 1)",
+    "https://eosc.ch/user-access-policy/ (already fetched at depth 1)",
+    "https://eosc.ch/contact/ (already fetched at depth 1)",
+    "https://eosc.ch/about/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-federation/ (already fetched at depth 1)",
+    "https://eosc.ch/about/consortium/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-ch-charter/ (already fetched at depth 1)",
+    "https://eosc.ch/user-access-policy/ (already fetched at depth 1)",
+    "https://eosc.ch/contact/ (already fetched at depth 1)",
+    "https://eosc.ch/about/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-federation/ (already fetched at depth 1)",
+    "https://eosc.ch/about/consortium/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-ch-charter/ (already fetched at depth 1)",
+    "https://eosc.ch/user-access-policy/ (already fetched at depth 1)",
+    "https://eosc.ch/contact/ (already fetched at depth 1)",
+    "https://eosc.ch/about/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-federation/ (already fetched at depth 1)",
+    "https://eosc.ch/about/consortium/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-ch-charter/ (already fetched at depth 1)",
+    "https://eosc.ch/user-access-policy/ (already fetched at depth 1)",
+    "https://eosc.ch/contact/ (already fetched at depth 1)",
+    "https://eosc.ch/about/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-federation/ (already fetched at depth 1)",
+    "https://eosc.ch/about/consortium/ (already fetched at depth 1)",
+    "https://eosc.ch/about/eosc-ch-charter/ (already fetched at depth 1)"
+  ],
+  "crawl_note": "depth 2: 18 link(s) on the landing page, 6 followed because they matched a checklist point, 2 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 2 page(s); fetch budget: 39 of 60 used",
+  "scripted_links": [],
+  "frames": []
+}

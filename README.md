@@ -42,31 +42,53 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 
 ## What it found
 
-> **The published report is run `web-50`, collected at `--depth 2`, and it has
-> not been reviewed yet.** It was collected on 10 December 2026 between 18:23 and
-> 18:40 CET by the GitHub workflow ([run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`), from all
-> **nineteen** configured nodes, under the **re-issued checklist v3.2**, with the
-> nineteen-name approved list (SHA-256 `54f8515f…`). At depth 2 the tally is
-> **94 PASS, 3 FAIL, 73 review, 20 FIREWALL, 0 ERROR** (93 / 3 / 74 / 20 / 0 at
-> depth 1). 129 page requests (19 + 76 + 34).
+> **The published report is run `web-51`, collected at `--depth 2`, and it has
+> not been reviewed yet.** It was collected on 17 December 2026 between 19:14 and
+> 19:26 CET by the GitHub workflow ([run 50123453524](https://github.com/marioreale/eosc-basic-compliance/actions/runs/50123453524), commit `80f19f8`), from all
+> **twenty** configured nodes, under the **re-issued checklist v3.2**, with the
+> twenty-name approved list (SHA-256 `8e6e0cdc…`). At depth 2 the tally is
+> **102 PASS, 6 FAIL, 82 review, 10 FIREWALL, 0 ERROR** (101 / 6 / 83 / 10 / 0 at
+> depth 1). 143 page requests (20 + 84 + 39; budget 39 of 60).
 >
-> **ENVRI was added on 10 December 2026** (`envri`, landing page
-> `https://envri-hub.envri.eu/pages/envri-node-entry-point/`, approved name
-> "EOSC Node | ENVRI", EOSC page `eosc-node-envri`, commit `f3621eb`), and
-> `web-50` is its first run: **6 PASS** (1, 4, 5b, 5c, 6, 7) and **4 review**
-> (1R, 2, 3, 5a). Its page writes the approved name, so twelve nodes now match
-> one (eleven in `web-49`). In the workflow ENVRI's collection hit the 300 s
-> per-node limit (its ten cells came back ERROR), so it was collected again on
-> its own at 18:39 CET with `run --update-results-for-node envri --depth 2
-> --node-timeout 600`, outside the workflow, and the report was then rebuilt
-> offline from the complete evidence with `assess --run web-50`, so it carries
-> no updated-row banner. The rebuild gave the same verdicts, messages and
-> evidence as the row update.
+> **EOSC Node Switzerland was added on 17 December 2026** (`eosc-ch`, landing
+> page `https://eosc.ch/`, approved name "EOSC Node | Switzerland", EOSC page
+> `eosc-node-switzerland`, commit `80f19f8`), and `web-51` is its first run:
+> **2 PASS** (1, 7), **1 FAIL** (4) and **7 review** (1R, 2, 3, 5a, 5b, 5c, 6),
+> the same at both depths. Point 4 fails because the landing page links nowhere
+> on eosc.eu, although its dedicated page exists there. Its "User access policy"
+> page reads only "This page is being prepared." (47 characters), so 5c is
+> review; 5b is review because the page links that UAP but no AUP, and v3.2 allows
+> one document for both; its contact page gives a mailbox but names no helpdesk,
+> so 6 is review. Its page writes "EOSC Node Switzerland", which matches its
+> approved name.
 >
-> **Nothing changed for the other eighteen nodes against `web-49`**: every
-> verdict and every message is the same at both depths. The three FAILs are
-> still Germany 5b, 5c and 6, and Latvia and GÉANT are still
-> <img src="results/firewall-icon.png" alt="" height="16"> FIREWALL.
+> **What changed against `web-50`**, the same at both depths:
+>
+> - **EOSC Node Latvia was served for the first time** (`https://eosc.lv/en/`,
+>   HTTP 200). In every published run since it was added, `web-36` to `web-50`,
+>   it had answered with the Cloudflare challenge (HTTP 403) and was
+>   <img src="results/firewall-icon.png" alt="" height="16"> FIREWALL. Its ten cells are now **4 PASS** (1, 4, 6, 7), **4 review**
+>   (1R, 2, 3, 5a) and **2 FAIL** (5b, 5c: no pointer to an AUP or a UAP on the
+>   landing page or on the two pages it links to that the tool read). Its page
+>   writes "EOSC Node Latvia", which matches its approved name.
+> - **BBMRI-ERIC 5c, review to PASS**: a page linked from its landing page
+>   ("Find Services") links BBMRI-ERIC's policy for access to and sharing of
+>   biological samples and data, which was fetched and read as a User Access Policy.
+> - **Scholarly Commons 6, review to PASS**: its landing page now links "Helpdesk".
+> - **GÉANT is still <img src="results/firewall-icon.png" alt="" height="16"> FIREWALL** (HTTP 403, Cloudflare); its
+>   ten cells are the only FIREWALL cells left.
+>
+> Every other verdict and message is as in `web-50`. The six FAILs are Germany
+> 5b, 5c and 6, Latvia 5b and 5c, and Switzerland 4. Fourteen nodes now match an
+> approved name (twelve in `web-50`): Latvia and Switzerland are the two new ones.
+>
+> Run `web-50` (10 December 2026, [run 48602913128](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48602913128), commit `f3621eb`,
+> nineteen nodes: 94 / 3 / 73 / 20 FIREWALL / 0 ERROR) was the first with ENVRI,
+> added that day: 6 PASS (1, 4, 5b, 5c, 6, 7) and 4 review (1R, 2, 3, 5a). ENVRI
+> hit the workflow's 300 s per-node limit, so it was collected again on its own
+> with `run --update-results-for-node envri --depth 2 --node-timeout 600` and the
+> report rebuilt offline with `assess --run web-50`. The other eighteen nodes were
+> as in `web-49`.
 >
 > Run `web-49` (8 December 2026, [run 48004641644](https://github.com/marioreale/eosc-basic-compliance/actions/runs/48004641644), commit `d6cce27`,
 > eighteen nodes: 88 / 3 / 69 / 20 FIREWALL / 0 ERROR) had no change against
@@ -324,10 +346,10 @@ The Markdown is the source, so if the two differ, the Markdown is current.
 > nodes that failed 5b and 5c under the first copy: CERN now passes both, and
 > Data Terra fails both after its services pages were read; PaNOSC is review.
 
-All nineteen configured nodes were fetched on 10 December 2026 at `--depth 2`
-(129 page requests: 19 landing pages, 76 direct links, 34 second-hop pages;
-ENVRI collected again on its own after the workflow's 300 s per-node limit) and
-assessed against the official unscoped names list, now nineteen names. None was skipped. Names that the automatic masking does not cover were removed by hand with same-length placeholders: CERN's quotation attribution (text and screenshot), EGI's coordinator (text and link address), a person quoted on a Czechia news page, about thirty staff, board and news-author names on BBMRI-ERIC's and EGI's pages, and on BBMRI-ERIC's `dev3.` pages (`web-25`) its Director General, its advisory board, its Stakeholder Forum chair, its head of public affairs and its finance and project staff, about 120 names on GÉANT's executive team, governance and membership pages in `web-16`, `web-22` and again in `web-34` (including names cut short in link labels; GÉANT's page was not served in `web-23` to `web-33`, `web-35` to `web-44` and `web-46` to `web-50`), two staff names in a news item on EUDAT's new page, an image credit on Data Terra's new page, the people named in the captions of historical public-domain photos on Poland's page (`web-27`), on EBRAINS-RI's pages (`web-28`) its CEO, a section head, its press contact, the authors of three testimonials and two people in news items and image captions, the coordinator named in a video title in Life Sciences Connect's screenshot (`web-28`), the author credited in the document log of BBMRI-ERIC's Acceptable Use Policy and a person interviewed in an EBRAINS-RI news item (`web-31`; the same in `web-33` and `web-34`, where Germany's page carries no personal data; in `web-35` also a professor named in an EBRAINS-RI news item and the surname of BBMRI-ERIC's head of public affairs, next to a masked contact line; in `web-36` and `web-37` the same names again, and the pages of Latvia and Scholarly Commons carry no personal data; in `web-38` the same names again where the pages still carry them, and the coordinator named on METROFOOD-RI's page, also next to her initials; in `web-39`, `web-40`, `web-42`, `web-43` and `web-44` the same names again, and Scholarly Commons' new cookie table names no person; Life Sciences Connect's new page has no video title, so its screenshot needs no mask; in `web-44` also six staff names on Life Sciences Connect's About page, now reached by a click, and the dataset author lists and one author named in a description on EOSC Poland's software search page, now read in full; in `web-45` the same names again, the board and delegate names on GÉANT's governance and membership pages, served again (including a name cut short in a link label), twenty more dataset author lists on EOSC Poland's software search page, a person honoured in a species description there and the authors of its species name, while Scholarly Commons' embedded frames, now read, name no person; in `web-47` the same names again where the pages still carry them, none of GÉANT's, as its page was not served, and EOSC Poland's software search page now lists only the nine CESSDA author lists already masked in `web-45`, not the twenty Gdańsk ones or the species description; one new name, the author of a news item on EGI's page, masked with an eight-character placeholder, `[remove]`, to keep the length), and the author lists of publication citations on Czechia's, EOSC DTO's and PaNOSC's pages. Masking changed no verdict, message or evidence line. `web-48` carries the `web-47` placeholders over (143 replacements); its new text names no one not already masked. `web-49` and `web-50` carry the placeholders over in the same way, with the same counts in every file; in `web-50` the credits on ENVRI's page, which name four people, were masked the same way.
+All twenty configured nodes were fetched on 17 December 2026 at `--depth 2`
+(143 page requests: 20 landing pages, 84 direct links, 39 second-hop pages; the
+shared fetch budget reached 39 of 60) and
+assessed against the official unscoped names list, now twenty names. None was skipped. Names that the automatic masking does not cover were removed by hand with same-length placeholders: CERN's quotation attribution (text and screenshot), EGI's coordinator (text and link address), a person quoted on a Czechia news page, about thirty staff, board and news-author names on BBMRI-ERIC's and EGI's pages, and on BBMRI-ERIC's `dev3.` pages (`web-25`) its Director General, its advisory board, its Stakeholder Forum chair, its head of public affairs and its finance and project staff, about 120 names on GÉANT's executive team, governance and membership pages in `web-16`, `web-22` and again in `web-34` (including names cut short in link labels; GÉANT's page was not served in `web-23` to `web-33`, `web-35` to `web-44` and `web-46` to `web-51`), two staff names in a news item on EUDAT's new page, an image credit on Data Terra's new page, the people named in the captions of historical public-domain photos on Poland's page (`web-27`), on EBRAINS-RI's pages (`web-28`) its CEO, a section head, its press contact, the authors of three testimonials and two people in news items and image captions, the coordinator named in a video title in Life Sciences Connect's screenshot (`web-28`), the author credited in the document log of BBMRI-ERIC's Acceptable Use Policy and a person interviewed in an EBRAINS-RI news item (`web-31`; the same in `web-33` and `web-34`, where Germany's page carries no personal data; in `web-35` also a professor named in an EBRAINS-RI news item and the surname of BBMRI-ERIC's head of public affairs, next to a masked contact line; in `web-36` and `web-37` the same names again, and the pages of Latvia and Scholarly Commons carry no personal data; in `web-38` the same names again where the pages still carry them, and the coordinator named on METROFOOD-RI's page, also next to her initials; in `web-39`, `web-40`, `web-42`, `web-43` and `web-44` the same names again, and Scholarly Commons' new cookie table names no person; Life Sciences Connect's new page has no video title, so its screenshot needs no mask; in `web-44` also six staff names on Life Sciences Connect's About page, now reached by a click, and the dataset author lists and one author named in a description on EOSC Poland's software search page, now read in full; in `web-45` the same names again, the board and delegate names on GÉANT's governance and membership pages, served again (including a name cut short in a link label), twenty more dataset author lists on EOSC Poland's software search page, a person honoured in a species description there and the authors of its species name, while Scholarly Commons' embedded frames, now read, name no person; in `web-47` the same names again where the pages still carry them, none of GÉANT's, as its page was not served, and EOSC Poland's software search page now lists only the nine CESSDA author lists already masked in `web-45`, not the twenty Gdańsk ones or the species description; one new name, the author of a news item on EGI's page, masked with an eight-character placeholder, `[remove]`, to keep the length), and the author lists of publication citations on Czechia's, EOSC DTO's and PaNOSC's pages. Masking changed no verdict, message or evidence line. `web-48` carries the `web-47` placeholders over (143 replacements); its new text names no one not already masked. `web-49` and `web-50` carry the placeholders over in the same way, with the same counts in every file; in `web-50` the credits on ENVRI's page, which name four people, were masked the same way. `web-51` carries them over in the same way (174 placeholders); EOSC Poland's software search page again lists the twenty Gdańsk author lists and the species description first masked in `web-45`, which take their `web-45` placeholders again, and Life Sciences Connect's coordinator is named once more, in a new quotation. Two pages were masked by hand for the first time: the team table on Switzerland's Consortium page (seven names: coordinator, operations, cybersecurity, legal, communications and dataspace roles; 14 replacements) and, on Latvia's pages, served for the first time, the WordPress author handle that carries a person's first name (8 replacements); the other author handle, an admin account, was left. Masking the handle changed one evidence line (Latvia, point 2, the opening text of its About page) and no verdict or message. In all, 196 placeholders in fourteen evidence files. CERN's attribution strip was copied from the published screenshot again; the new screenshots of Switzerland and Latvia and the other changed ones show no personal name.
 
 The per-node results are **not reproduced here**. The full matrix, with the
 evidence behind every verdict, is in the report linked above:

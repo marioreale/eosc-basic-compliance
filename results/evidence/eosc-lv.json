@@ -2,69 +2,1242 @@
   "node_id": "eosc-lv",
   "node_name": "EOSC Node Latvia",
   "requested_url": "https://eosc.lv/en/",
-  "fetched_at": "2026-12-10T17:31:57+00:00",
+  "fetched_at": "2026-12-17T18:24:13+00:00",
   "final_url": "https://eosc.lv/en/",
-  "http_status": 403,
-  "redirect_chain": [
-    "https://eosc.lv/en/"
-  ],
+  "http_status": 200,
+  "redirect_chain": [],
   "robots_allowed": true,
-  "robots_note": "no robots.txt (HTTP 403); nothing disallowed",
-  "title": "Just a moment...",
-  "lang_attr": "en-us",
-  "main_text": "eosc.lv Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Verification successful. Waiting for eosc.lv to respond",
-  "full_text": "eosc.lv Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Verification successful. Waiting for eosc.lv to respond Ray ID: a67dfc74d8b0c787 Performance and Security by Cloudflare Privacy",
+  "robots_note": "robots.txt consulted",
+  "title": "EOSC Node Latvia",
+  "lang_attr": "en-US",
+  "main_text": "EOSC Latvian Node eoscWPmegAdmin 2026-12-11T14:07:09+03:00 Digitalization of research activities and participation in the European Open Science Cloud EOSC Node Latvia connects Latvian research data, digital services and research infrastructures with the EOSC Federation. It serves researchers, research institutions and other research support organisations in Latvia and across Europe, facilitating the discovery, access, use and sharing of research resources while promoting open science, collaboration and FAIR principles. EOSC Node Latvia is operated by the Higher Education and Science Information Technology Shared Service Centre. News Digitalization of research activities and participation in the European Open Science Cloud News OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 1 2 Next Load More Posts OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 1 2 Next Load More Posts About Us EOSC Node Latvia connects Latvian research data, digital services, and infrastructures with the EOSC Federation. It helps researchers find, use, and share research resources in Latvia and Europe, while promoting open science, collaboration, and the implementation of FAIR principles. Services Services that work together EOSC Node Latvia brings together research data repositories, data exchange solutions, and support services. Some of these are already available, while others are being developed and gradually connected to the EOSC Federation. Services requiring authentication can be accessed using your institution’s user account. DATA SOURCE DataverseLV Latvian national research data repository for publishing, preserving, and citing datasets DataverseLV DATA SOURCE RSU Dataverse Riga Stradiņš University institutional research data repository RSU Dataverse DATA SOURCE FileSender Secure large file transfer for researchers and scientific institutions Demo FileSender DATA SOURCE File Sync & Share Nextcloud service maintained in Latvia for secure file storage, synchronization, and collaborative use for research project participants Demo Nextcloud RESOURCES IN ONE PLACE EOSC Resource Catalog A unified place for finding Latvian research data, digital services, and other research resources Under Development Competencies EOSC Competence Centre Consultations, training, methodological and technical support for using EOSC services, research data management, and implementing FAIR principles and open science Under Development Data Processing Interactive Notebooks Environment for analyzing and visualizing research data and creating reproducible workflows using integrated computing and data storage resources Under Development SENSITIVE DATA Sensitive Data Processing Environment Platform for secure access to sensitive research data and its processing in a unified environment Under Development Services Services that work together EOSC Node Latvia brings together research data repositories, data exchange solutions, and support services. Some of these are already available, while others are being developed and gradually connected to the EOSC Federation. Services requiring authentication can be accessed using your institution’s user account. DATA SOURCE RSU Dataverse Riga Stradiņš University institutional research data repository RSU Dataverse DATA SOURCE DataverseLV Latvian national research data repository for publishing, preserving, and citing datasets DataverseLV DATA SOURCE FileSender Secure large file transfer for researchers and scientific institutions Demo FileSender DATA SOURCE File Sync & Share Nextcloud service maintained in Latvia for secure file storage, synchronization, and collaborative use for research project participants Demo Nextcloud RESOURCES IN ONE PLACE EOSC Resource Catalog A unified place for finding Latvian research data, digital services, and other research resources Under Development Competencies EOSC Competence Centre Consultations, training, methodological and technical support for using EOSC services, research data management, and implementing FAIR principles and open science Under Development Data Processing Interactive Notebooks Environment for analyzing and visualizing research data and creating reproducible workflows using integrated computing and data storage resources Under Development SENSITIVE DATA Sensitive Data Processing Environment Platform for secure access to sensitive research data and its processing in a unified environment Under Development Stay Informed Subscribe to News I agree to receive news Submit Stay Informed Subscribe to News I agree to receive news Submit CONTACTS Contact Us Use the form to ask a question to the EOSC Node Latvia team. info@eosc.lv +371 XXXXXX Helpdesk: support@eosc.lv Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields CONTACTS Contact Us Use the form to ask a question to the EOSC Node Latvia team. info@eosc.lv +371 XXXXXX Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields",
+  "full_text": "Skip to content Toggle Navigation About the project News Latvian Toggle Navigation News About the project Latvian EOSC Latvian Node eoscWPmegAdmin 2026-12-11T14:07:09+03:00 Digitalization of research activities and participation in the European Open Science Cloud EOSC Node Latvia connects Latvian research data, digital services and research infrastructures with the EOSC Federation. It serves researchers, research institutions and other research support organisations in Latvia and across Europe, facilitating the discovery, access, use and sharing of research resources while promoting open science, collaboration and FAIR principles. EOSC Node Latvia is operated by the Higher Education and Science Information Technology Shared Service Centre. News Digitalization of research activities and participation in the European Open Science Cloud News OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 1 2 Next Load More Posts OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 1 2 Next Load More Posts About Us EOSC Node Latvia connects Latvian research data, digital services, and infrastructures with the EOSC Federation. It helps researchers find, use, and share research resources in Latvia and Europe, while promoting open science, collaboration, and the implementation of FAIR principles. Services Services that work together EOSC Node Latvia brings together research data repositories, data exchange solutions, and support services. Some of these are already available, while others are being developed and gradually connected to the EOSC Federation. Services requiring authentication can be accessed using your institution’s user account. DATA SOURCE DataverseLV Latvian national research data repository for publishing, preserving, and citing datasets DataverseLV DATA SOURCE RSU Dataverse Riga Stradiņš University institutional research data repository RSU Dataverse DATA SOURCE FileSender Secure large file transfer for researchers and scientific institutions Demo FileSender DATA SOURCE File Sync & Share Nextcloud service maintained in Latvia for secure file storage, synchronization, and collaborative use for research project participants Demo Nextcloud RESOURCES IN ONE PLACE EOSC Resource Catalog A unified place for finding Latvian research data, digital services, and other research resources Under Development Competencies EOSC Competence Centre Consultations, training, methodological and technical support for using EOSC services, research data management, and implementing FAIR principles and open science Under Development Data Processing Interactive Notebooks Environment for analyzing and visualizing research data and creating reproducible workflows using integrated computing and data storage resources Under Development SENSITIVE DATA Sensitive Data Processing Environment Platform for secure access to sensitive research data and its processing in a unified environment Under Development Services Services that work together EOSC Node Latvia brings together research data repositories, data exchange solutions, and support services. Some of these are already available, while others are being developed and gradually connected to the EOSC Federation. Services requiring authentication can be accessed using your institution’s user account. DATA SOURCE RSU Dataverse Riga Stradiņš University institutional research data repository RSU Dataverse DATA SOURCE DataverseLV Latvian national research data repository for publishing, preserving, and citing datasets DataverseLV DATA SOURCE FileSender Secure large file transfer for researchers and scientific institutions Demo FileSender DATA SOURCE File Sync & Share Nextcloud service maintained in Latvia for secure file storage, synchronization, and collaborative use for research project participants Demo Nextcloud RESOURCES IN ONE PLACE EOSC Resource Catalog A unified place for finding Latvian research data, digital services, and other research resources Under Development Competencies EOSC Competence Centre Consultations, training, methodological and technical support for using EOSC services, research data management, and implementing FAIR principles and open science Under Development Data Processing Interactive Notebooks Environment for analyzing and visualizing research data and creating reproducible workflows using integrated computing and data storage resources Under Development SENSITIVE DATA Sensitive Data Processing Environment Platform for secure access to sensitive research data and its processing in a unified environment Under Development Stay Informed Subscribe to News I agree to receive news Submit Stay Informed Subscribe to News I agree to receive news Submit CONTACTS Contact Us Use the form to ask a question to the EOSC Node Latvia team. info@eosc.lv +371 XXXXXX Helpdesk: support@eosc.lv Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields CONTACTS Contact Us Use the form to ask a question to the EOSC Node Latvia team. info@eosc.lv +371 XXXXXX Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields The project No. 1.1.1.6/1/25/I/001 “Digitalization of Scientific Activities and Participation in the European Open Science Cloud” is co-funded by the European Regional Development Fund (ERDF) and the national budget. Project Agreement Cabinet Regulations More on the contribution of Latvia to the EOSC Federation Project No. 1.1.1.6/1/25/I/001 Status In progress Period 01.01.2026. – 11.30.2029. Total Funding 16,742,224 EUR ERDF 14,230,890 EUR National budget 2,511,334 EUR Services Website developed within the framework of project No. 1.1.1.6/1/25/I/001 | 2026 VPC The project “Digitalization of Scientific Activities and Participation in the European Open Science Cloud” No. 1.1.1.6/1/25/I/001 is funded by the European Union Recovery Fund and the financial support of the Latvian state. Project Agreement Cabinet Regulations More on the contribution of Latvia to the EOSC Federation Project No. 1.1.1.6/1/25/I/001 Status In progress Period 01.01.2026 – 11.30.2029 Total Funding 16,742,224 EUR ERDF 14,230,890 EUR State budget 2,511,334 EUR Services Website developed within the framework of project No. 1.1.1.6/1/25/I/001 | 2026 VPC Page load link Go to Top",
   "links": [
     {
-      "href": "https://www.cloudflare.com?utm_source=challenge&utm_campaign=m",
-      "text": "Cloudflare",
+      "href": "https://eosc.lv/en/",
+      "text": "EOSC Node Latvia logo.",
       "visible": true
     },
     {
-      "href": "https://www.cloudflare.com/privacypolicy/",
-      "text": "Privacy",
+      "href": "https://eosc.lv/en/par-projektu/",
+      "text": "About the project",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/news/",
+      "text": "News",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/",
+      "text": "Latvian",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/",
+      "text": "EOSC Node Latvia logo.",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/news/",
+      "text": "News",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/par-projektu/",
+      "text": "About the project",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/",
+      "text": "Latvian",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/author/eoscwpmegadmin/",
+      "text": "eoscWPmegAdmin",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/news/",
+      "text": "News",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/news/",
+      "text": "News",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "text": "Group photo of participants in an international research security seminar on a staircase in Singapore in December 2026.",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "text": "Strengthening Research Security and Open Science in Singapore",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "text": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "text": "Online webinar “Introduction to EOSC EU Node Services”",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/page/2/",
+      "text": "2",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/page/2/",
+      "text": "Next",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "text": "Group photo of participants in an international research security seminar on a staircase in Singapore in December 2026.",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "text": "Strengthening Research Security and Open Science in Singapore",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "text": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "text": "Online webinar “Introduction to EOSC EU Node Services”",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/page/2/",
+      "text": "2",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.lv/en/page/2/",
+      "text": "Next",
+      "visible": true
+    },
+    {
+      "href": "https://dv.dataverse.lv/",
+      "text": "DataverseLV",
+      "visible": true
+    },
+    {
+      "href": "https://dataverse.rsu.lv/",
+      "text": "RSU Dataverse",
+      "visible": true
+    },
+    {
+      "href": "https://filesender.vpc.lv/",
+      "text": "Demo FileSender",
+      "visible": true
+    },
+    {
+      "href": "https://cloud.vpc.lv/",
+      "text": "Demo Nextcloud",
+      "visible": true
+    },
+    {
+      "href": "https://dataverse.rsu.lv/",
+      "text": "RSU Dataverse",
+      "visible": true
+    },
+    {
+      "href": "https://dv.dataverse.lv/",
+      "text": "DataverseLV",
+      "visible": true
+    },
+    {
+      "href": "https://filesender.vpc.lv/",
+      "text": "Demo FileSender",
+      "visible": true
+    },
+    {
+      "href": "https://cloud.vpc.lv/",
+      "text": "Demo Nextcloud",
+      "visible": true
+    },
+    {
+      "href": "mailto:info@eosc.lv",
+      "text": "info@eosc.lv",
+      "visible": true
+    },
+    {
+      "href": "tel:+371 XXXXXX",
+      "text": "+371 XXXXXX",
+      "visible": true
+    },
+    {
+      "href": "mailto:support@eosc.lv",
+      "text": "support@eosc.lv",
+      "visible": true
+    },
+    {
+      "href": "mailto:info@eosc.lv",
+      "text": "info@eosc.lv",
+      "visible": true
+    },
+    {
+      "href": "tel:+371 XXXXXX",
+      "text": "+371 XXXXXX",
+      "visible": true
+    },
+    {
+      "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+      "text": "Project Agreement",
+      "visible": true
+    },
+    {
+      "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+      "text": "Cabinet Regulations",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+      "text": "More on the contribution of Latvia to the EOSC Federation",
+      "visible": true
+    },
+    {
+      "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+      "text": "Project Agreement",
+      "visible": true
+    },
+    {
+      "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+      "text": "Cabinet Regulations",
+      "visible": true
+    },
+    {
+      "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+      "text": "More on the contribution of Latvia to the EOSC Federation",
       "visible": true
     }
   ],
   "images": [
     {
-      "src": "https://eosc.lv/favicon.ico",
-      "alt": "Icon for eosc.lv",
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/324.svg",
+      "alt": "EOSC Node Latvia logo.",
       "aria_label": "",
       "title": "",
-      "css_class": "_ea11839088ced9ad56e94d12 _a2e4a96da8c9bfb3e8c1c181",
+      "css_class": "img-responsive wp-image-634",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/324.svg",
+      "alt": "EOSC Node Latvia logo.",
+      "aria_label": "",
+      "title": "",
+      "css_class": "img-responsive wp-image-634",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-10.46.54.jpeg",
+      "alt": "Participation in HPE Discover Barcelona 2026",
+      "aria_label": "",
+      "title": "",
+      "css_class": "attachment-full size-full wp-post-image",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/12/1.jpeg",
+      "alt": "Group photo of participants in an international research security seminar on a staircase in Singapore in December 2026.",
+      "aria_label": "",
+      "title": "",
+      "css_class": "attachment-full size-full wp-post-image",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/12/Introduction-to-EOSC-EU-Node-Services_17122026-scaled.png",
+      "alt": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+      "aria_label": "",
+      "title": "",
+      "css_class": "attachment-full size-full wp-post-image",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-10.46.54.jpeg",
+      "alt": "Participation in HPE Discover Barcelona 2026",
+      "aria_label": "",
+      "title": "",
+      "css_class": "attachment-full size-full wp-post-image",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/12/1.jpeg",
+      "alt": "Group photo of participants in an international research security seminar on a staircase in Singapore in December 2026.",
+      "aria_label": "",
+      "title": "",
+      "css_class": "attachment-full size-full wp-post-image",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/12/Introduction-to-EOSC-EU-Node-Services_17122026-scaled.png",
+      "alt": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+      "aria_label": "",
+      "title": "",
+      "css_class": "attachment-full size-full wp-post-image",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/Frame-1226.svg",
+      "alt": "",
+      "aria_label": "",
+      "title": "",
+      "css_class": "",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/Group-577-scaled.png",
+      "alt": "",
+      "aria_label": "",
+      "title": "",
+      "css_class": "",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder.svg",
+      "alt": "Data",
+      "aria_label": "",
+      "title": "Overlay+Border",
+      "css_class": "img-responsive wp-image-367",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder.svg",
+      "alt": "Data",
+      "aria_label": "",
+      "title": "Overlay+Border",
+      "css_class": "img-responsive wp-image-367",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-1-1.svg",
+      "alt": "Share icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (1)",
+      "css_class": "img-responsive wp-image-373",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-1.svg",
+      "alt": "Globe icon.",
+      "aria_label": "",
+      "title": "Overlay+Border",
+      "css_class": "img-responsive wp-image-372",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-2.svg",
+      "alt": "Magnifying glass icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (2)",
+      "css_class": "img-responsive wp-image-374",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-3.svg",
+      "alt": "Lightbulb icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (3)",
+      "css_class": "img-responsive wp-image-375",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-4.svg",
+      "alt": "Data chart and analytics icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (4)",
+      "css_class": "img-responsive wp-image-376",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-5.svg",
+      "alt": "Padlock icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (5)",
+      "css_class": "img-responsive wp-image-377",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder.svg",
+      "alt": "Data",
+      "aria_label": "",
+      "title": "Overlay+Border",
+      "css_class": "img-responsive wp-image-367",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder.svg",
+      "alt": "Data",
+      "aria_label": "",
+      "title": "Overlay+Border",
+      "css_class": "img-responsive wp-image-367",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-1-1.svg",
+      "alt": "Share icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (1)",
+      "css_class": "img-responsive wp-image-373",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-1.svg",
+      "alt": "Globe icon.",
+      "aria_label": "",
+      "title": "Overlay+Border",
+      "css_class": "img-responsive wp-image-372",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-2.svg",
+      "alt": "Magnifying glass icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (2)",
+      "css_class": "img-responsive wp-image-374",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-3.svg",
+      "alt": "Lightbulb icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (3)",
+      "css_class": "img-responsive wp-image-375",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-4.svg",
+      "alt": "Data chart and analytics icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (4)",
+      "css_class": "img-responsive wp-image-376",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/OverlayBorder-5.svg",
+      "alt": "Padlock icon.",
+      "aria_label": "",
+      "title": "Overlay+Border (5)",
+      "css_class": "img-responsive wp-image-377",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/Frame-1226.svg",
+      "alt": "Logos of project partners and supporters.",
+      "aria_label": "",
+      "title": "Frame 1226",
+      "css_class": "img-responsive wp-image-510",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/image-288.svg",
+      "alt": "VPC logo.",
+      "aria_label": "",
+      "title": "image 288",
+      "css_class": "img-responsive wp-image-514",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/EOSCNode_Latvia_ColourPos-1-1.svg",
+      "alt": "EOSC Node Latvia logo on a transparent background.",
+      "aria_label": "",
+      "title": "EOSCNode_Latvia_ColourPos 1 (1)",
+      "css_class": "img-responsive wp-image-515",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/image-288.svg",
+      "alt": "VPC logo.",
+      "aria_label": "",
+      "title": "image 288",
+      "css_class": "img-responsive wp-image-514",
+      "inline_svg": false
+    },
+    {
+      "src": "https://eosc.lv/wp-content/uploads/2026/09/EOSCNode_Latvia_ColourPos-1-1.svg",
+      "alt": "EOSC Node Latvia logo on a transparent background.",
+      "aria_label": "",
+      "title": "EOSCNode_Latvia_ColourPos 1 (1)",
+      "css_class": "img-responsive wp-image-515",
       "inline_svg": false
     }
   ],
   "controls": [
     {
-      "text": "Cloudflare",
-      "href": "https://www.cloudflare.com?utm_source=challenge&utm_campaign=m",
+      "text": "Toggle Navigation",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Toggle Navigation",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Load More Posts",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Load More Posts",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Submit",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Submit",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Send message",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "×",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "×",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Send message",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "×",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "×",
+      "href": "https://eosc.lv/en/",
+      "tag": "button",
+      "visible": true
+    },
+    {
+      "text": "Skip to content",
+      "href": "https://eosc.lv/en/#content",
       "tag": "a",
       "visible": true
     },
     {
-      "text": "Privacy",
-      "href": "https://www.cloudflare.com/privacypolicy/",
+      "text": "About the project",
+      "href": "https://eosc.lv/en/par-projektu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "News",
+      "href": "https://eosc.lv/en/news/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Latvian",
+      "href": "https://eosc.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "News",
+      "href": "https://eosc.lv/en/news/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "About the project",
+      "href": "https://eosc.lv/en/par-projektu/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Latvian",
+      "href": "https://eosc.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "eoscWPmegAdmin",
+      "href": "https://eosc.lv/en/author/eoscwpmegadmin/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "News",
+      "href": "https://eosc.lv/en/news/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "News",
+      "href": "https://eosc.lv/en/news/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Strengthening Research Security and Open Science in Singapore",
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Strengthening Research Security and Open Science in Singapore",
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Online webinar “Introduction to EOSC EU Node Services”",
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Online webinar “Introduction to EOSC EU Node Services”",
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "2",
+      "href": "https://eosc.lv/en/page/2/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Next",
+      "href": "https://eosc.lv/en/page/2/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Participation in HPE Discover Barcelona 2026",
+      "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Strengthening Research Security and Open Science in Singapore",
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Strengthening Research Security and Open Science in Singapore",
+      "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Online webinar “Introduction to EOSC EU Node Services”",
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Online webinar “Introduction to EOSC EU Node Services”",
+      "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "2",
+      "href": "https://eosc.lv/en/page/2/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Next",
+      "href": "https://eosc.lv/en/page/2/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "DataverseLV",
+      "href": "https://dv.dataverse.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "RSU Dataverse",
+      "href": "https://dataverse.rsu.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Demo FileSender",
+      "href": "https://filesender.vpc.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Demo Nextcloud",
+      "href": "https://cloud.vpc.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "RSU Dataverse",
+      "href": "https://dataverse.rsu.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "DataverseLV",
+      "href": "https://dv.dataverse.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Demo FileSender",
+      "href": "https://filesender.vpc.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Demo Nextcloud",
+      "href": "https://cloud.vpc.lv/",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "info@eosc.lv",
+      "href": "mailto:info@eosc.lv",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "+371 XXXXXX",
+      "href": "tel:+371 XXXXXX",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "support@eosc.lv",
+      "href": "mailto:support@eosc.lv",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "info@eosc.lv",
+      "href": "mailto:info@eosc.lv",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "+371 XXXXXX",
+      "href": "tel:+371 XXXXXX",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Project Agreement",
+      "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Cabinet Regulations",
+      "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "More on the contribution of Latvia to the EOSC Federation",
+      "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Project Agreement",
+      "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Cabinet Regulations",
+      "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "More on the contribution of Latvia to the EOSC Federation",
+      "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Page load link",
+      "href": "https://eosc.lv/en/#",
+      "tag": "a",
+      "visible": true
+    },
+    {
+      "text": "Go to Top",
+      "href": "https://eosc.lv/en/#",
       "tag": "a",
       "visible": true
     }
   ],
-  "meta_description": "",
+  "meta_description": "Digitalization of research activities\nand participation\nin the European Open\nScience Cloud \n\nEOSC Node Latvia connects Latvian research data, digital services and research infrastructures with the EOSC Federation. It serves researchers, research institutions and other research support organisations in Latvia and across Europe, facilitating the discovery, access, use and sharing of research resources while promoting",
   "error": "",
   "screenshot": "eosc-lv.png",
   "crawl_depth": 2,
-  "children": [],
-  "children_skipped": [],
-  "crawl_note": "depth 2: 2 link(s) on the landing page, 0 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 0 page(s); fetch budget: 34 of 60 used",
-  "scripted_links": [],
-  "frames": [
+  "children": [
     {
-      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/b/turnstile/f/av0/rch/9lmce/0x4AAAAAAADnPIDROrmt1Wwj/light/fbE/new/normal?lang=auto",
-      "title": "",
-      "chars": 0,
-      "links": 0,
-      "outcome": "not read: another site"
+      "url": "https://eosc.lv/en/par-projektu/",
+      "selected_for": [
+        "2"
+      ],
+      "link_text": "About the project",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.lv/en/par-projektu/",
+      "title": "About the project – EOSC Node Latvia",
+      "lang_attr": "en-US",
+      "main_text": "About the project [removed__] 2026-12-11T14:28:28+03:00 Digitalization of research activities and participation in the European Open Science Cloud News Digitalization of Scientific Activity and Participation in the European Open Science Cloud News Project No. 1.1.1.6/1/25/I/001 STATUS In Implementation Time period 01.01.2026. – 30.11.2029. Total funding 16 742 224 EUR ERDF 14 230 890 EUR State Budget 2 511 334 EUR Project No. 1.1.1.6/1/25/I/001 STATUS In Implementation Time period 01.01.2026. – 30.11.2029. Total funding 16 742 224 EUR ERDF 14 230 890 EUR State Budget 2 511 334 EUR Our partners ABOUT THE PROJECT Why is the project necessary? Research is increasingly based on big data, computing power, and international collaboration. However, Latvia’s research digital infrastructure and data services are currently fragmented across institutions. Data is often stored locally or on separate cloud services, and the procedures for describing and accessing it vary; and the capabilities of the existing academic data transmission network no longer fully meet today’s requirements for working with large data sets. The project addresses these challenges as a unified system. It will connect research organizations through a secure and high-performance academic network, providing shared data storage, processing, and publishing services, as well as reliable authentication, cybersecurity, a service catalog, and user support. Latvia’s national node will serve as a connection point to the EOSC federation . This will give Latvian researchers access to European data, tools, and infrastructure, while making research resources created in Latvia more discoverable and usable on an international scale. In April of 2026 year, Latvia was invited to join the second wave of candidate nodes in the EOSC Federation. Objective To provide Latvian researchers with secure, modern, and convenient access to well-managed research data, data processing tools, and digital research services by establishing a national EOSC node and connecting it to the European research data and services ecosystem. Security Secure access to data and resources Researchers have access to a reliable environment for storing, processing, and sharing data. Cooperation Connection to the European Research Area Latvia’s data and services are interoperable with the EOSC Federation, and researchers have access to European resources and collaboration opportunities. Development New opportunities for Data-Driven Research Shared computing power, analytics, and artificial intelligence tools help facilitate large-scale and interdisciplinary research. ABOUT THE PROJECT Why is the project necessary? Research is increasingly based on big data, computing power, and international collaboration. However, Latvia’s research digital infrastructure and data services are currently fragmented across institutions. Data is often stored locally or on separate cloud services, and the procedures for describing and accessing it vary; and the capabilities of the existing academic data transmission network no longer fully meet today’s requirements for working with large data sets. The project addresses these challenges as a unified system. It will connect research organizations through a secure and high-performance academic network, providing shared data storage, processing, and publishing services, as well as reliable authentication, cybersecurity, a service catalog, and user support. Latvia’s national node will serve as a connection point to the EOSC federation . This will give Latvian researchers access to European data, tools, and infrastructure, while making research resources created in Latvia more discoverable and usable on an international scale. In April of 2026 year, Latvia was invited to join the second wave of candidate nodes in the EOSC Federation. Objective To provide Latvian researchers with secure, modern, and convenient access to well-managed research data, data processing tools, and digital research services by establishing a national EOSC node and connecting it to the European research data and services ecosystem. Security Secure access to data and resources Researchers have access to a reliable environment for storing, processing, and sharing data. Cooperation Connection to the European Research Area Latvia’s data and services are interoperable with the EOSC Federation, and researchers have access to European resources and collaboration opportunities. Development New opportunities for Data-Driven Research Shared computing power, analytics, and artificial intelligence tools help facilitate large-scale and interdisciplinary research WHAT IS EOSC? The European Common Data Space for Research and Innovation The European Open Science Cloud ( EOSC ) is not a single, centralized data cloud. It is a federation of interconnected national, thematic, and infrastructure nodes—a “system of systems”—where researchers can find, publish, and reuse data, software, tools, and digital services across institutional, sectoral, and national boundaries. The EOSC is based on the principles of open science and FAIR : research resources must be discoverable, accessible in accordance with applicable rules, interoperable, and reusable. Open science does not mean that all data is public, but rather that controlled access and appropriate security measures are applied to sensitive or restricted-access data. Latvia’s EOSC national node will serve as the local entry point to this federation—with infrastructure, services, support, and governance maintained in Latvia. WHAT IS EOSC? The European Common Data Space for Research and Innovation The European Open Science Cloud ( EOSC ) is not a single, centralized data cloud. It is a federation of interconnected national, thematic, and infrastructure nodes—a “system of systems”—where researchers can find, publish, and reuse data, software, tools, and digital services across institutional, sectoral, and national boundaries. The EOSC is based on the principles of open science and FAIR : research resources must be discoverable, accessible in accordance with applicable rules, interoperable, and reusable. Open science does not mean that all data is public, but rather that controlled access and appropriate security measures are applied to sensitive or restricted-access data. Latvia’s EOSC national node will serve as the local entry point to this federation—with infrastructure, services, support, and governance maintained in Latvia. PROJECT BENEFITS National targets to be achieved as part of the project Research and Academic Network of the EOSC National Node A single EOSC National node research and academic data transmission network has been established. Termiņš – 01.04.2026. Network users At least 26 users from the EOSC national node network have been secured. Termiņš – 30.10.2026. Management and Security Services At least three fully functional network management, business continuity, and cybersecurity services have been established. Termiņš – 31.03.2029. Data Usage Services At least five services have been established for the storage, processing, analysis, publication, archiving, and reuse of data. Termiņš – 31.03.2029. An Operational EOSC National Node One EOSC National node accessible to users has been established. Termiņš – 30.11.2029. Users of the EOSC National Node At least 26 EOSC National nodes and the users of the management, security, and data utilization services provided by them are supported. Termiņš – 30.11.2029. PROJECT BENEFITS National targets to be achieved as part of the project EOSC National Node Research and Academic Data Transmission Network A single EOSC National node research and academic data transmission network has been established. Termiņš – 01.04.2026. Network Users At least 26 users from the EOSC national node network have been secured. Termiņš – 30.10.2026. Management and Security Services At least three fully functional network management, business continuity, and cybersecurity services have been established. Termiņš – 31.03.2029. Data Usage Services At least five services have been established for the storage, processing, analysis, publication, archiving, and reuse of data. Termiņš – 31.03.2026. An Operational EOSC National Node One EOSC National node accessible to users has been established. Termiņš – 30.11.2029. Users of the EOSC National Node At least 26 EOSC National nodes and the users of the management, security, and data utilization services provided by them are supported. Termiņš – 30.11.2029. WHO IS THIS PROJECT INTENDED FOR? National infrastructure for the entire research ecosystem Primary target groups Researchers in the public and private sectors Scientific institutions and universities Research Data and Digital Services Specialist Research infrastructure, IT, security, and support staff State direct administration agencies involved in the development of digital services for research and higher education A wider range of beneficiaries The publicly available resources of EOSC Node Latvia will also be available to businesses, government agencies, and the general public, while European research organizations will be able to find and use Latvian data and digital services in accordance with the applicable access rules. WHO IS THIS PROJECT INTENDED FOR? National infrastructure for the entire research ecosystem Primary target groups Researchers in the public and private sectors Scientific institutions and universities Research Data and Digital Services Specialist Research infrastructure, IT, security, and support staff State direct administration agencies involved in the development of digital services for research and higher education A wider range of beneficiaries The publicly available resources of EOSC Node Latvia will also be available to businesses, government agencies, and the general public, while European research organizations will be able to find and use Latvian data and digital services in accordance with the applicable access rules. HOW WILL EOSC NODE LATVIA WORK? From a Secure Network to a Researcher’s Work Environment EOSC Node Latvia is not a single, standalone platform, but rather a network of interconnected infrastructure, security, data, and support services. Its operations and researchers’ access to the necessary resources and tools are ensured by several interconnected elements. Connectivity and Computing Infrastructure The modernized academic data transmission network connects Latvian research institutions, data centers, computing resources, and the GÉANT infrastructure. Trusted Identity and Cybersecurity Federated authentication, controlled access, multi-factor authentication, monitoring, and incident management protect users, data, and services. Data, Storage, and Analytics Services Researchers can store, describe, process, analyze, publish, and archive data, as well as use computing and artificial intelligence tools. Unified Service Portal The service catalog, search function, and virtual work environments, all in one place, provide access to resources in Latvia and Europe. Management, Support, and Expertise A unified management model, a help desk, quality monitoring, and training ensure the reliable and sustainable operation of the hub. HOW WILL EOSC NODE LATVIA WORK? From a Secure Network to a Researcher’s Work Environment EOSC Node Latvia is not a single, standalone platform, but rather a network of interconnected infrastructure, security, data, and support services. Its operations and researchers’ access to the necessary resources and tools are ensured by several interconnected elements. Connectivity and Computing Infrastructure The modernized academic data transmission network connects Latvian research institutions, data centers, computing resources, and the GÉANT infrastructure. Trusted Identity and Cybersecurity Federated authentication, controlled access, multi-factor authentication, monitoring, and incident management protect users, data, and services. Data, Storage, and Analytics Services Researchers can store, describe, process, analyze, publish, and archive data, as well as use computing and artificial intelligence tools. Unified Service Portal The service catalog, search function, and virtual work environments, all in one place, provide access to resources in Latvia and Europe. Management, Support, and Expertise A unified management model, a help desk, quality monitoring, and training ensure the reliable and sustainable operation of the hub. PROJECT VALUE Planned Services and Benefits for Researchers and Institutions 01 A One-Stop Shop for Digital Research Services A unified catalog of data, tools, computing, and storage resources Booking services and setting up a project workspace in just a few steps Secure login using your institution’s user account 02 A Fast and Secure Academic Network High-speed data transmission between research institutions and data centers Connection to GÉANT and European research infrastructures The opportunity to work with large-scale data and international teams 03 Data Management Throughout the Entire Lifecycle Secure data collection, storage, processing, and archiving Metadata, data management plans, and support for the FAIR principles Proper Management of Public, Restricted, and Sensitive Data 04 Analytics, Computing, and Artificial Intelligence Tools for data cleaning, anonymization, analysis, and visualization High-Performance Computing and Cloud Computing Resources Reproducible work environments and collaboration tools for team 05 Reliable Cybersecurity and Support Federated identity, multi-factor authentication, and controlled access Monitoring, Incident Management, and Business Continuity Centralized Help Desk, Documentation, and User Guides 06 International Visibility and Cooperation Latvian data and services can be found in the EOSC Federation catalogs Access to data, tools, and infrastructure from other European hubs Better opportunities for interdisciplinary projects and consortia PROJECT VALUE Planned Services and Benefits for Researchers and Institutions 01 A One-Stop Shop for Digital Research Services A unified catalog of data, tools, computing, and storage resources Booking services and setting up a project workspace in just a few steps Secure login using your institution’s user account 02 A Fast and Secure Academic Network High-speed data transmission between research institutions and data centers Connection to GÉANT and European research infrastructures The opportunity to work with large-scale data and international teams 03 Data Management Throughout the Entire Lifecycle Secure data collection, storage, processing, and archiving Metadata, data management plans, and support for the FAIR principles Proper Management of Public, Restricted, and Sensitive Data 04 Analytics, Computing, and Artificial Intelligence Tools for data cleaning, anonymization, analysis, and visualization High-Performance Computing and Cloud Computing Resources Reproducible work environments and collaboration tools for teams 05 Reliable Cybersecurity and Support Federated identity, multi-factor authentication, and controlled access Monitoring, Incident Management, and Business Continuity Centralized Help Desk, Documentation, and User Guides 06 International Visibility and Cooperation Latvian data and services can be found in the EOSC Federation catalogs Access to data, tools, and infrastructure from other European hubs Better opportunities for interdisciplinary projects and consortia OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 1 2 Next Load More Posts OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 CONTACTS Contact Us Use the form to ask a question to the EOSC Node Latvia team. info@eosc.lv +371 XXXXXX Helpdesk: support@eosc.lv Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields CONTACTS Sazinies ar mums Izmantojiet formu, lai uzdotu jautājumu EOSC Latvijas mezgla komandai. info@eosc.lv +371 XXXXXX Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields",
+      "full_text": "Skip to content Toggle Navigation About the project News Latvian Toggle Navigation News About the project Latvian About the project [removed__] 2026-12-11T14:28:28+03:00 Digitalization of research activities and participation in the European Open Science Cloud News Digitalization of Scientific Activity and Participation in the European Open Science Cloud News Project No. 1.1.1.6/1/25/I/001 STATUS In Implementation Time period 01.01.2026. – 30.11.2029. Total funding 16 742 224 EUR ERDF 14 230 890 EUR State Budget 2 511 334 EUR Project No. 1.1.1.6/1/25/I/001 STATUS In Implementation Time period 01.01.2026. – 30.11.2029. Total funding 16 742 224 EUR ERDF 14 230 890 EUR State Budget 2 511 334 EUR Our partners ABOUT THE PROJECT Why is the project necessary? Research is increasingly based on big data, computing power, and international collaboration. However, Latvia’s research digital infrastructure and data services are currently fragmented across institutions. Data is often stored locally or on separate cloud services, and the procedures for describing and accessing it vary; and the capabilities of the existing academic data transmission network no longer fully meet today’s requirements for working with large data sets. The project addresses these challenges as a unified system. It will connect research organizations through a secure and high-performance academic network, providing shared data storage, processing, and publishing services, as well as reliable authentication, cybersecurity, a service catalog, and user support. Latvia’s national node will serve as a connection point to the EOSC federation . This will give Latvian researchers access to European data, tools, and infrastructure, while making research resources created in Latvia more discoverable and usable on an international scale. In April of 2026 year, Latvia was invited to join the second wave of candidate nodes in the EOSC Federation. Objective To provide Latvian researchers with secure, modern, and convenient access to well-managed research data, data processing tools, and digital research services by establishing a national EOSC node and connecting it to the European research data and services ecosystem. Security Secure access to data and resources Researchers have access to a reliable environment for storing, processing, and sharing data. Cooperation Connection to the European Research Area Latvia’s data and services are interoperable with the EOSC Federation, and researchers have access to European resources and collaboration opportunities. Development New opportunities for Data-Driven Research Shared computing power, analytics, and artificial intelligence tools help facilitate large-scale and interdisciplinary research. ABOUT THE PROJECT Why is the project necessary? Research is increasingly based on big data, computing power, and international collaboration. However, Latvia’s research digital infrastructure and data services are currently fragmented across institutions. Data is often stored locally or on separate cloud services, and the procedures for describing and accessing it vary; and the capabilities of the existing academic data transmission network no longer fully meet today’s requirements for working with large data sets. The project addresses these challenges as a unified system. It will connect research organizations through a secure and high-performance academic network, providing shared data storage, processing, and publishing services, as well as reliable authentication, cybersecurity, a service catalog, and user support. Latvia’s national node will serve as a connection point to the EOSC federation . This will give Latvian researchers access to European data, tools, and infrastructure, while making research resources created in Latvia more discoverable and usable on an international scale. In April of 2026 year, Latvia was invited to join the second wave of candidate nodes in the EOSC Federation. Objective To provide Latvian researchers with secure, modern, and convenient access to well-managed research data, data processing tools, and digital research services by establishing a national EOSC node and connecting it to the European research data and services ecosystem. Security Secure access to data and resources Researchers have access to a reliable environment for storing, processing, and sharing data. Cooperation Connection to the European Research Area Latvia’s data and services are interoperable with the EOSC Federation, and researchers have access to European resources and collaboration opportunities. Development New opportunities for Data-Driven Research Shared computing power, analytics, and artificial intelligence tools help facilitate large-scale and interdisciplinary research WHAT IS EOSC? The European Common Data Space for Research and Innovation The European Open Science Cloud ( EOSC ) is not a single, centralized data cloud. It is a federation of interconnected national, thematic, and infrastructure nodes—a “system of systems”—where researchers can find, publish, and reuse data, software, tools, and digital services across institutional, sectoral, and national boundaries. The EOSC is based on the principles of open science and FAIR : research resources must be discoverable, accessible in accordance with applicable rules, interoperable, and reusable. Open science does not mean that all data is public, but rather that controlled access and appropriate security measures are applied to sensitive or restricted-access data. Latvia’s EOSC national node will serve as the local entry point to this federation—with infrastructure, services, support, and governance maintained in Latvia. WHAT IS EOSC? The European Common Data Space for Research and Innovation The European Open Science Cloud ( EOSC ) is not a single, centralized data cloud. It is a federation of interconnected national, thematic, and infrastructure nodes—a “system of systems”—where researchers can find, publish, and reuse data, software, tools, and digital services across institutional, sectoral, and national boundaries. The EOSC is based on the principles of open science and FAIR : research resources must be discoverable, accessible in accordance with applicable rules, interoperable, and reusable. Open science does not mean that all data is public, but rather that controlled access and appropriate security measures are applied to sensitive or restricted-access data. Latvia’s EOSC national node will serve as the local entry point to this federation—with infrastructure, services, support, and governance maintained in Latvia. PROJECT BENEFITS National targets to be achieved as part of the project Research and Academic Network of the EOSC National Node A single EOSC National node research and academic data transmission network has been established. Termiņš – 01.04.2026. Network users At least 26 users from the EOSC national node network have been secured. Termiņš – 30.10.2026. Management and Security Services At least three fully functional network management, business continuity, and cybersecurity services have been established. Termiņš – 31.03.2029. Data Usage Services At least five services have been established for the storage, processing, analysis, publication, archiving, and reuse of data. Termiņš – 31.03.2029. An Operational EOSC National Node One EOSC National node accessible to users has been established. Termiņš – 30.11.2029. Users of the EOSC National Node At least 26 EOSC National nodes and the users of the management, security, and data utilization services provided by them are supported. Termiņš – 30.11.2029. PROJECT BENEFITS National targets to be achieved as part of the project EOSC National Node Research and Academic Data Transmission Network A single EOSC National node research and academic data transmission network has been established. Termiņš – 01.04.2026. Network Users At least 26 users from the EOSC national node network have been secured. Termiņš – 30.10.2026. Management and Security Services At least three fully functional network management, business continuity, and cybersecurity services have been established. Termiņš – 31.03.2029. Data Usage Services At least five services have been established for the storage, processing, analysis, publication, archiving, and reuse of data. Termiņš – 31.03.2026. An Operational EOSC National Node One EOSC National node accessible to users has been established. Termiņš – 30.11.2029. Users of the EOSC National Node At least 26 EOSC National nodes and the users of the management, security, and data utilization services provided by them are supported. Termiņš – 30.11.2029. WHO IS THIS PROJECT INTENDED FOR? National infrastructure for the entire research ecosystem Primary target groups Researchers in the public and private sectors Scientific institutions and universities Research Data and Digital Services Specialist Research infrastructure, IT, security, and support staff State direct administration agencies involved in the development of digital services for research and higher education A wider range of beneficiaries The publicly available resources of EOSC Node Latvia will also be available to businesses, government agencies, and the general public, while European research organizations will be able to find and use Latvian data and digital services in accordance with the applicable access rules. WHO IS THIS PROJECT INTENDED FOR? National infrastructure for the entire research ecosystem Primary target groups Researchers in the public and private sectors Scientific institutions and universities Research Data and Digital Services Specialist Research infrastructure, IT, security, and support staff State direct administration agencies involved in the development of digital services for research and higher education A wider range of beneficiaries The publicly available resources of EOSC Node Latvia will also be available to businesses, government agencies, and the general public, while European research organizations will be able to find and use Latvian data and digital services in accordance with the applicable access rules. HOW WILL EOSC NODE LATVIA WORK? From a Secure Network to a Researcher’s Work Environment EOSC Node Latvia is not a single, standalone platform, but rather a network of interconnected infrastructure, security, data, and support services. Its operations and researchers’ access to the necessary resources and tools are ensured by several interconnected elements. Connectivity and Computing Infrastructure The modernized academic data transmission network connects Latvian research institutions, data centers, computing resources, and the GÉANT infrastructure. Trusted Identity and Cybersecurity Federated authentication, controlled access, multi-factor authentication, monitoring, and incident management protect users, data, and services. Data, Storage, and Analytics Services Researchers can store, describe, process, analyze, publish, and archive data, as well as use computing and artificial intelligence tools. Unified Service Portal The service catalog, search function, and virtual work environments, all in one place, provide access to resources in Latvia and Europe. Management, Support, and Expertise A unified management model, a help desk, quality monitoring, and training ensure the reliable and sustainable operation of the hub. HOW WILL EOSC NODE LATVIA WORK? From a Secure Network to a Researcher’s Work Environment EOSC Node Latvia is not a single, standalone platform, but rather a network of interconnected infrastructure, security, data, and support services. Its operations and researchers’ access to the necessary resources and tools are ensured by several interconnected elements. Connectivity and Computing Infrastructure The modernized academic data transmission network connects Latvian research institutions, data centers, computing resources, and the GÉANT infrastructure. Trusted Identity and Cybersecurity Federated authentication, controlled access, multi-factor authentication, monitoring, and incident management protect users, data, and services. Data, Storage, and Analytics Services Researchers can store, describe, process, analyze, publish, and archive data, as well as use computing and artificial intelligence tools. Unified Service Portal The service catalog, search function, and virtual work environments, all in one place, provide access to resources in Latvia and Europe. Management, Support, and Expertise A unified management model, a help desk, quality monitoring, and training ensure the reliable and sustainable operation of the hub. PROJECT VALUE Planned Services and Benefits for Researchers and Institutions 01 A One-Stop Shop for Digital Research Services A unified catalog of data, tools, computing, and storage resources Booking services and setting up a project workspace in just a few steps Secure login using your institution’s user account 02 A Fast and Secure Academic Network High-speed data transmission between research institutions and data centers Connection to GÉANT and European research infrastructures The opportunity to work with large-scale data and international teams 03 Data Management Throughout the Entire Lifecycle Secure data collection, storage, processing, and archiving Metadata, data management plans, and support for the FAIR principles Proper Management of Public, Restricted, and Sensitive Data 04 Analytics, Computing, and Artificial Intelligence Tools for data cleaning, anonymization, analysis, and visualization High-Performance Computing and Cloud Computing Resources Reproducible work environments and collaboration tools for team 05 Reliable Cybersecurity and Support Federated identity, multi-factor authentication, and controlled access Monitoring, Incident Management, and Business Continuity Centralized Help Desk, Documentation, and User Guides 06 International Visibility and Cooperation Latvian data and services can be found in the EOSC Federation catalogs Access to data, tools, and infrastructure from other European hubs Better opportunities for interdisciplinary projects and consortia PROJECT VALUE Planned Services and Benefits for Researchers and Institutions 01 A One-Stop Shop for Digital Research Services A unified catalog of data, tools, computing, and storage resources Booking services and setting up a project workspace in just a few steps Secure login using your institution’s user account 02 A Fast and Secure Academic Network High-speed data transmission between research institutions and data centers Connection to GÉANT and European research infrastructures The opportunity to work with large-scale data and international teams 03 Data Management Throughout the Entire Lifecycle Secure data collection, storage, processing, and archiving Metadata, data management plans, and support for the FAIR principles Proper Management of Public, Restricted, and Sensitive Data 04 Analytics, Computing, and Artificial Intelligence Tools for data cleaning, anonymization, analysis, and visualization High-Performance Computing and Cloud Computing Resources Reproducible work environments and collaboration tools for teams 05 Reliable Cybersecurity and Support Federated identity, multi-factor authentication, and controlled access Monitoring, Incident Management, and Business Continuity Centralized Help Desk, Documentation, and User Guides 06 International Visibility and Cooperation Latvian data and services can be found in the EOSC Federation catalogs Access to data, tools, and infrastructure from other European hubs Better opportunities for interdisciplinary projects and consortia OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 1 2 Next Load More Posts OUR ARTICLES Explore what interests you Participation in HPE Discover Barcelona 2026 From December 2 to 3 2026, HPE’s annual European technology conference “HPE Discover Barcelona 2026” took [...] December 17, 2026 Strengthening Research Security and Open Science in Singapore From 2 to 4 December 2026, an international research security workshop took place in Singapore, bringing [...] December 15, 2026 Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in [...] December 8, 2026 CONTACTS Contact Us Use the form to ask a question to the EOSC Node Latvia team. info@eosc.lv +371 XXXXXX Helpdesk: support@eosc.lv Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields CONTACTS Sazinies ar mums Izmantojiet formu, lai uzdotu jautājumu EOSC Latvijas mezgla komandai. info@eosc.lv +371 XXXXXX Email Address * Full Name * Institution Message * Send message Thank you, your message has been sent. × Unfortunately, something went wrong. × * Required fields The project No. 1.1.1.6/1/25/I/001 “Digitalization of Scientific Activities and Participation in the European Open Science Cloud” is co-funded by the European Regional Development Fund (ERDF) and the national budget. Project Agreement Cabinet Regulations More on the contribution of Latvia to the EOSC Federation Project No. 1.1.1.6/1/25/I/001 Status In progress Period 01.01.2026. – 11.30.2029. Total Funding 16,742,224 EUR ERDF 14,230,890 EUR National budget 2,511,334 EUR Services Website developed within the framework of project No. 1.1.1.6/1/25/I/001 | 2026 VPC The project “Digitalization of Scientific Activities and Participation in the European Open Science Cloud” No. 1.1.1.6/1/25/I/001 is funded by the European Union Recovery Fund and the financial support of the Latvian state. Project Agreement Cabinet Regulations More on the contribution of Latvia to the EOSC Federation Project No. 1.1.1.6/1/25/I/001 Status In progress Period 01.01.2026 – 11.30.2029 Total Funding 16,742,224 EUR ERDF 14,230,890 EUR State budget 2,511,334 EUR Services Website developed within the framework of project No. 1.1.1.6/1/25/I/001 | 2026 VPC Page load link Go to Top",
+      "links": [
+        {
+          "href": "https://eosc.lv/en/",
+          "text": "EOSC Node Latvia logo.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/par-projektu/",
+          "text": "About the project",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/par-projektu/",
+          "text": "Latvian",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/",
+          "text": "EOSC Node Latvia logo.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/par-projektu/",
+          "text": "About the project",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/par-projektu/",
+          "text": "Latvian",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/author/[removed__]/",
+          "text": "[removed__]",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation",
+          "text": "the EOSC federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+          "text": "a national EOSC node",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation",
+          "text": "the EOSC federation",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+          "text": "a national EOSC node",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/",
+          "text": "EOSC",
+          "visible": true
+        },
+        {
+          "href": "https://dataverse.lv/fair-principi/",
+          "text": "on the principles of open science and FAIR",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/",
+          "text": "EOSC",
+          "visible": true
+        },
+        {
+          "href": "https://dataverse.lv/fair-principi/",
+          "text": "on the principles of open science and FAIR",
+          "visible": true
+        },
+        {
+          "href": "https://geant.org/",
+          "text": "GÉANT",
+          "visible": true
+        },
+        {
+          "href": "https://geant.org/",
+          "text": "GÉANT",
+          "visible": true
+        },
+        {
+          "href": "https://open-science-cloud.ec.europa.eu/resources/all",
+          "text": "in the EOSC Federation catalogs",
+          "visible": true
+        },
+        {
+          "href": "https://open-science-cloud.ec.europa.eu/resources/all",
+          "text": "in the EOSC Federation catalogs",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+          "text": "Participation in HPE Discover Barcelona 2026",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+          "text": "Participation in HPE Discover Barcelona 2026",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+          "text": "Group photo of participants in an international research security seminar on a staircase in Singapore in December 2026.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+          "text": "Strengthening Research Security and Open Science in Singapore",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+          "text": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+          "text": "Online webinar “Introduction to EOSC EU Node Services”",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/par-projektu/page/2/",
+          "text": "2",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/par-projektu/page/2/",
+          "text": "Next",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+          "text": "Participation in HPE Discover Barcelona 2026",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/daliba-konference-hpe-discover-barcelona-2026/",
+          "text": "Participation in HPE Discover Barcelona 2026",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+          "text": "Group photo of participants in an international research security seminar on a staircase in Singapore in December 2026.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+          "text": "Strengthening Research Security and Open Science in Singapore",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+          "text": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+          "text": "Online webinar “Introduction to EOSC EU Node Services”",
+          "visible": true
+        },
+        {
+          "href": "mailto:info@eosc.lv",
+          "text": "info@eosc.lv",
+          "visible": true
+        },
+        {
+          "href": "tel:+371 XXXXXX",
+          "text": "+371 XXXXXX",
+          "visible": true
+        },
+        {
+          "href": "mailto:support@eosc.lv",
+          "text": "support@eosc.lv",
+          "visible": true
+        },
+        {
+          "href": "mailto:info@eosc.lv",
+          "text": "info@eosc.lv",
+          "visible": true
+        },
+        {
+          "href": "tel:+371 XXXXXX",
+          "text": "+371 XXXXXX",
+          "visible": true
+        },
+        {
+          "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+          "text": "Project Agreement",
+          "visible": true
+        },
+        {
+          "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+          "text": "Cabinet Regulations",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+          "text": "More on the contribution of Latvia to the EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+          "text": "Project Agreement",
+          "visible": true
+        },
+        {
+          "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+          "text": "Cabinet Regulations",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+          "text": "More on the contribution of Latvia to the EOSC Federation",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
+    },
+    {
+      "url": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "selected_for": [
+        "5s"
+      ],
+      "link_text": "Agenda of the online webinar on EOSC EU Node services on 17 December 2026 from 13.00 to 14.30.",
+      "depth": 1,
+      "parent_url": "",
+      "http_status": 200,
+      "final_url": "https://eosc.lv/en/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+      "title": "Online webinar “Introduction to EOSC EU Node Services” – EOSC Node Latvia",
+      "lang_attr": "en-US",
+      "main_text": "Previous Next View Larger Image Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in the online webinar “Introduction to EOSC EU Node Services” , which aims to introduce participants to the EOSC EU Node services and their potential applications in research, as well as provide insights into researchers’ practical experience in using these services. Topics: Welcome and Opening Remarks by EOSC Node Latvia representatives Introduction to EOSC EU Node Practical Experience in Using EOSC EU Node Services Q&A The webinar will feature speakers from the EOSC EU Node, University of Potsdam and EOSC Node Latvia. Target audience: Researchers, administrative staff of research institutions, IT and technical specialists, as well as anyone interested in EOSC and Open Science. Language: English Participation in the webinar is free of charge, but prior registration is required. Register for the webinar here . The event is funded by the project “Digitalization of Scientific Activities and Participation in the European Open Science Cloud”, project No. 1.1.1.6/1/25/I/001. [removed__] 2026-12-08T20:23:01+03:00",
+      "full_text": "Skip to content Toggle Navigation About the project News Latvian Toggle Navigation News About the project Latvian Previous Next View Larger Image Online webinar “Introduction to EOSC EU Node Services” On 17 December 2026, from 13:00 to 14:30 (EET), the Association invites you to participate in the online webinar “Introduction to EOSC EU Node Services” , which aims to introduce participants to the EOSC EU Node services and their potential applications in research, as well as provide insights into researchers’ practical experience in using these services. Topics: Welcome and Opening Remarks by EOSC Node Latvia representatives Introduction to EOSC EU Node Practical Experience in Using EOSC EU Node Services Q&A The webinar will feature speakers from the EOSC EU Node, University of Potsdam and EOSC Node Latvia. Target audience: Researchers, administrative staff of research institutions, IT and technical specialists, as well as anyone interested in EOSC and Open Science. Language: English Participation in the webinar is free of charge, but prior registration is required. Register for the webinar here . The event is funded by the project “Digitalization of Scientific Activities and Participation in the European Open Science Cloud”, project No. 1.1.1.6/1/25/I/001. [removed__] 2026-12-08T20:23:01+03:00 The project No. 1.1.1.6/1/25/I/001 “Digitalization of Scientific Activities and Participation in the European Open Science Cloud” is co-funded by the European Regional Development Fund (ERDF) and the national budget. Project Agreement Cabinet Regulations More on the contribution of Latvia to the EOSC Federation Project No. 1.1.1.6/1/25/I/001 Status In progress Period 01.01.2026. – 11.30.2029. Total Funding 16,742,224 EUR ERDF 14,230,890 EUR National budget 2,511,334 EUR Services Website developed within the framework of project No. 1.1.1.6/1/25/I/001 | 2026 VPC The project “Digitalization of Scientific Activities and Participation in the European Open Science Cloud” No. 1.1.1.6/1/25/I/001 is funded by the European Union Recovery Fund and the financial support of the Latvian state. Project Agreement Cabinet Regulations More on the contribution of Latvia to the EOSC Federation Project No. 1.1.1.6/1/25/I/001 Status In progress Period 01.01.2026 – 11.30.2029 Total Funding 16,742,224 EUR ERDF 14,230,890 EUR State budget 2,511,334 EUR Services Website developed within the framework of project No. 1.1.1.6/1/25/I/001 | 2026 VPC Page load link Go to Top",
+      "links": [
+        {
+          "href": "https://eosc.lv/en/",
+          "text": "EOSC Node Latvia logo.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/par-projektu/",
+          "text": "About the project",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+          "text": "Latvian",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/",
+          "text": "EOSC Node Latvia logo.",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/news/",
+          "text": "News",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/par-projektu/",
+          "text": "About the project",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/informativais-pasakums-introduction-to-eosc-eu-node-services/",
+          "text": "Latvian",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/daliba-geant-cto-workshop-2026/",
+          "text": "Previous",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/singapura-stiprina-sadarbibu-petniecibas-drosiba-un-atverta-zinatne/",
+          "text": "Next",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/wp-content/uploads/2026/12/Introduction-to-EOSC-EU-Node-Services_17122026-scaled.png",
+          "text": "View Larger Image",
+          "visible": true
+        },
+        {
+          "href": "https://events.teams.microsoft.com/event/9af4066f-c854-48cd-a556-f1519b7b7a6c@695e0a27-5814-44f5-a5bd-d4dc3e8c3a47",
+          "text": "here",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.lv/en/author/[removed__]/",
+          "text": "[removed__]",
+          "visible": true
+        },
+        {
+          "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+          "text": "Project Agreement",
+          "visible": true
+        },
+        {
+          "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+          "text": "Cabinet Regulations",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+          "text": "More on the contribution of Latvia to the EOSC Federation",
+          "visible": true
+        },
+        {
+          "href": "https://vpc.lv/wp-content/uploads/2026/08/Ligums_Nr.1.1.1.6_1_25_I_001.pdf",
+          "text": "Project Agreement",
+          "visible": true
+        },
+        {
+          "href": "https://likumi.lv/ta/id/361670-eiropas-savienibas-kohezijas-politikas-programmas-20212027-gadam-111-specifiska-atbalsta-merka-petniecibas-un-inovaciju-kapacitates-stiprinasana-un-progresivu-tehnologiju-ieviesana-kopeja-pampa-sistema-1116-pasakuma-zinatniskas-darbibas-digitalizacija-un-daliba-eiropas-atvertaja-zinatnes-makoni-istenosanas-noteikumi",
+          "text": "Cabinet Regulations",
+          "visible": true
+        },
+        {
+          "href": "https://eosc.eu/building-the-eosc-federation/eosc-node-latvia",
+          "text": "More on the contribution of Latvia to the EOSC Federation",
+          "visible": true
+        }
+      ],
+      "robots_allowed": true,
+      "error": "",
+      "frames": []
     }
-  ]
+  ],
+  "children_skipped": [
+    "https://eosc.lv/en/par-projektu/ (already fetched at depth 1)",
+    "https://eosc.lv/en/par-projektu/ (already fetched at depth 1)",
+    "https://eosc.lv/en/par-projektu/ (already fetched at depth 1)",
+    "https://eosc.lv/en/par-projektu/ (already fetched at depth 1)"
+  ],
+  "crawl_note": "depth 2: 46 link(s) on the landing page, 2 followed because they matched a checklist point, 0 matched but dropped by a cap, the rest not relevant to any point; depth 2 added 0 page(s); fetch budget: 37 of 60 used",
+  "scripted_links": [],
+  "frames": []
 }
